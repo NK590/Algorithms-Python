@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Concert Tickets](https://cses.fi/problemset/task/1091) | 핵심 연습 | upper bound 바로 앞이 예산 이하의 최댓값임을 이용한다 |
-| 2 | [CSES — Towers](https://cses.fi/problemset/task/1073) | 핵심 연습 | 중복값이 있을 때 strict upper bound를 선택한다 |
-| 3 | [LeetCode 35 Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 삽입 위치 | 값이 없으면 들어갈 위치를 돌려준다. lower bound 그대로다 |
-| 4 | [LeetCode 34 Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | 첫/끝 위치 | lower bound와 `upper bound − 1`로 처음과 마지막 위치를 구한다 |
+| 1 | [백준 20551 Sort 마스터 배지훈의 후계자](https://acmicpc.net/problem/20551) | 첫 등장 위치 | 정렬한 뒤 질의값 이상의 첫 위치를 구하고 실제 값이 같은지 확인한다. |
+| 2 | [백준 10816 숫자 카드 2](https://acmicpc.net/problem/10816) | 중복 개수 | 질의값보다 큰 첫 위치에서 질의값 이상의 첫 위치를 빼서 같은 값의 개수를 구한다. |
+| 3 | [백준 7795 먹을 것인가 먹힐 것인가](https://acmicpc.net/problem/7795) | 부등식 개수 | B를 정렬하고 A의 각 값보다 엄격하게 작은 B의 개수를 lower bound로 센다. |
+| 4 | [백준 12015 가장 긴 증가하는 부분 수열 2](https://acmicpc.net/problem/12015) | 심화 · 증가 수열 | 꼬리값 배열에서 현재 값 이상의 첫 위치를 갱신해 엄격히 증가하는 최장 부분 수열의 길이를 구한다. [LIS](../../../lv2-intermediate/04-dynamic-programming/lis/)를 학습한 뒤 도전한다. |
 
 ## 연습 순서
 

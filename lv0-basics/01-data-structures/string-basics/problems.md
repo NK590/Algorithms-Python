@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Repetitions](https://cses.fi/problemset/task/1069) | 핵심 연습 | 연속한 같은 문자의 길이를 세고 마지막 구간을 처리한다 |
-| 2 | [CSES — Palindrome Reorder](https://cses.fi/problemset/task/1755) | 핵심 연습 | 문자 빈도로 회문 가능 조건을 판단한다 |
-| 3 | [AOJ — Toggling Cases](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ITP1_8_A) | 핵심 연습 | 문자 분류와 대소문자 변환을 연습한다 |
+| 1 | [백준 2743 단어 길이 재기](https://acmicpc.net/problem/2743) | 길이 | 입력으로 읽은 한 단어의 길이를 구한다. 줄바꿈이 길이에 포함되는지 확인한다. |
+| 2 | [백준 10809 알파벳 찾기](https://acmicpc.net/problem/10809) | 첫 등장 위치 | 알파벳마다 최초로 발견한 인덱스를 기록하고 한 번도 나오지 않은 글자는 -1로 남긴다. |
+| 3 | [백준 1157 단어 공부](https://acmicpc.net/problem/1157) | 문자 빈도 | 대소문자를 통일한 뒤 등장 횟수를 센다. 최빈 문자가 여러 개인 경우를 구분한다. |
 
 ## 연습 순서
 

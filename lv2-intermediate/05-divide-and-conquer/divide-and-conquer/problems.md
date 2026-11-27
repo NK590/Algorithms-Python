@@ -1,19 +1,15 @@
 # 연습문제 — 분할 정복
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
 [문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Merge Sort](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_5_B) | 핵심 연습 | 분할·정복·결합의 세 단계를 구현한다 |
-| 2 | [CSES — Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | 핵심 연습 | 중간을 가로지르는 최적 구간을 결합 단계에서 찾는다 |
-| 3 | [LeetCode 53 Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 가운데를 걸침 | 분할 정복으로도 풀어 보고 카데인과 비교. `max_subarray_dc` |
-| 4 | [LeetCode 493 Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | 역전 쌍 변형 | `a[i] > 2·a[j]`인 쌍. 합치기 전에 두 포인터로 먼저 센다 |
-| 5 | [LeetCode 215 Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 분할 + 한쪽만 | 퀵 선택. 한쪽만 재귀하여 평균 O(n) |
+| 1 | [백준 2630 색종이 만들기](https://acmicpc.net/problem/2630) | 사분면 재귀 | 하나의 색이면 종료하고, 색이 섞인 정사각형만 네 조각으로 나누어 색별 개수를 합친다. |
+| 2 | [백준 1074 Z](https://acmicpc.net/problem/1074) | 한 하위 문제만 선택 | 목표 칸이 들어 있는 사분면만 내려간다. 먼저 방문했을 사분면의 칸 수를 더해 순서를 계산한다. |
+| 3 | [백준 1992 쿼드트리](https://acmicpc.net/problem/1992) | 결과 결합 | 각 사분면의 압축 결과를 정해진 순서로 결합한다. 균일한 구간은 문자 하나로 표현한다. |
+| 4 | [백준 1517 버블 소트](https://acmicpc.net/problem/1517) | 병합하며 세기 | 왼쪽 원소보다 작은 오른쪽 원소가 먼저 나갈 때, 아직 남은 왼쪽 원소 수만큼 역전 쌍을 더한다. |
+| 5 | [백준 2261 가장 가까운 두 점](https://acmicpc.net/problem/2261) | 분할선 양쪽 결합 | 각 절반의 최솟값으로 띠의 너비를 정하고 y좌표가 가까운 점들만 비교한다. |
 
-## 연습 순서
+## 풀이 뒤 확인
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+1074는 왜 사분면 하나만 방문해도 되는지, 1992에서는 언제 네 사분면의 결과가 모두 필요한지 설명해 보세요.

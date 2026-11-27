@@ -1,6 +1,6 @@
 # 기타 고급 기법 (Misc)
 
-앞 단원들에 들어가지 않지만 **고난도 문제에서 결정적인 한 수**가 되는 네 가지 기법입니다. 서로 분야가 다르고(기하, 게임 이론, 최적화, 점화식) 독립적으로 읽을 수 있습니다.
+기하, 게임 이론, 최적화, 점화식, 부분집합 집계를 다룹니다. 풀고 싶은 문제의 조건에 맞춰 각 절을 독립적으로 읽을 수 있습니다.
 
 ## 한눈에 비교
 
@@ -10,6 +10,7 @@
 | [스프라그-그런디](sprague-grundy/) | 공정 게임의 합의 승패, 이기는 수 | 그런디 수(mex)와 XOR | 그런디 표 O(n · 수) |
 | [에일리언 트릭](aliens-trick/) | "정확히 `k`개" 선택의 최적값 (볼록/오목) | 개수 대신 벌점 `λ`를 매겨 이분 탐색 | O(T · log C) |
 | [키타마사](kitamasa/) | 선형 점화식의 `n`번째 항 (`n ≤ 10¹⁸`) | `xⁿ mod 특성다항식` | O(k² log n) |
+| [부분집합 제타 변환](subset-zeta-transform/) | 모든 마스크의 부분집합·상위집합 합 | 비트별 제자리 덧셈과 뫼비우스 역변환 | O(B·2ᴮ) |
 
 ## 문제 신호로 고르기
 
@@ -21,6 +22,7 @@
 | "정확히 `k`개" 고르기, `O(nk)`가 느리다, `k`에 대해 볼록/오목 | [에일리언 트릭](aliens-trick/) |
 | `a_n = c₁a_{n−1} + … + c_k a_{n−k}`, `n`이 아주 크다 | [키타마사](kitamasa/) |
 | 점화식을 모른다 (수열의 앞부분만 있다) | [벌레캠프–매시](../../lv5-master/03-algebra/berlekamp-massey/) (Lv5) 후 [키타마사](kitamasa/) |
+| 모든 마스크와 비트 포함 관계에 있는 값의 합, AND·OR 결과별 순서쌍 | [부분집합 제타 변환](subset-zeta-transform/) |
 
 ## 개념 사이의 관계
 
@@ -40,5 +42,6 @@
 2. [스프라그-그런디](sprague-grundy/): 게임 이론의 기본 정리
 3. [반평면 교집합](half-plane-intersection/): 기하 심화
 4. [에일리언 트릭](aliens-trick/): 볼록성과 이분 탐색, 앞의 도구들이 모이는 기법
+5. [부분집합 제타 변환](subset-zeta-transform/)에서 비트별 누적과 역변환을 익힙니다.
 
 선행: [행렬 거듭제곱](../../lv3-advanced/07-dp-advanced/matrix-exponentiation/), [볼록 껍질](../../lv3-advanced/04-geometry/convex-hull/), [볼록 껍질 트릭](../../lv3-advanced/07-dp-advanced/convex-hull-trick/), [매개변수 탐색](../../lv2-intermediate/08-search-techniques/parametric-search/). 이후: [벌레캠프–매시](../../lv5-master/03-algebra/berlekamp-massey/), [기울기 트릭](../../lv5-master/04-offline-dynamic/slope-trick/) (Lv5).

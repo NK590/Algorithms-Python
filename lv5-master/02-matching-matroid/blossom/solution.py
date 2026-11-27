@@ -10,7 +10,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - max_matching(n, edges): (매칭 크기, mate) — mate[v] 는 v 의 짝 (없으면 -1).
 - gallai_edmonds(n, edges): 최대 매칭과 함께 갈라이-에드먼즈 분해 (D, A, C) 를 돌려준다. 최대 매칭에서 짝 없는 정점들을 한꺼번에 뿌리로 교대 트리를 키워 짝수 정점이 된 것들이 D (어떤 최대 매칭에서 짝이 없을 수 있는 정점),
   D 의 이웃 중 D 밖이 A, 나머지가 C. A 는 투테-버지 공식의 증명서가 된다: n - 2·ν = (G - A 의 홀수 성분 수) - |A|.
-- 직접 실행하면 Library Checker "General Matching" 형식 — `N M`, 이어서 M 줄의 `a b` — 를 받아 매칭 크기와 짝 지은 간선(`a b`)을 출력합니다.
+- 직접 실행하면 0번부터 번호를 매긴 그래프 형식 — `N M`, 이어서 M 줄의 `a b` — 를 받아 매칭 크기와 짝 지은 간선(`a b`)을 출력합니다.
 """
 import sys
 from collections import deque

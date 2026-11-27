@@ -1,4 +1,4 @@
-"""Python 예제의 구문과 명시적으로 실행 가능하다고 표시한 예제의 결과를 검증한다."""
+"""문서의 Python 예제와 종합 평가에 쓰는 백준 문제를 검증한다."""
 import ast
 from pathlib import Path
 import re
@@ -6,6 +6,8 @@ import subprocess
 import sys
 
 import pytest
+
+from tools.gen_index import BOJ_PROBLEM_RE, LINK_RE
 
 ROOT = Path(__file__).resolve().parent.parent
 EXAMPLE_RE = re.compile(r"<!-- RUNNABLE -->\s*```python\n(.*?)\n```", flags=re.S)
@@ -15,6 +17,26 @@ PYTHON_BLOCK_RE = re.compile(r"^```python[^\n]*\n(.*?)^```", flags=re.M | re.S)
 def documentation_paths():
     return [ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md")),
             *sorted(ROOT.glob("lv*/*/*/README.md"))]
+
+
+def test_blind_review_problems_are_separate_from_practice():
+    def problem_ids(text):
+        links = LINK_RE.findall(text)
+        return {match[1] for link in links if (match := BOJ_PROBLEM_RE.fullmatch(link))}
+
+    final = problem_ids((ROOT / "docs" / "contest-review.md").read_text(encoding="utf-8"))
+    assert final, "기출 종합 평가에 백준 문제 링크가 필요합니다"
+    review = (ROOT / "docs" / "reference-guide.md").read_text(encoding="utf-8")
+    assert not final & problem_ids(review), "기출 종합 평가와 레벨 복습에 같은 문제가 있습니다"
+
+    held_out = final.copy()
+    for section in re.split(r"^### Lv\d+[^\n]*$", review, flags=re.M)[1:]:
+        second = re.search(r"^\*\*2번\*\* (.+)$", section, flags=re.M)
+        assert second and problem_ids(second[1]), "각 레벨의 두 번째 복습 문제를 확인하세요"
+        held_out.update(problem_ids(second[1]))
+    for path in ROOT.glob("lv*/*/*/problems.md"):
+        overlap = held_out & problem_ids(path.read_text(encoding="utf-8"))
+        assert not overlap, f"{path.relative_to(ROOT)}: 종합 평가에서 처음 풀어야 할 문제 {sorted(overlap)}"
 
 
 def examples():

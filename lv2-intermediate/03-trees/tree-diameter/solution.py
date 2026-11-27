@@ -99,8 +99,7 @@ def tree_diameter_dp(n: int, edges: list[Edge]) -> int:
 
 
 def eccentricities(n: int, edges: list[Edge]) -> list[int]:
-    """각 정점에서 가장 먼 정점까지의 거리. 어떤 정점에서든 가장 먼 정점은 지름의 두 끝점 중 하나이므로
-    max(u 까지의 거리, v 까지의 거리) 로 구한다. BFS 두 번이면 모든 정점의 답이 나온다."""
+    """각 정점의 이심률. 지름의 두 끝점까지 거리를 구해 그중 큰 값을 택한다."""
     if n == 0:
         return []
     if n == 1:
@@ -113,7 +112,7 @@ def eccentricities(n: int, edges: list[Edge]) -> list[int]:
 
 
 def tree_centers(n: int, edges: list[Edge]) -> list[int]:
-    """트리의 중심: 가장 먼 정점까지의 거리가 최소인 정점 (한 개 또는 인접한 두 개). 지름 경로의 가운데에 있다."""
+    """이심률이 최소인 정점을 모두 구한다. 0인 간선이 있으면 세 개 이상일 수 있다."""
     ecc = eccentricities(n, edges)
     if not ecc:
         return []

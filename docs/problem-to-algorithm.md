@@ -19,8 +19,12 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | N ≤ 40이라 2^N은 크지만 2^(N/2)은 된다 | [중간에서 만나기](../lv3-advanced/06-query-techniques/meet-in-the-middle/) |
 | 정렬된 데이터에서 값을 찾는다 | [이분 탐색](../lv1-elementary/03-binary-search/binary-search/), [lower/upper bound](../lv1-elementary/03-binary-search/lower-upper-bound/) |
 | "조건을 만족하는 최솟값/최댓값"이고 답을 정하면 가능한지 판정할 수 있다 | [매개변수 탐색](../lv2-intermediate/08-search-techniques/parametric-search/) |
+| 연속인 단조 함수의 근을 허용 오차 안에서 찾거나, 한 번 내려갔다 올라오는 함수의 최솟값을 찾는다 | [수치 탐색과 오차](../lv2-intermediate/08-search-techniques/numerical-search/) |
 | 격자·그래프에서 갈 수 있는지, 영역이 몇 개인지 | [DFS](../lv1-elementary/05-graph-basics/dfs/), [BFS](../lv1-elementary/05-graph-basics/bfs/), [연결 요소](../lv1-elementary/05-graph-basics/connected-components/) |
+| 한 턴에 모든 칸에서 확산이나 이동이 일어나고 다음 턴에 다시 반복한다 | [격자의 동시 갱신](../lv1-elementary/05-graph-basics/synchronous-grid/) |
 | 가중치 없는 그래프에서 최소 이동 횟수 | [BFS](../lv1-elementary/05-graph-basics/bfs/) |
+| 여러 지점의 위험이 동시에 퍼지고 그 전에 탈출해야 한다 | [다중 시작점 BFS와 위험 확산](../lv1-elementary/05-graph-basics/multi-source-bfs/) |
+| 이동 비용은 같고, 같은 칸에서도 가진 열쇠나 남은 벽 파괴 횟수에 따라 다음 이동이 달라진다 | [상태 공간 BFS](../lv2-intermediate/01-shortest-path/state-space-bfs/) |
 
 ### 그래프
 
@@ -28,8 +32,13 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 |---|---|
 | 최단 거리 / 최소 비용 경로 | [최단 경로 비교표](../lv2-intermediate/01-shortest-path/)에서 가중치 조건으로 선택 ([다익스트라](../lv2-intermediate/01-shortest-path/dijkstra/), [벨만-포드](../lv2-intermediate/01-shortest-path/bellman-ford/), [플로이드-워셜](../lv2-intermediate/01-shortest-path/floyd-warshall/)) |
 | 가중치가 0 또는 1 | [0-1 BFS](../lv2-intermediate/01-shortest-path/zero-one-bfs/) |
+| 가중치는 음이 아니며 같은 정점에서도 포장 횟수나 지금까지 만난 최저 단가에 따라 이후 비용이 달라진다 | [상태 확장 다익스트라](../lv3-advanced/03-graph-advanced/state-space-dijkstra/) |
 | 같은 그룹인지 / 그룹 합치기 | [Union-Find](../lv2-intermediate/02-graph-algorithms/union-find/) |
+| 집합을 반복해서 합친 뒤 서로 다른 색이나 실제 원소 목록을 유지한다 | [작은 집합을 큰 집합에 합치기](../lv3-advanced/03-graph-advanced/small-to-large/) |
+| 두 원소의 값 차이가 차례로 주어지고, 연결된 두 원소 사이의 차이를 묻는다 | [가중 유니온 파인드](../lv3-advanced/03-graph-advanced/weighted-union-find/) |
 | 작업의 선후 관계, 순서 정하기, 사이클 판정 | [위상 정렬](../lv2-intermediate/02-graph-algorithms/topological-sort/) |
+| 각 정점에서 다음 정점이 하나로 정해져 있고, 순환에 든 정점이나 k번 이동한 위치를 묻는다 | [함수 그래프와 반복 합성](../lv2-intermediate/02-graph-algorithms/functional-graph/) |
+| 모든 간선을 한 번씩 써서 경로를 만들어야 한다. 정점은 다시 방문할 수 있다 | [오일러 경로와 회로](../lv2-intermediate/02-graph-algorithms/eulerian-trail/) |
 | 모든 정점을 최소 비용으로 연결 | [크루스칼](../lv2-intermediate/02-graph-algorithms/kruskal/), [프림](../lv2-intermediate/02-graph-algorithms/prim/) |
 | 두 집합으로 나눌 수 있는가 (이분 그래프 판정) | [이분 그래프](../lv2-intermediate/02-graph-algorithms/bipartite-graph/) |
 | 서로 갈 수 있는 정점끼리의 묶음 (방향 그래프) | [강한 연결 요소](../lv3-advanced/03-graph-advanced/scc/) |
@@ -48,6 +57,8 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 |---|---|
 | 트리 순회, 부모·깊이·서브트리 | [트리](../lv1-elementary/05-graph-basics/tree/), [트리 순회](../lv1-elementary/05-graph-basics/tree-traversal/) |
 | 서브트리별 값을 합쳐 답을 구한다 | [트리 DP](../lv2-intermediate/03-trees/tree-dp/) |
+| 루트가 고정된 트리에서 한 정점의 모든 자손을 함께 갱신하거나 그 합을 반복해서 묻는다 | [서브트리 평탄화](../lv3-advanced/03-graph-advanced/subtree-flattening/) |
+| 모든 정점을 한 번씩 루트로 삼아 같은 값을 구한다. 이웃으로 루트를 바꾸면 바뀌는 기여를 계산할 수 있다 | [리루팅](../lv2-intermediate/03-trees/rerooting/) |
 | 가장 먼 두 정점 | [트리의 지름](../lv2-intermediate/03-trees/tree-diameter/) |
 | 두 정점의 공통 조상, 경로의 정점 | [LCA](../lv3-advanced/03-graph-advanced/lca/) |
 | 트리의 경로·서브트리에 갱신과 질의 | [HLD](../lv4-expert/02-tree-decomposition/heavy-light-decomposition/) |
@@ -65,6 +76,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 값이 바뀌지 않는 배열의 구간 최솟값 | [희소 배열](../lv3-advanced/01-range-query-structures/sparse-table/) |
 | 구간의 `k`번째 수 / 구간 안의 값 개수 | [웨이블릿 트리](../lv4-expert/03-advanced-data-structures/wavelet-tree/), [퍼시스턴트 세그먼트 트리](../lv4-expert/03-advanced-data-structures/persistent-segment-tree/), [머지 소트 트리](../lv4-expert/03-advanced-data-structures/merge-sort-tree/) |
 | 구간 질의가 많고 구간 이동 비용이 작다 (오프라인) | [모스 알고리즘](../lv3-advanced/06-query-techniques/mos-algorithm/), [제곱근 분할](../lv3-advanced/06-query-techniques/sqrt-decomposition/) |
+| 갱신 순서를 미리 알고 질의마다 조건을 처음 만족하는 시점을 찾는다. 한 번 참이 된 조건은 계속 참이다 | [병렬 이분 탐색](../lv4-expert/03-advanced-data-structures/parallel-binary-search/) |
 | 수열의 중간 삽입·삭제·구간 뒤집기 | [트립](../lv4-expert/03-advanced-data-structures/treap/), [스플레이 트리](../lv4-expert/03-advanced-data-structures/splay-tree/) |
 | 값의 범위가 크다 (좌표만 쓰인다) | [좌표 압축](../lv2-intermediate/08-search-techniques/coordinate-compression/) |
 | 가장 최근에 넣은 것부터 처리 | [스택](../lv1-elementary/01-data-structures/stack/), [단조 스택](../lv2-intermediate/08-search-techniques/monotonic-stack/) |
@@ -81,13 +93,19 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 |---|---|
 | 같은 부분 문제가 반복되고, 최댓값/최솟값/경우의 수를 묻는다 | [다이나믹 프로그래밍](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [배낭 문제](../lv2-intermediate/04-dynamic-programming/knapsack/) |
 | 매 순간 가장 좋아 보이는 선택이 전체 최적이 된다 (증명 필요) | [그리디](../lv1-elementary/07-algorithm-paradigms/greedy/) |
+| 한 작업에 하루가 걸린다. 마감 안에 끝낸 작업의 보상 합을 최대로 만들고 싶다 | [마감시간과 보상 최적화](../lv2-intermediate/09-problem-construction/deadline-scheduling/) |
+| 조건을 만족하는 문자열·순열 중 하나를 출력하고, 불가능하면 그 사실을 판정한다 | [구성 알고리즘](../lv2-intermediate/09-problem-construction/constructive-algorithms/) |
+| 사전순 K번째 답을 묻고, 접두사를 고정했을 때 남은 답의 수를 계산할 수 있다 | [사전순 K번째 답 복원](../lv2-intermediate/04-dynamic-programming/lexicographic-unranking/) |
 | 수열의 증가하는 부분, 두 문자열의 공통 부분 | [LIS](../lv2-intermediate/04-dynamic-programming/lis/), [LCS](../lv2-intermediate/04-dynamic-programming/lcs/) |
 | 구간을 합치며 최적을 구한다 | [구간 DP](../lv2-intermediate/04-dynamic-programming/interval-dp/) |
 | 집합의 상태를 외판원처럼 방문 | [비트마스크 DP](../lv2-intermediate/04-dynamic-programming/bitmask-dp/) |
+| 모든 마스크에서 각각 그 부분마스크 또는 상위 마스크 전체의 빈도 합이 필요하다 | [부분집합 제타 변환과 SOS DP](../lv4-expert/06-misc/subset-zeta-transform/) |
+| 좁고 긴 격자를 차례로 채우며, 이미 채운 쪽에서 경계를 넘어온 타일만 기억하면 된다 | [프로필 DP](../lv3-advanced/07-dp-advanced/profile-dp/) |
+| 인접 구간을 합치는 최소 비용 문제에서 최적 분할점이 양옆 구간의 최적점 사이에 놓인다는 근거가 있다 | [크누스 최적화](../lv3-advanced/07-dp-advanced/knuth-optimization/) |
 | 문제를 반으로 나눠 같은 문제로 풀 수 있다 | [분할 정복](../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/) |
 | 자릿수마다 제약이 있는 수의 개수 | [자릿수 DP](../lv3-advanced/07-dp-advanced/digit-dp/) |
 | 기댓값을 구하고 상태 전이가 확률로 주어진다 | [기댓값 DP](../lv3-advanced/07-dp-advanced/expected-value-dp/) |
-| `dp[i] = min(dp[j] + cost(j, i))`, 최적 `j`가 단조 | [분할 정복 최적화](../lv3-advanced/07-dp-advanced/divide-and-conquer-optimization/) |
+| 층별 DP에서 이전 층의 분할점을 고른다. 같은 층에서 오른쪽으로 갈수록 최적 분할점이 단조롭게 이동한다 | [분할 정복 최적화](../lv3-advanced/07-dp-advanced/divide-and-conquer-optimization/) |
 | `dp[i] = min(dp[j] + b[j]·a[i])` 처럼 직선의 최솟값 | [볼록 껍질 트릭](../lv3-advanced/07-dp-advanced/convex-hull-trick/), [리 차오 트리](../lv4-expert/03-advanced-data-structures/li-chao-tree/) |
 | "정확히 `k`개 고르기"의 비용이 볼록이다 | [에일리언 트릭](../lv4-expert/06-misc/aliens-trick/) |
 | 수열을 정렬/단조하게 만드는 최소 비용(값 범위가 크다), 이웃 차 제한 | [기울기 트릭](../lv5-master/04-offline-dynamic/slope-trick/) |
@@ -101,6 +119,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 최대공약수, 최소공배수, 서로소 | [유클리드 호제법](../lv1-elementary/06-number-theory/euclidean-algorithm/), [서로소](../lv1-elementary/06-number-theory/relatively-prime/) |
 | 소수 판별, 소수 목록, 소인수분해 | [소수 판별](../lv0-basics/02-number-theory/naive-prime-check/), [에라토스테네스의 체](../lv1-elementary/06-number-theory/sieve-of-eratosthenes/), [소인수분해](../lv1-elementary/06-number-theory/prime-factorization/) |
 | 약수를 모든 수에 대해 | [약수 체](../lv1-elementary/06-number-theory/divisor-sieve/) |
+| 여러 조건 중 하나 이상을 만족하는 수를 센다. 일부 조건을 모두 만족하는 경우의 수는 쉽게 구한다 | [포함배제](../lv2-intermediate/06-number-theory/inclusion-exclusion/) |
 | 10^18 이하 수의 소수 판별 / 소인수분해 | [밀러-라빈](../lv4-expert/01-number-theory/miller-rabin/), [폴라드 로](../lv4-expert/01-number-theory/pollard-rho/) |
 | 큰 수의 나머지, 모듈러 역원 | [페르마의 소정리](../lv2-intermediate/06-number-theory/fermat-little-theorem/), [모듈러 역원](../lv2-intermediate/06-number-theory/modular-inverse/), [확장 유클리드](../lv3-advanced/02-number-theory/extended-euclidean-algorithm/) |
 | 조합의 나머지 (`nCr mod p`) | [조합 mod 소수](../lv2-intermediate/06-number-theory/ncr-mod/), 모듈러가 작으면 [뤼카 정리](../lv4-expert/01-number-theory/lucas-theorem/) |
@@ -112,6 +131,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | `n ≤ 10^10`의 소수 개수, `Σφ`, `Σσ` 같은 곱셈적 함수의 누적합 | [민-25 체](../lv5-master/03-algebra/min-25-sieve/) |
 | 돌 게임·승패 판정(합 게임) | [스프라그-그런디](../lv4-expert/06-misc/sprague-grundy/) |
 | 정수의 이진 표현, XOR | [비트 연산자](../lv1-elementary/09-bit-manipulation/bitwise-operators/) |
+| 주어진 수의 부분집합으로 목표 XOR를 만들 수 있는지, 또는 만들 수 있는 최댓값을 묻는다 | [XOR 선형 기저](../lv4-expert/03-advanced-data-structures/xor-basis/) |
 
 ### 문자열
 
@@ -119,8 +139,10 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 |---|---|
 | 문자열에서 패턴 찾기 | [KMP](../lv2-intermediate/07-strings/kmp/), [라빈-카프](../lv2-intermediate/07-strings/rabin-karp/), [Z 알고리즘](../lv3-advanced/05-strings-advanced/z-algorithm/) |
 | 접두사 검색, 사전 | [트라이](../lv2-intermediate/07-strings/trie/) |
+| 괄호와 우선순위가 있는 수식을 후위 표기로 바꾸거나 평가한다 | [중위 표기식 파싱](../lv1-elementary/01-data-structures/infix-parsing/) |
 | 여러 패턴을 한 번에 찾기 | [아호-코라식](../lv3-advanced/05-strings-advanced/aho-corasick/) |
 | 가장 긴 팰린드롬 부분 문자열 | [매내처](../lv3-advanced/05-strings-advanced/manacher/) |
+| 서로 다른 회문을 한 번씩 세거나 회문마다 등장 횟수를 집계한다 | [회문 트리](../lv4-expert/05-strings/palindromic-tree/) |
 | 부분 문자열의 개수·사전순·가장 긴 공통 부분 | [접미사 배열과 LCP](../lv3-advanced/05-strings-advanced/suffix-array-lcp/), [접미사 자동자](../lv4-expert/05-strings/suffix-automaton/) |
 
 ### 기하
@@ -128,6 +150,8 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 문제의 신호 | 후보 |
 |---|---|
 | 세 점의 방향, 선분이 겹치는지 | [CCW](../lv3-advanced/04-geometry/ccw/), [선분 교차](../lv3-advanced/04-geometry/segment-intersection/) |
+| 평면에서 가장 가까운 두 입력 점 사이의 거리를 구한다 | [최근접 점 쌍](../lv3-advanced/04-geometry/closest-pair/) |
+| 축에 평행한 직사각형이 많이 겹칠 때, 한 번이라도 덮인 부분의 전체 넓이를 구한다 | [직사각형 합집합 스위핑](../lv3-advanced/04-geometry/rectangle-union-sweep/) |
 | 점들을 모두 감싸는 가장 작은 볼록 다각형 | [볼록 껍질](../lv3-advanced/04-geometry/convex-hull/) |
 | 반평면들의 공통 영역, 2차원 선형 계획 | [반평면 교집합](../lv4-expert/06-misc/half-plane-intersection/) |
 

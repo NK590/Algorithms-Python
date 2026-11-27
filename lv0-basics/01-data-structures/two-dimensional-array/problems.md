@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Number Spiral](https://cses.fi/problemset/task/1071) | 핵심 연습 | 행과 열의 규칙을 좌표로 표현한다 |
-| 2 | [AOJ — Matrix Multiplication](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ITP1_7_D) | 핵심 연습 | 행·열 순서와 독립적인 2차원 리스트를 연습한다 |
-| 3 | [CSES — Counting Rooms](https://cses.fi/problemset/task/1192) | 핵심 연습 | 격자 표현을 그래프 탐색으로 확장한다 |
+| 1 | [백준 2738 행렬 덧셈](https://acmicpc.net/problem/2738) | 행·열 인덱스 | 두 행렬에서 행과 열 번호가 같은 원소끼리 더하고 결과를 행 단위로 출력한다. |
+| 2 | [백준 2566 최댓값](https://acmicpc.net/problem/2566) | 격자 순회 | 최댓값과 함께 행·열 위치를 기록한다. 모든 원소가 0인 격자에서도 좌표가 올바른지 검사한다. |
+| 3 | [백준 10798 세로읽기](https://acmicpc.net/problem/10798) | 불규칙한 격자 | 길이가 다른 다섯 줄을 열 우선으로 읽는다. 현재 열이 각 줄의 범위 안에 있을 때만 문자를 꺼낸다. |
 
 ## 연습 순서
 

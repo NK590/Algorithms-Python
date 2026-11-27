@@ -1,17 +1,14 @@
 # 연습문제 — 플로이드-워셜
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
 [문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Shortest Routes II](https://cses.fi/problemset/task/1672) | 핵심 연습 | 중간 정점을 차례로 허용해 모든 쌍의 거리를 갱신한다 |
-| 2 | [AOJ — All Pairs Shortest Path](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=GRL_1_C) | 핵심 연습 | 음수 간선과 음의 사이클을 포함한 모든 쌍 최단 경로를 처리한다 |
-| 3 | [LeetCode 1334 Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | 모든 쌍 + 조건 | 임계 거리 이내의 도시 수. 동점이면 번호가 큰 도시 |
+| 1 | [백준 11403 경로 찾기](https://acmicpc.net/problem/11403) | 도달 가능성 | 정점 k를 거쳐 i에서 j로 갈 수 있는지 갱신한다. 길이가 양수인 경로를 묻는다는 점에 주의한다. |
+| 2 | [백준 11404 플로이드](https://acmicpc.net/problem/11404) | 모든 쌍의 최단 거리 | 같은 두 도시에 여러 버스가 있으면 최저 요금으로 초기화한 뒤 중간 도시를 하나씩 허용한다. |
+| 3 | [백준 1956 운동](https://acmicpc.net/problem/1956) | 최단 사이클 | 한쪽으로 가는 최단 거리와 돌아오는 최단 거리를 결합해 방향 사이클의 최소 길이를 구한다. |
+| 4 | [백준 11780 플로이드 2](https://acmicpc.net/problem/11780) | 경로 복원 | 비용을 줄일 때 첫 이동 도시도 함께 갱신해 실제 방문 경로를 출력한다. |
 
-## 연습 순서
+## 풀이 뒤 확인
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+대각선을 모두 0으로 둔 거리 표에서 최솟값만 읽으면 1956의 답이 되지 않는 이유는 무엇인가요? 두 도시를 왕복하는 작은 그래프로 확인해 보세요.

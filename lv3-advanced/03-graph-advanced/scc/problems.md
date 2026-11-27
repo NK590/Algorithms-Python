@@ -6,13 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Planets and Kingdoms](https://cses.fi/problemset/task/1683) | 핵심 연습 | 정점을 강한 연결 요소 번호로 묶는다 |
-| 2 | [Library Checker — Strongly Connected Components](https://judge.yosupo.jp/problem/scc) | 핵심 연습 | 축약 DAG의 위상 순서 조건을 확인한다 |
-| 3 | [CSES — Flight Routes Check](https://cses.fi/problemset/task/1682) | 선행 연습 | 선행으로 정방향·역방향 도달성을 비교한다 |
-| 4 | [LeetCode 802 Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | 사이클에 닿지 않는 정점 | 사이클에 속하거나 사이클로 이어지는 정점을 제외. 간선을 뒤집은 위상 정렬이나 SCC로 풀린다 |
+| 1 | [백준 2150 Strongly Connected Component](https://acmicpc.net/problem/2150) | 분해 결과 출력 | 강한 연결 요소를 구한 뒤 요소 내부와 요소 사이의 출력 순서를 맞춘다. |
+| 2 | [백준 4196 도미노](https://acmicpc.net/problem/4196) | 축약 그래프의 진입 차수 | SCC를 하나의 정점으로 압축하고 다른 요소에서 들어오는 간선이 없는 요소를 센다. |
+| 3 | [백준 3977 축구 전술](https://acmicpc.net/problem/3977) | 유일한 시작 요소 | 진입 차수 0인 요소가 하나인지 검사하고 그 요소의 모든 정점을 복원한다. |
+| 4 | [백준 4013 ATM](https://acmicpc.net/problem/4013) | 축약 DAG 위의 DP | 요소마다 얻는 돈을 합치고 출발 요소에서 도달 가능한 식당까지 최대 금액을 전파한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+사이클 두 개를 한 방향 간선 하나로만 잇고 요소를 축약해 보세요. 시작 요소에서 도달할 수 없는 높은 가중치가 경로 DP에 섞이지 않는지도 확인하세요.

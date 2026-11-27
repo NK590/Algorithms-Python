@@ -9,7 +9,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - path_sum / path_max: make_root(u), access(v) 후 v 의 스플레이 트리 전체가 u–v 경로이므로 집계값을 읽는다. path_add(u, v, d): 같은 서브트리에 지연 덧셈.
 - lca(root, u, v): make_root(root) 뒤 access(u) 후 access(v) 의 마지막 스플레이 지점이 LCA.
 - 정점 번호는 0 부터 (내부는 1 부터). 모든 연산이 반복문이라 사슬 모양 트리에서도 재귀 깊이 문제가 없다.
-- 직접 실행하면 Library Checker "Dynamic Tree Vertex Add Path Sum" 형식 — `N Q`, 정점 값, 간선 N-1 개, 질의 `0 u v w x`(간선 (u,v) 를 끊고 (w,x) 를 잇는다) / `1 p x`(a_p += x) / `2 u v`(경로 합) — 를 처리합니다.
+- 직접 실행하면 동적 트리의 경로 합 예제 형식 — `N Q`, 정점 값, 간선 N-1 개, 질의 `0 u v w x`(간선 (u,v) 를 끊고 (w,x) 를 잇는다) / `1 p x`(a_p += x) / `2 u v`(경로 합) — 를 처리합니다.
 """
 import sys
 from typing import Optional, Sequence

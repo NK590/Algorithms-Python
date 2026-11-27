@@ -6,12 +6,12 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Dice Combinations](https://cses.fi/problemset/task/1633) | 핵심 연습 | 마지막 행동으로 경우의 수 점화식을 세운다 |
-| 2 | [AtCoder — Frog 1](https://atcoder.jp/contests/dp/tasks/dp_a) | 핵심 연습 | 현재 위치에 도달하는 최소 비용을 정의한다 |
-| 3 | [AtCoder — Frog 2](https://atcoder.jp/contests/dp/tasks/dp_b) | 핵심 연습 | 이전 상태를 더 넓게 탐색해 전이를 일반화한다 |
-| 4 | [LeetCode 509 Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | 기본형 | 세 가지 구현(재귀·메모이제이션·표)을 모두 써 본다 |
-| 5 | [LeetCode 70 Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 점화식 | 마지막 걸음이 1칸/2칸. `climb_stairs` |
-| 6 | [LeetCode 746 Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 최솟값 | `dp[i] = cost[i] + min(dp[i−1], dp[i−2])` |
+| 1 | [백준 2748 피보나치 수 2](https://acmicpc.net/problem/2748) | 표 채우기 | 같은 피보나치 항을 여러 번 호출하는 대신 앞선 두 항으로 다음 항을 한 번씩 계산한다. |
+| 2 | [백준 11726 2×n 타일링](https://acmicpc.net/problem/11726) | 경우의 수 | 오른쪽 끝의 타일 배치로 경우를 나누고 각 단계에서 10007로 나눈 나머지를 저장한다. |
+| 3 | [백준 1463 1로 만들기](https://acmicpc.net/problem/1463) | 최소 연산 | 1을 빼는 선택과 나누어떨어질 때의 나눗셈 선택만 비교해 최소 연산 수를 구한다. |
+| 4 | [백준 9095 1, 2, 3 더하기](https://acmicpc.net/problem/9095) | 점화식 구성 | 마지막에 더한 수가 1, 2, 3일 때를 나눠 작은 수의 해를 합친다. |
+| 5 | [백준 1003 피보나치 함수](https://acmicpc.net/problem/1003) | 여러 값의 상태 | 각 피보나치 호출에서 0과 1이 출력되는 횟수를 한 쌍으로 저장해 재사용한다. |
+| 6 | [백준 10844 쉬운 계단 수](https://acmicpc.net/problem/10844) | 상태 확장 | 길이만으로 구분할 수 없는 수를 마지막 자릿수별로 나누어 인접 자릿수에서만 이어 붙인다. |
 
 ## 연습 순서
 

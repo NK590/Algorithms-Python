@@ -6,16 +6,12 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Counting Patterns](https://cses.fi/problemset/task/2103) | 핵심 연습 | 여러 패턴의 등장 여부를 실패 링크로 전달한다 |
-| 2 | [CSES — Pattern Positions](https://cses.fi/problemset/task/2104) | 핵심 연습 | 첫 등장 위치도 상태 정보로 누적한다 |
-| 3 | [LeetCode 1032 Stream of Characters](https://leetcode.com/problems/stream-of-characters/) | 글자 스트림 | 글자를 하나씩 넣으며 현재 노드를 유지하고, 그 노드에서 패턴이 끝나는지(`has_output`)를 답한다 |
-| 4 | [Codeforces 963D Frequency of String](https://codeforces.com/problemset/problem/963/D) | 패턴별 모든 위치 | 패턴 총 길이의 제약 덕분에 서로 다른 길이가 적다는 점을 쓴다. `find_all`의 출력량 |
-| 5 | [Codeforces 346B Lucky Common Subsequence](https://codeforces.com/problemset/problem/346/B) | 패턴 하나의 오토마톤 + DP | 금지 문자열 하나를 부분 문자열로 포함하지 않는 LCS. 오토마톤 노드를 DP 상태에 넣는다 |
-| 6 | [Codeforces 86C Genetic engineering](https://codeforces.com/problemset/problem/86/C) | 길이 `L` 문자열 개수 | 패턴이 나타난 곳들로 모든 글자가 덮이는 문자열의 수. 노드와 "아직 덮이지 않은 끝 길이"를 상태로 |
-| 7 | [Codeforces 696D Legen...](https://codeforces.com/problemset/problem/696/D) | 오토마톤 + 행렬 거듭제곱 | 길이가 매우 큰 경우. (max, +) 행렬의 거듭제곱. [행렬 거듭제곱](../../07-dp-advanced/matrix-exponentiation/)을 읽은 뒤에 |
+| 1 | [백준 9250 문자열 집합 판별](https://acmicpc.net/problem/9250) | 포함 여부 | 현재 상태와 실패 링크가 가리키는 접미 상태 중 하나라도 패턴의 끝인지 확인한다. |
+| 2 | [백준 10256 돌연변이](https://acmicpc.net/problem/10256) | 패턴 생성과 중복 | 마커의 한 구간을 뒤집어 만든 서로 다른 문자열을 등록하고 DNA에서 일치하는 위치를 센다. |
+| 3 | [백준 2809 아스키 거리](https://acmicpc.net/problem/2809) | 겹치는 출현 구간 | 각 끝점에서 매칭되는 가장 긴 타일의 구간을 표시하고 어떤 구간에도 덮이지 않는 칸을 센다. |
+| 4 | [백준 5905 악당 로봇](https://acmicpc.net/problem/5905) | 오토마톤과 DP | 작성한 길이와 현재 상태를 기준으로, 다음 문자를 골랐을 때 끝나는 패턴들의 점수를 누적한다. |
+| 5 | [백준 10538 빅 픽쳐](https://acmicpc.net/problem/10538) | 2차원 매칭 | 패턴의 각 행을 사전의 한 단어로 등록한다. 가로 매칭 결과를 행 번호로 바꾼 뒤 세로 방향에서는 KMP를 적용한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+패턴이 ab와 b이고 본문이 abab일 때 각 끝점에서 검출할 패턴을 적어 보세요. 하나라도 있는지, 몇 개인지, 몇 칸을 덮는지에 따라 같은 상태에서 필요한 출력 정보가 달라집니다.

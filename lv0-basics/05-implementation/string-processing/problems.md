@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Finding a Word](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ITP1_9_A) | 핵심 연습 | 토큰 단위 비교와 대소문자 정규화를 연습한다 |
-| 2 | [AOJ — Transformation](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ITP1_9_D) | 핵심 연습 | 부분 문자열의 치환·반전·출력 순서를 구현한다 |
-| 3 | [CSES — Palindrome Reorder](https://cses.fi/problemset/task/1755) | 핵심 연습 | 빈도 정보로 문자열을 재구성한다 |
+| 1 | [백준 1152 단어의 개수](https://acmicpc.net/problem/1152) | 토큰 분리 | 공백으로 단어를 나누고 단어 수를 센다. 공백만 입력된 경우도 확인한다. |
+| 2 | [백준 2941 크로아티아 알파벳](https://acmicpc.net/problem/2941) | 여러 글자 패턴 | 같은 접미사를 공유하는 패턴을 구분해 크로아티아 알파벳 한 글자당 한 번만 센다. |
+| 3 | [백준 1316 그룹 단어 체커](https://acmicpc.net/problem/1316) | 연속 구간 | 문자가 바뀌는 시점에 이미 끝난 문자 구간이 다시 나타나는지 검사한다. |
 
 ## 연습 순서
 

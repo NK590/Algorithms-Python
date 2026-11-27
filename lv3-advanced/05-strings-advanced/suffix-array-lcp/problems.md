@@ -6,15 +6,12 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [Library Checker — Suffix Array](https://judge.yosupo.jp/problem/suffixarray) | 핵심 연습 | 접미사 인덱스를 사전순으로 정렬한다 |
-| 2 | [CSES — Distinct Substrings](https://cses.fi/problemset/task/2105) | 핵심 연습 | LCP가 중복 부분 문자열을 얼마나 제거하는지 계산한다 |
-| 3 | [LeetCode 718 Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | 두 수열의 가장 긴 공통 부분 배열 | `O(nm)` DP로 풀리고, 접미사 배열로도 푼다. 정수 리스트를 그대로 넣어 본다 |
-| 4 | [LeetCode 1044 Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | 가장 긴 중복 부분 문자열 | 길이 3·10⁴. 해시 + 이진 탐색이 정석이지만 `longest_repeated_substring`도 된다 |
-| 5 | [AtCoder ACL Practice I - Number of Substrings](https://atcoder.jp/contests/practice2/tasks/practice2_i) | 서로 다른 부분 문자열 수 | 접미사 배열 + LCP의 기본형. 답이 `n(n+1)/2` 근처까지 커져 32비트 정수를 쓰는 언어에서는 64비트가 필요하다 |
-| 6 | [Codeforces 123D String](https://codeforces.com/problemset/problem/123/D) | 부분 문자열의 출현 횟수 제곱의 합 | 서로 다른 부분 문자열마다 `occ²`를 더한다. `lcp`를 스택으로 합쳐 구간별 계산 |
+| 1 | [백준 11656 접미사 배열](https://acmicpc.net/problem/11656) | 선행 · 접미사 순서 | 작은 문자열의 접미사를 직접 정렬한 결과와 접미사 배열의 시작 위치를 대조한다. |
+| 2 | [백준 9248 Suffix Array](https://acmicpc.net/problem/9248) | 배열과 LCP | 사전순으로 이웃한 두 접미사의 공통 접두사 길이를 구하고 문제의 1 기반 출력 형식에 맞춘다. |
+| 3 | [백준 1605 반복 부분문자열](https://acmicpc.net/problem/1605) | 가장 긴 반복 | 반복되는 부분 문자열을 공유하는 접미사들은 연속한다는 점에서 최대 LCP를 구한다. |
+| 4 | [백준 11479 서로 다른 부분 문자열의 개수 2](https://acmicpc.net/problem/11479) | 중복 제거 | 각 접미사가 새로 제공하는 부분 문자열 수를 길이에서 직전 접미사와의 LCP를 뺀 값으로 계산한다. |
+| 5 | [백준 9249 최장 공통 부분 문자열](https://acmicpc.net/problem/9249) | 두 문자열 결합 | 구분자를 넣은 접미사 배열에서 서로 다른 원본의 이웃 접미사를 비교해 실제 부분 문자열까지 복원한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+banana의 접미사를 손으로 정렬하고 이웃한 접미사의 LCP를 적어 보세요. 새 접미사를 추가할 때 직전 접미사와 공유하는 길이만큼 중복이 생깁니다.

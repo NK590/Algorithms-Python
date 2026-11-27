@@ -6,16 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [Library Checker — Point Add Range Sum](https://judge.yosupo.jp/problem/point_add_range_sum) | 핵심 연습 | 점 갱신과 반열린 구간 합을 구현한다 |
-| 2 | [CSES — Dynamic Range Sum Queries](https://cses.fi/problemset/task/1648) | 핵심 연습 | 질의 입력을 인덱스 규칙에 맞춰 변환한다 |
-| 3 | [CSES — List Removals](https://cses.fi/problemset/task/1749) | 심화·응용 | 심화로 누적 개수에서 k번째 살아 있는 원소를 찾는다 |
-| 4 | [LeetCode 307 Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | 기본형 | 점 갱신 + 구간 합. `FenwickTree.from_list`, `set`, `range_sum` |
-| 5 | [LeetCode 315 Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | 압축 + 개수 세기 | `count_smaller_after` |
-| 6 | [LeetCode 493 Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | 변형된 역순쌍 | `a[i] > 2·a[j]`인 쌍. 압축할 때 `2·a[j]`도 함께 좌표에 포함 |
-| 7 | [LeetCode 2179 Count Good Triplets in an Array](https://leetcode.com/problems/count-good-triplets-in-an-array/) | 두 순열 | 두 순열에서 모두 순서가 같은 세 쌍. 가운데 원소를 기준으로 왼쪽/오른쪽 개수를 곱한다 |
+| 1 | [백준 12837 가계부 (Hard)](https://acmicpc.net/problem/12837) | 점 증가와 구간 합 | 한 날짜의 수입·지출을 더하고 두 접두 합의 차로 기간 합을 구한다. |
+| 2 | [백준 2042 구간 합 구하기](https://acmicpc.net/problem/2042) | 값 대입 | 새 값과 원래 값의 차이를 구해 펜윅 트리의 증가 연산으로 바꾼다. |
+| 3 | [백준 1517 버블 소트](https://acmicpc.net/problem/1517) | 역순쌍 | 좌표를 압축하고 이미 읽은 수 중 현재 값보다 큰 수의 개수를 누적한다. |
+| 4 | [백준 2243 사탕상자](https://acmicpc.net/problem/2243) | 빈도와 순위 선택 | 사탕 개수를 빈도로 저장하고 누적 빈도가 목표 순위에 처음 도달하는 맛을 찾는다. |
+| 5 | [백준 11658 구간 합 구하기 3](https://acmicpc.net/problem/11658) | 2차원 확장 | 두 축에서 각각 인덱스를 이동해 점을 갱신하고 네 개의 접두 합으로 직사각형 합을 구한다. |
+| 6 | [백준 10999 구간 합 구하기 2](https://acmicpc.net/problem/10999) | 구간 갱신과 구간 합 | 구간 증가가 각 접두 합에 미치는 영향을 두 펜윅 트리에 나누어 저장한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+첫 칸과 마지막 칸을 갱신하고 질의 양끝이 같은 경우를 배열의 직접 합산 결과와 비교하세요. 순위 찾기는 누적 빈도가 감소하지 않을 때 사용할 수 있습니다.

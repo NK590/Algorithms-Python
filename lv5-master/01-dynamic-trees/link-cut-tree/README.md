@@ -95,7 +95,7 @@ def cut(self, u, v):
 
 - 회전에서 조부모의 자식 포인터는 `p`가 스플레이 루트가 아닐 때만 바꿉니다 (`p`가 루트이면 조부모는 경로 부모라 자식 포인터를 건드리면 안 됩니다).
 - `LinkCutTree(values)`: `link`, `cut`, `connected`, `find_root`, `make_root`, `path_sum`, `path_max`, `path_length`, `path_add(u, v, delta)`, `set_value`, `add_value`, `get_value`, `lca(root, u, v)`. 정점은 0부터. 모든 연산이 반복문이라 사슬 모양에서도 재귀 깊이 문제가 없습니다.
-- 직접 실행하면 Library Checker "Dynamic Tree Vertex Add Path Sum" 형식 — `N Q`, 정점 값, 간선 `N − 1`개, 질의 `0 u v w x`(간선 `(u,v)`를 끊고 `(w,x)`를 잇는다) / `1 p x`(`a_p += x`) / `2 u v`(경로 합) — 을 처리합니다.
+- 직접 실행하면 동적 트리의 경로 합 예제 형식 — `N Q`, 정점 값, 간선 `N − 1`개, 질의 `0 u v w x`(간선 `(u,v)`를 끊고 `(w,x)`를 잇는다) / `1 p x`(`a_p += x`) / `2 u v`(경로 합) — 을 처리합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -139,7 +139,7 @@ def cut(self, u, v):
 
 ## 8. 연습문제
 
-[problems.md](problems.md)에 쉬운 것부터 어려운 순서로 정리했습니다.
+[백준 연습문제](problems.md)에서 고정 트리의 경로 집계를 익힌 뒤, 간선을 잇거나 끊는 문제로 넘어갑니다.
 
 ## 9. 다음 단계
 

@@ -6,20 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AtCoder — Digit Sum](https://atcoder.jp/contests/dp/tasks/dp_s) | 핵심 연습 | 자릿수 합의 나머지와 상한 일치 여부를 상태로 둔다 |
-| 2 | [LeetCode 233 Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | 숫자 `1`의 출현 횟수 | `count_digit_occurrences(n, 1)`. 기본형 |
-| 3 | [AtCoder ABC007 D 禁止された数字](https://atcoder.jp/contests/abc007/tasks/abc007_4) | 4 또는 9가 들어간 수의 개수 | 구간 `[A, B]` = `f(B) − f(A−1)`. 금지 숫자 두 개 |
-| 4 | [LeetCode 357 Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | 모든 자릿수가 다른 수 | `10ⁿ` 미만이라 상한이 없다. 조합으로도 풀리지만 자릿수 DP + 사용한 숫자 비트마스크의 입문 |
-| 5 | [LeetCode 600 Non-negative Integers without Consecutive Ones](https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/) | 이진수에서 `11`이 없는 수 | `count_binary_without_adjacent_ones`. `0`을 포함한다는 점에 주의 |
-| 6 | [LeetCode 902 Numbers At Most N Given Digit Set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/) | 주어진 숫자들로만 만든 수 | 쓸 수 있는 숫자 집합 제약. 길이가 짧은 수를 따로 세는 부분을 직접 구현해 본다 |
-| 7 | [LeetCode 1012 Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/) | 같은 숫자가 반복되는 수 | 전체 − (모든 자릿수가 다른 수) |
-| 8 | [LeetCode 2376 Count Special Integers](https://leetcode.com/problems/count-special-integers/) | 모든 자릿수가 다른 수 (상한 있음) | 사용한 숫자의 집합을 상태로. tight와 비트마스크 결합 |
-| 9 | [LeetCode 2719 Count of Integers](https://leetcode.com/problems/count-of-integers/) | 구간 `[num1, num2]` + 자릿수 합 범위 | `f(num2) − f(num1 − 1)`. `num1`이 문자열이라 `num1 − 1`의 처리 |
-| 10 | [AtCoder ABC135 D Digits Parade](https://atcoder.jp/contests/abc135/tasks/abc135_d) | `?`가 섞인 문자열을 13으로 나눈 나머지가 5 | 위치마다 숫자를 고르는 DP. 나머지를 상태로 (`count_multiples`의 기본형) |
-| 11 | [Codeforces 55D Beautiful numbers](https://codeforces.com/problemset/problem/55/D) | 0이 아닌 모든 자릿수로 나누어떨어지는 수 | 상태에 LCM(2520의 약수)과 나머지. 상태 수를 줄이는 아이디어 |
+| 1 | [백준 9527 1의 개수 세기](https://acmicpc.net/problem/9527) | 이진 상한 | 상한과 같은 접두사인지 추적하며 경우의 수와 등장한 1의 총수를 함께 누적하고 구간 차를 취한다. |
+| 2 | [백준 1081 합](https://acmicpc.net/problem/1081) | 자릿수 합 누적 | 같은 접두사 상태에서 만들어지는 수의 개수와 자릿수 합을 함께 갱신한다. |
+| 3 | [백준 1019 책 페이지](https://acmicpc.net/problem/1019) | 선행 0 | 아직 첫 자리를 고르지 않은 상태를 구분해 자릿수별 출현 횟수에서 선행 0을 제외한다. |
+| 4 | [백준 1040 정수](https://acmicpc.net/problem/1040) | 사용한 숫자 집합과 복원 | 사용한 서로 다른 숫자를 마스크로 저장하고 하한 이상인 수 중 조건을 만족하는 가장 작은 수를 복원한다. |
+| 5 | [백준 10802 369 게임](https://acmicpc.net/problem/10802) | 긴 십진 문자열 | 3·6·9 사용 여부와 3으로 나눈 나머지를 추적한다. 십만 자리까지의 상한을 문자열로 처리하고 두 조건을 모두 만족할 때 한 번만 센다. |
+| 6 | [백준 10034 Odometer](https://acmicpc.net/problem/10034) | 중복 집계의 보정 | 후보 숫자 하나가 전체 자릿수의 절반 이상인지 세고 서로 다른 두 후보가 정확히 절반씩인 경우의 중복을 제거한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+9, 10, 99, 100을 상한으로 모든 수를 직접 나열하세요. 선행 0을 세는지, 상한을 포함하는지, 구간 차를 계산할 때 0을 어떻게 처리하는지 확인할 수 있습니다.

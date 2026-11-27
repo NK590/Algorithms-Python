@@ -91,7 +91,7 @@ class SlopeTrick:
 
 - `SlopeTrick`: `add_x_minus_a`, `add_a_minus_x`, `add_abs`, `prefix_min`, `suffix_min`, `window_min(lo, hi)`, `shift(d)`, `argmin()`, `evaluate(x)`(변화점 수에 비례), `min_value`.
 - 응용: `min_cost_non_decreasing`, `min_cost_strictly_increasing`, `min_cost_bounded_difference(values, d)`, `narrow_rectangles(segments)`(층마다 구간이 이웃과 겹쳐야 할 때 총 이동 거리), `max_profit_buy_sell(prices)`.
-- 직접 실행하면 Codeforces 713C 형식 — `n`, 이어서 `n`개의 정수 — 를 받아 수열을 순증가하게 만드는 최소 ±1 횟수를 출력합니다.
+- 직접 실행하면 백준 13323번 형식 — `n`, 이어서 `n`개의 정수 — 를 받아 수열을 순증가하게 만드는 최소 ±1 횟수를 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -120,15 +120,15 @@ class SlopeTrick:
 
 ## 7. 변형과 응용
 
-- **사고팔기 (CF 865D)**: 하루 한 주씩 사고팔 수 있고 마지막에 주식이 없어야 할 때 최대 이익. 힙에 가격을 넣고 더 비싼 날이 오면 가장 싼 것을 팔되 판 값도 다시 넣는 그리디가 `L` 힙의 기울기 트릭과 같다.
-- **네로우 렉탱글즈 (ARC070 E)**: 층마다 구간을 옮겨 이웃과 닿게 하는 최소 총 이동 거리 (`narrow_rectangles`).
+- **주식 거래 모형**: 하루 한 주씩 사고팔 수 있고 마지막에 주식이 없어야 할 때 최대 이익. 힙에 가격을 넣고 더 비싼 날이 오면 가장 싼 것을 팔되 판 값도 다시 넣는 그리디가 `L` 힙의 기울기 트릭과 같다.
+- **구간 이동 비용**: 층마다 구간을 옮겨 이웃과 닿게 하는 최소 총 이동 거리 (`narrow_rectangles`).
 - **슬라이딩 윈도 최소를 포함한 DP**: 이웃 값의 차 제한, "한 번에 `k` 이하로만 이동" 등 → `window_min`.
 - **볼록 함수의 합성**: 두 볼록 함수의 최소-합성곱(min-plus convolution)은 기울기(변화점) 목록을 병합한 것과 같아서 힙의 작은-큰 병합으로 구현할 수 있다.
 - **정수가 아닌 기울기 / 평행 이동하는 볼록 껍질**은 [볼록 껍질 트릭](../../../lv3-advanced/07-dp-advanced/convex-hull-trick/)이나 [에일리언 트릭](../../../lv4-expert/06-misc/aliens-trick/)과 비교해 볼 만하다.
 
 ## 8. 연습문제
 
-[problems.md](problems.md)에 쉬운 것부터 어려운 순서로 정리했습니다.
+[백준 연습문제](problems.md)에서 증가 수열로 고치는 최소 비용을 구한 뒤, 최적 수열 복원과 트리 DP로 확장합니다.
 
 ## 9. 다음 단계
 

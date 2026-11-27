@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Tasks and Deadlines](https://cses.fi/problemset/task/1630) | 핵심 연습 | 정렬로 대기 시간의 누적 비용을 줄인다 |
-| 2 | [CSES — Restaurant Customers](https://cses.fi/problemset/task/1619) | 핵심 연습 | 동시 사용량을 이벤트 순서로 센다 |
-| 3 | [CSES — Movie Festival II](https://cses.fi/problemset/task/1632) | 심화·응용 | 심화로 정렬과 종료 시각 자료구조를 결합한다 |
-| 4 | [LeetCode 55 Jump Game](https://leetcode.com/problems/jump-game/) | ③ 도달 범위 | `farthest` 하나로 끝난다 (`can_reach_end`) |
-| 5 | [LeetCode 45 Jump Game II](https://leetcode.com/problems/jump-game-ii/) | ③ 응용 | 최소 점프 수. 현재 점프로 갈 수 있는 끝을 기억하며 BFS 단계처럼 센다 |
+| 1 | [백준 11399 ATM](https://acmicpc.net/problem/11399) | 순서 교환 | 소요 시간이 짧은 사람을 앞에 두면 뒤 사람들의 대기 시간 합이 어떻게 줄어드는지 설명한다. |
+| 2 | [백준 1715 카드 정렬하기](https://acmicpc.net/problem/1715) | 최솟값 두 개 | 두 카드 묶음을 합칠 때마다 가장 작은 두 묶음을 골라 이후 누적 합산 비용을 줄인다. |
+| 3 | [백준 1946 신입 사원](https://acmicpc.net/problem/1946) | 정렬 후 최솟값 | 한 등수로 정렬하고 지금까지 본 다른 등수의 최솟값만 유지해 합격자를 고른다. |
+| 4 | [백준 11000 강의실 배정](https://acmicpc.net/problem/11000) | 자원 재사용 | 수업 시작 시간순으로 가장 일찍 비는 강의실을 조회해 기존 방을 재사용하거나 새 방을 추가한다. |
+| 5 | [백준 2812 크게 만들기](https://acmicpc.net/problem/2812) | 단조 스택 | 더 큰 숫자가 등장하면 제거 횟수가 남은 동안 앞쪽의 작은 숫자를 지운다. 끝에 남은 제거 횟수도 처리한다. |
 
 ## 연습 순서
 

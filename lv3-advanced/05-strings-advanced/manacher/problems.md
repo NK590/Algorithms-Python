@@ -6,14 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Longest Palindrome](https://cses.fi/problemset/task/1111) | 핵심 연습 | 홀수·짝수 중심의 반지름 배열에서 가장 긴 회문 구간을 복원한다 |
-| 2 | [LeetCode 5 Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 가장 긴 회문 | 길이 1000이라 `O(n²)` 넓히기로도 풀린다. 매내처와 결과를 비교하는 기준 문제 |
-| 3 | [LeetCode 647 Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 회문 개수 | `sum(odd) + sum(even)`. 위치가 다르면 같은 내용이어도 따로 센다 |
-| 4 | [LeetCode 132 Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) | 최소 분할 | `min_palindrome_cuts`. 회문 판정 표 + 1차원 DP |
-| 5 | [LeetCode 1960 Maximum Product of the Length of Two Palindromic Substrings](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-substrings/) | 겹치지 않는 두 회문 | 각 위치까지(부터) 가장 긴 홀수 회문을 반지름 배열에서 퍼뜨려 구한다 |
+| 1 | [백준 13275 가장 긴 팰린드롬 부분 문자열](https://acmicpc.net/problem/13275) | 최장 회문 | 홀수·짝수 중심의 반지름을 원래 문자열에서의 길이로 바꾼다. |
+| 2 | [백준 16163 #15164번_제보](https://acmicpc.net/problem/16163) | 모든 회문 개수 | 각 중심에서 가능한 회문의 수를 더한다. 같은 문자열도 위치가 다르면 각각 센다. |
+| 3 | [백준 10942 팰린드롬?](https://acmicpc.net/problem/10942) | 구간 판정 | 수열의 양 끝점에서 중심과 필요한 반지름을 계산하고 이차원 DP의 판정과 비교한다. |
+| 4 | [백준 11046 팰린드롬??](https://acmicpc.net/problem/11046) | 큰 입력의 구간 판정 | 수열에 반지름 배열을 한 번 만들고 많은 질의에 상수 시간으로 답한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+abba와 aaa를 써서 짝수 중심과 홀수 중심의 반지름을 각각 표시하세요. 짧은 문자열의 모든 부분 문자열을 뒤집어 비교하면 길이·개수·구간 판정을 따로 검산할 수 있습니다.

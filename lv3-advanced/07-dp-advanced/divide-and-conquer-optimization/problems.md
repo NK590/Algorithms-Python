@@ -6,14 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AtCoder — Slimes](https://atcoder.jp/contests/dp/tasks/dp_n) | 선행 연습 | 선행으로 분할점 DP를 만들되 이 문제는 Knuth 최적화와의 차이도 살핀다 |
-| 2 | [LeetCode 1478 Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) | 우체통 `k`개의 거리 합 | `n ≤ 100`이라 `O(kn²)`로 충분하지만 비용 `중앙값 거리 합`이 monge인지 `is_monge`로 확인하는 연습 |
-| 3 | [Codeforces 321E Ciel and Gondolas](https://codeforces.com/problemset/problem/321/E) | 쌍의 비용이 있는 나누기 | 비용 `cost(j, i)` = 구간 안 모든 쌍의 값. 2차원 누적 합으로 `O(1)` |
-| 4 | [Codeforces 833B The Bakery](https://codeforces.com/problemset/problem/833/B) | 서로 다른 값의 수의 합 최대 | 비용 = 구간의 서로 다른 값의 수 (최대화). 비용 계산을 구간 이동으로 |
-| 5 | [Codeforces 868F Yet Another Minimization Problem](https://codeforces.com/problemset/problem/868/F) | 같은 값 쌍의 수의 합 최소 | 모스 알고리즘 식으로 비용을 점진적으로 갱신하며 분할 정복 안에서 계산 |
+| 1 | [백준 13261 탈옥](https://acmicpc.net/problem/13261) | 단조 최적 분할점 | 누적합으로 한 구간의 비용을 구하고 한 DP 층에서 중간 칸의 최적 분할점으로 양옆 탐색 범위를 줄인다. |
+| 2 | [백준 14177 티떱랜드](https://acmicpc.net/problem/14177) | 쌍 비용의 전처리 | 같은 그룹에 드는 쌍의 비용을 구간별로 계산한 뒤 여러 그룹으로 나누는 DP의 분할점을 탐색한다. |
+| 3 | [백준 12766 지사 배정](https://acmicpc.net/problem/12766) | 최단 경로와 분할 DP | 본부 왕복 거리를 구해 정렬한 뒤 한 그룹의 비용을 누적합으로 계산하고 분할 정복 최적화를 적용한다. |
+| 4 | [백준 11066 파일 합치기](https://acmicpc.net/problem/11066) | 비교 · 크누스 최적화 | 양 끝점을 상태로 두는 구간 DP를 작성해 층별 분할 DP와 최적점의 단조 조건이 어떻게 다른지 확인한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+작은 입력에서 한 층의 최적 분할점을 전부 찾아 표로 적으세요. 값이 같은 최적점은 한쪽으로 일관되게 선택하고, 후보 범위를 제한하기 전후의 비용을 비교하세요.

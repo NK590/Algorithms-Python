@@ -1,6 +1,6 @@
 # 기하 (Geometry)
 
-점과 선분과 다각형을 다루는 알고리즘입니다. 좌표가 **정수**인 문제의 거의 모든 판정은 [CCW](ccw/)의 외적 한 줄로 환원되고, 이 단원은 그 한 줄이 어떻게 선분 교차와 볼록 껍질로 이어지는지를 보여 줍니다. 부동소수점을 쓰지 않아 답이 정확합니다.
+점과 선분과 다각형을 다루는 알고리즘입니다. 좌표가 **정수**인 문제의 거의 모든 판정은 [CCW](ccw/)의 외적 한 줄로 환원되고, 이 단원은 그 한 줄이 어떻게 선분 교차와 볼록 껍질로 이어지는지를 보여 줍니다. 가장 가까운 두 점은 좌표 정렬과 분할 정복으로 찾습니다. 이때도 거리의 제곱을 정수로 비교합니다. 축에 평행한 직사각형의 넓이는 스위핑 도중 덮인 길이를 유지해 구합니다.
 
 ## 한눈에 비교
 
@@ -9,6 +9,8 @@
 | [CCW와 외적](ccw/) | 세 점의 방향, 다각형 넓이, 점이 다각형 안에? | 외적의 부호 | O(1) / O(n) |
 | [선분 교차](segment-intersection/) | 두 선분이 만나는가, 교점, 그룹 | CCW 네 번 + 일직선 구간 비교 | 한 쌍 O(1), 모든 쌍 O(n²) |
 | [볼록 껍질](convex-hull/) | 점들을 감싸는 최소 볼록 다각형, 지름 | 정렬 + 스택 + CCW, 회전하는 캘리퍼스 | O(n log n) |
+| [가장 가까운 두 점](closest-pair/) | 정적 점 집합에서 최소 제곱 거리 | x순 분할, y순 병합, 경계 띠 비교 | O(n log n) |
+| [직사각형 합집합 넓이](rectangle-union-sweep/) | 겹치는 지도들이 덮는 전체 면적 | x 사건 정렬, 압축 y구간의 덮인 길이 | O(n log n) |
 
 ## 문제 신호로 고르기
 
@@ -17,6 +19,8 @@
 | "세 점의 방향", "다각형의 넓이", "점이 다각형 안/밖/경계", "각도순 정렬" | [CCW](ccw/) |
 | "두 선분이 교차하는가", "교점의 좌표", "닿는 선분끼리 묶기" | [선분 교차](segment-intersection/) |
 | "점들을 감싸는 울타리", "가장 먼 두 점", "고무줄 둘레" | [볼록 껍질](convex-hull/) |
+| "평면 위 10만 개의 점 중 가장 가까운 쌍", "최소 거리 제곱" | [가장 가까운 두 점](closest-pair/) |
+| "축에 평행한 직사각형 20만 개가 차지하는 총면적" | [직사각형 합집합 넓이](rectangle-union-sweep/) |
 | "두 점 집합을 직선으로 분리", "최소 직사각형" | [볼록 껍질](convex-hull/) + [선분 교차](segment-intersection/) |
 
 ## 기하 문제의 공통 원칙
@@ -31,5 +35,7 @@
 1. [CCW](ccw/): 외적과 기본 도구
 2. [선분 교차](segment-intersection/): CCW 네 번
 3. [볼록 껍질](convex-hull/): 정렬 + 스택, 회전하는 캘리퍼스
+4. [가장 가까운 두 점](closest-pair/)에서 경계에 걸치는 후보만 좁혀 검사합니다.
+5. [직사각형 합집합 넓이](rectangle-union-sweep/)에서 직사각형의 출입에 따라 다음 띠의 높이를 갱신합니다.
 
-선행: [시간 복잡도](../../lv0-basics/04-io-and-complexity/time-complexity/), [키로 정렬하기](../../lv1-elementary/02-sorting/sort-with-key/), [Union-Find](../../lv2-intermediate/02-graph-algorithms/union-find/). 이후: 반평면 교집합, 가장 가까운 두 점, 선분 교차 스위핑 (Lv4).
+선행: [시간 복잡도](../../lv0-basics/04-io-and-complexity/time-complexity/), [키로 정렬하기](../../lv1-elementary/02-sorting/sort-with-key/), [Union-Find](../../lv2-intermediate/02-graph-algorithms/union-find/). 이후에는 [반평면 교집합](../../lv4-expert/06-misc/half-plane-intersection/)에서 여러 직선이 허용하는 영역을 구합니다.

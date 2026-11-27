@@ -9,7 +9,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - SplaySet: 서로 다른 키의 순서 집합. add / remove / in / rank(x 보다 작은 키 수) / kth_smallest(1 부터) / floor·ceil·predecessor·successor / min / max / pop_min. rotations 로 회전 횟수를 센다.
 - SplaySequence: 암시적 키(위치) 스플레이 트리. 양 끝에 보초 노드를 두어 구간 [l, r) 을 "l 바로 앞 노드를 루트로, r 바로 뒤 노드를 그 자식으로" 올리면 사이의 서브트리가 정확히 구간이 된다.
   insert / erase / get / set / reverse(지연 뒤집기) / range_sum, 모두 분할 상환 O(log n).
-- 직접 실행하면 Luogu P3391 "文艺平衡树" 형식 — `n m`, 이어서 m 줄의 `l r`(1 부터, 양끝 포함 뒤집기) — 를 처리해 1..n 의 최종 배열을 출력합니다.
+- 직접 실행하면 구간 뒤집기 예제 형식 — `n m`, 이어서 m 줄의 `l r`(1 부터, 양끝 포함 뒤집기) — 를 처리해 1..n 의 최종 배열을 출력합니다.
 """
 import sys
 from typing import Iterable, Optional, Sequence

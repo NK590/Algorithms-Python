@@ -1,6 +1,6 @@
 # 정수론 (Number Theory)
 
-"**mod 1,000,000,007**"이 붙은 문제를 푸는 도구 상자입니다. 나머지 연산에는 나눗셈이 없어서, 나눗셈을 **모듈러 역원의 곱셈**으로 바꾸는 방법을 중심으로 다룹니다. 서로 이어진 네 개념이라 순서대로 읽는 것을 권합니다.
+앞의 네 개념은 서로소 조건에서 출발해 모듈러 나눗셈과 이항 계수로 이어집니다. 마지막에는 여러 배수 조건이 겹칠 때 각각의 교집합을 이용해 수를 세는 포함배제를 다룹니다.
 
 ## 한눈에 비교
 
@@ -10,6 +10,7 @@
 | [페르마의 소정리](fermat-little-theorem/) | `a^(p−1) ≡ 1`, 역원 `a^(p−2)`, 소수 판정 | `p`가 소수 | O(log p) |
 | [모듈러 역원](modular-inverse/) | 나머지 연산의 나눗셈 `a⁻¹` | `gcd(a, m) = 1` | O(log m), 표는 O(n) |
 | [조합 nCr mod p](ncr-mod/) | 큰 이항 계수를 나머지로 | `p`가 소수이고 `n < p` | 전처리 O(n), 질의 O(1) |
+| [포함배제 원리](inclusion-exclusion/) | 겹치는 조건 중 하나 이상을 만족하는 수 세기 | 조건 수 k가 작고 교집합 크기를 계산할 수 있음 | 최대 2^k−1개의 교집합 |
 
 ## 어떤 방법을 쓸까
 
@@ -21,6 +22,7 @@
 | 조합 여러 번, `n ≤ 10⁶` | 팩토리얼·역원 팩토리얼 표 |
 | 조합 한 번, `n`이 크고 `r`이 작다 | `binomial_once` (`r` 번 곱) |
 | 조합인데 `mod`가 합성수 | 파스칼의 삼각형 (`n · r`이 작을 때) |
+| 여러 약수 중 하나의 배수인 수를 중복 없이 세기 | [포함배제](inclusion-exclusion/)와 최소공배수 |
 | 지수가 너무 커서 계산 불가 | 지수를 `p − 1`이나 `φ(m)`으로 줄이기 (조건 확인!) |
 | 큰 수가 소수인지만 알고 싶다 | 페르마 검사는 카마이클 수에서 속는다 → [밀러-라빈](../../lv4-expert/01-number-theory/miller-rabin/) |
 
@@ -36,5 +38,6 @@
 2. [페르마의 소정리](fermat-little-theorem/): 소수 모듈러에서의 역원과 지수 줄이기
 3. [모듈러 역원](modular-inverse/): 방법별 비교와 역원 표
 4. [조합 nCr mod p](ncr-mod/): 위의 도구를 모두 쓰는 응용
+5. [포함배제 원리](inclusion-exclusion/)에서 배수의 합집합을 센 뒤, 교집합 크기가 이항 계수로 주어지는 문제를 풀어 보세요.
 
 선행: [빠른 거듭제곱](../05-divide-and-conquer/fast-exponentiation/), [유클리드 호제법](../../lv1-elementary/06-number-theory/euclidean-algorithm/), [소인수분해](../../lv1-elementary/06-number-theory/prime-factorization/), [나머지 연산](../../lv0-basics/02-number-theory/modular-arithmetic/). 이후: [확장 유클리드 호제법](../../lv3-advanced/02-number-theory/extended-euclidean-algorithm/), [중국인의 나머지 정리](../../lv3-advanced/02-number-theory/chinese-remainder-theorem/), [밀러-라빈](../../lv4-expert/01-number-theory/miller-rabin/).

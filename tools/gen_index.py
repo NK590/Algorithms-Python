@@ -42,6 +42,7 @@ GROUP_RE = re.compile(r"^\d{2}-[a-z0-9]+(-[a-z0-9]+)*$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FRONT_MATTER_RE = re.compile(r"\A---\n(.*?)\n---\n?", re.S)
 LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")
+BOJ_PROBLEM_RE = re.compile(r"https://(?:www\.)?acmicpc\.net/problem/([1-9][0-9]*)")
 SCHEME_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
 EXPLANATION_HEADINGS = (
     "무엇을 저장하고 어떻게 움직이나",
@@ -232,13 +233,25 @@ def validate_done_content(repo: Repo, path: Path, meta: dict, body: str) -> None
     problems = path / "problems.md"
     if problems.is_file():
         rows = re.findall(r"^\|\s*\d+\s*\|.*$", read_text(problems), flags=re.M)
-        urls = set()
+        problem_ids = set()
         for row in rows:
             columns = re.split(r"(?<!\\)\|", row)[1:-1]
-            if len(columns) == 4 and all(column.strip() for column in columns):
-                urls.update(target for target in LINK_RE.findall(columns[1]) if target.startswith("https://"))
-        if len(urls) < 3:
-            repo.errors.append(f"{rel}/problems.md: 학습 포인트가 있는 서로 다른 HTTPS 문제 링크를 3개 이상 작성하세요")
+            if len(columns) != 4 or not all(column.strip() for column in columns):
+                repo.errors.append(f"{rel}/problems.md: 문제 행에 순서·문제·유형·배울 점을 작성하세요 → {row}")
+                continue
+            links = LINK_RE.findall(columns[1])
+            match = BOJ_PROBLEM_RE.fullmatch(links[0]) if len(links) == 1 else None
+            if not match:
+                repo.errors.append(f"{rel}/problems.md: 백준 문제 원문 링크를 한 개 작성하세요 → {columns[1].strip()}")
+                continue
+            label = re.match(r"\s*\[(?:백준|BOJ)\s+([0-9]+)\s+[^\]]+\]", columns[1])
+            if not label or label[1] != match[1]:
+                repo.errors.append(f"{rel}/problems.md: 링크에 백준 번호와 제목을 표시하고 URL 번호와 맞추세요 → {columns[1].strip()}")
+            if match[1] in problem_ids:
+                repo.errors.append(f"{rel}/problems.md: 중복된 백준 문제 번호 → {match[1]}")
+            problem_ids.add(match[1])
+        if len(problem_ids) < 3:
+            repo.errors.append(f"{rel}/problems.md: 학습 포인트가 있는 서로 다른 백준 문제 링크를 3개 이상 작성하세요")
 
 
 def load_group(repo: Repo, lv: Level, path: Path) -> None:
@@ -383,8 +396,8 @@ def check_links(repo: Repo) -> None:
                     if parsed.scheme in ("http", "https"):
                         if not parsed.hostname or parsed.username or parsed.password:
                             repo.errors.append(f"{repo.rel(path)}: 잘못된 외부 URL → {target}")
-                        elif parsed.hostname == "acmicpc.net" or parsed.hostname.endswith(".acmicpc.net"):
-                            repo.errors.append(f"{repo.rel(path)}: 교체가 필요한 문제 레퍼런스 → {target}")
+                        elif name == "problems.md" and not BOJ_PROBLEM_RE.fullmatch(target):
+                            repo.errors.append(f"{repo.rel(path)}: 연습문제는 백준 문제 원문으로 연결하세요 → {target}")
                     continue
                 file_part, _, fragment = target.partition("#")
                 destination = (path.parent / unquote(file_part)).resolve() if file_part else path.resolve()

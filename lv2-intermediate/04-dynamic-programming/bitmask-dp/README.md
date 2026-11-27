@@ -143,8 +143,8 @@ def tsp(dist):
 ## 7. 변형과 응용
 
 - **해밀턴 사이클의 수**: 시작 도시를 고정하고 마지막에 시작 도시로의 간선 확인
-- **부분집합 DP**: `dp[mask]` = mask 집합을 처리한 최적값. 집합을 두 부분집합으로 나누는 전이(`submask` 열거)는 O(3ⁿ). → [비트마스크](../../../lv1-elementary/09-bit-manipulation/bitmask/)
-- **프로파일 DP**: 격자를 줄 단위로, 줄의 채움 상태를 비트마스크로 (타일 채우기)
+- **부분집합 DP**: `dp[mask]` = mask 집합을 처리한 최적값. 집합을 두 부분집합으로 나누는 전이(`submask` 열거)는 O(3ⁿ). 부분마스크의 값만 합산하는 전이에는 [부분집합 제타 변환](../../../lv4-expert/06-misc/subset-zeta-transform/)을 쓸 수 있다. → [비트마스크](../../../lv1-elementary/09-bit-manipulation/bitmask/)
+- [프로필 DP](../../../lv3-advanced/07-dp-advanced/profile-dp/)에서는 격자를 한 칸씩 진행하며 경계 너머의 점유 상태를 비트마스크로 저장합니다. 폭이 작은 도미노 채우기가 대표적인 예입니다.
 - **중간에서 만나기**와 비교: n이 40이면 2⁴⁰은 불가능하지만 2·2²⁰는 가능. → [중간에서 만나기](../../../lv3-advanced/06-query-techniques/meet-in-the-middle/)
 - **TSP 근사/휴리스틱**: n이 크면 정확해는 포기하고 근사 알고리즘을 쓰는 문제가 많습니다.
 

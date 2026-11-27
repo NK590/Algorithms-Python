@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Sum of Numbers](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ITP1_8_B) | 선행 연습 | 십진수의 각 자릿수를 추출하고 합한다 |
-| 2 | [LeetCode 504 — Base 7](https://leetcode.com/problems/base-7/) | 핵심 연습 | 7로 나눈 나머지를 뒤집어 읽고 0과 음수의 부호를 처리한다 |
-| 3 | [LeetCode 405 — Convert a Number to Hexadecimal](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | 심화·응용 | 16진 자릿수와 음수의 32비트 2의 보수 표현을 구분한다 |
+| 1 | [백준 2745 진법 변환](https://acmicpc.net/problem/2745) | 문자열을 정수로 | 왼쪽부터 한 자리씩 읽으며 누적값에 진법을 곱하고 자릿값을 더한다. A가 10인 경우를 확인한다. |
+| 2 | [백준 11005 진법 변환 2](https://acmicpc.net/problem/11005) | 정수를 문자열로 | 진법으로 나눈 나머지를 기록하고 역순으로 출력한다. 10 이상의 자릿값을 대문자로 바꾼다. |
+| 3 | [백준 2089 -2진수](https://acmicpc.net/problem/2089) | 음수 진법 | 밑이 -2일 때도 각 자리에는 0 또는 1이 오도록 몫과 나머지를 조정한다. 입력 0도 따로 검산한다. |
 
 ## 연습 순서
 

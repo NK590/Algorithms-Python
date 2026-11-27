@@ -52,6 +52,12 @@ def test_invalid_inputs():
         solution.from_base("12", 2)  # 2 는 2진법의 숫자가 아니다
 
 
+@pytest.mark.parametrize("text", ["", "-", "--", "--1", "-1-0"])
+def test_from_base_rejects_missing_digits_or_misplaced_signs(text):
+    with pytest.raises(ValueError):
+        solution.from_base(text, 2)
+
+
 def test_negative_base_roundtrip_and_known_values():
     for base in (-2, -3, -10):
         for n in range(-200, 201):

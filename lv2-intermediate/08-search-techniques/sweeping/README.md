@@ -152,7 +152,7 @@ def merge_intervals(intervals):                  # 닫힌 구간 [l, r]
 
 - `covered_length(segments)`: `merge_intervals`로 합친 뒤 길이를 더합니다.
 - `skyline(buildings)`: 건물을 `(left, right, height)`로 받아 높이가 바뀌는 `(x, 새 높이)` 목록을 돌려줍니다. 같은 `x`의 시작 이벤트는 높이가 큰 것부터 처리하고, 끝난 건물은 힙의 맨 위에 올 때 지웁니다.
-- `rectangle_union_area(rects)`: 위의 띠 방법. `O(n² log n)`이라 직사각형이 수천 개까지, 더 많으면 세그먼트 트리로 높이를 관리(Lv3).
+- `rectangle_union_area(rects)`: 위의 띠 방법. `O(n² log n)`이라 직사각형이 수천 개까지, 큰 입력은 [세그먼트 트리로 덮인 높이를 갱신하는 구현](../../../lv3-advanced/04-geometry/rectangle-union-sweep/)으로 다룹니다.
 - 직접 실행하면 `N`과 `N`개의 선분 `x y`를 받아 선분들이 덮은 전체 길이를 출력합니다(끝점 순서가 뒤바뀐 입력도 처리).
 
 ## 5. 복잡도와 입력 크기 가이드
@@ -187,7 +187,7 @@ def merge_intervals(intervals):                  # 닫힌 구간 [l, r]
 - **회의실 최소 개수 / 강의실 배정**: 최대 겹침 = 필요한 방의 수. 힙으로 풀 수도 있습니다.
 - **구간 스케줄링**: 끝나는 시간순 정렬 후 그리디. → [그리디 패턴](../../../lv1-elementary/07-algorithm-paradigms/greedy-patterns/)
 - **오프라인 점 질의**: 점과 구간을 이벤트로 섞어 정렬하면 "각 점을 덮는 구간 수"를 한 번에.
-- **직사각형 합집합(세그먼트 트리)**: 띠마다 구간을 다시 합치는 대신 y 좌표를 압축하고 세그먼트 트리로 덮인 길이를 관리해 `O(n log n)`. → [세그먼트 트리](../../../lv3-advanced/01-range-query-structures/segment-tree/)
+- **직사각형 합집합(세그먼트 트리)**: 띠마다 구간을 다시 합치는 대신 y 좌표를 압축하고 세그먼트 트리로 덮인 길이를 관리해 `O(n log n)`에 계산합니다. [직사각형 합집합 넓이](../../../lv3-advanced/04-geometry/rectangle-union-sweep/)
 - **선분 교차 판정(Shamos-Hoey)**, **가장 가까운 두 점**: 스위핑 + 정렬된 집합. → [선분 교차](../../../lv3-advanced/04-geometry/segment-intersection/)
 - **2차원 점 세기**: x순으로 훑으며 y에 대한 [펜윅 트리](../../../lv3-advanced/01-range-query-structures/fenwick-tree/)를 갱신.
 

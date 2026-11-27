@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Distinct Numbers](https://cses.fi/problemset/task/1621) | 핵심 연습 | 정렬과 집합의 시간·메모리 비용을 비교한다 |
-| 2 | [CSES — Sum of Two Values](https://cses.fi/problemset/task/1640) | 핵심 연습 | 이중 반복을 정렬·투 포인터 또는 해시로 줄인다 |
-| 3 | [CSES — Factory Machines](https://cses.fi/problemset/task/1620) | 핵심 연습 | 값 범위를 직접 순회하는 대신 답을 이분 탐색한다 |
+| 1 | [백준 24262 알고리즘 수업 - 알고리즘의 수행 시간 1](https://acmicpc.net/problem/24262) | 상수 시간 | 배열의 한 칸을 읽는 코드에서 대표 연산의 실행 횟수와 다항식의 최고차항 차수를 각각 구한다. |
+| 2 | [백준 24263 알고리즘 수업 - 알고리즘의 수행 시간 2](https://acmicpc.net/problem/24263) | 선형 시간 | 단일 반복문의 반복 횟수를 입력 크기 n의 식으로 쓴다. 연산 횟수와 차수의 차이를 확인한다. |
+| 3 | [백준 24264 알고리즘 수업 - 알고리즘의 수행 시간 3](https://acmicpc.net/problem/24264) | 이차 시간 | 두 반복문이 각각 n회 도는 경우 대표 연산이 실행되는 총횟수를 곱셈으로 계산한다. |
 
 ## 연습 순서
 

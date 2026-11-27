@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Greatest Common Divisor](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_1_B) | 핵심 연습 | `(a,b)`를 `(b,a%b)`로 바꾸며 나머지가 0이 될 때까지 반복한다 |
-| 2 | [LeetCode 1979 Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | 핵심 연습 | 배열의 최솟값과 최댓값을 찾은 뒤 두 값의 gcd를 구한다 |
-| 3 | [LeetCode 1071 Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 심화·응용 | `str1+str2 == str2+str1`로 반복 구조의 호환성을 확인한 뒤 길이의 gcd만큼 접두부를 취한다 |
+| 1 | [백준 2609 최대공약수와 최소공배수](https://acmicpc.net/problem/2609) | 기본 연산 | 두 수의 최대공약수를 나머지 연산으로 구하고 최소공배수 계산에 재사용한다. |
+| 2 | [백준 1735 분수 합](https://acmicpc.net/problem/1735) | 기약분수 | 두 분수를 통분해 더한 뒤 분자와 분모를 최대공약수로 약분한다. |
+| 3 | [백준 2981 검문](https://acmicpc.net/problem/2981) | 차이의 최대공약수 | 모든 수를 같은 나머지로 만드는 수는 차이들을 나눈다. 차이들의 최대공약수에서 1을 초과하는 약수를 찾는다. |
 
 ## 연습 순서
 

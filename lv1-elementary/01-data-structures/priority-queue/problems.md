@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Priority Queue](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_9_C) | 핵심 연습 | 최대 힙의 삽입과 추출을 직접 구현한다 |
-| 2 | [CSES — Room Allocation](https://cses.fi/problemset/task/1164) | 심화·응용 | 방이 비는 시각을 최소 힙에 두고 재사용할 방을 선택한다. 같은 시각의 입실·퇴실 조건도 확인한다 |
-| 3 | [CSES — Shortest Routes I](https://cses.fi/problemset/task/1671) | 심화·응용 | 다익스트라를 배운 뒤 최단 거리 후보를 최소 힙에서 꺼내고 낡은 후보를 버린다 |
-| 4 | [LeetCode 215 Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 상위 k개 | 크기 k의 최소 힙만 유지한다 (`kth_largest`) |
-| 5 | [LeetCode 23 Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | K개 합치기 | 각 리스트의 맨 앞만 힙에 두고 가장 작은 것을 꺼낸다 (`merge_sorted_lists`) |
+| 1 | [백준 1927 최소 힙](https://acmicpc.net/problem/1927) | 최소 힙 | 삽입과 최솟값 삭제가 섞인 명령을 처리하고 빈 힙에서의 출력을 확인한다. |
+| 2 | [백준 11279 최대 힙](https://acmicpc.net/problem/11279) | 최대 힙 | 값의 부호를 뒤집어 최소 힙에서 최댓값을 먼저 꺼내도록 만든다. |
+| 3 | [백준 11286 절댓값 힙](https://acmicpc.net/problem/11286) | 복합 우선순위 | 절댓값과 원래 값을 차례로 비교하는 튜플로 절댓값 동률을 처리한다. |
+| 4 | [백준 1715 카드 정렬하기](https://acmicpc.net/problem/1715) | 그리디와 힙 | 비용을 최소화하도록 가장 작은 두 묶음을 반복해서 꺼내고 합친 묶음을 다시 넣는다. |
+| 5 | [백준 1655 가운데를 말해요](https://acmicpc.net/problem/1655) | 두 힙의 균형 | 중앙값보다 작은 쪽과 큰 쪽을 두 힙으로 나누고 입력 하나마다 크기와 경계 순서를 맞춘다. |
 
 ## 연습 순서
 

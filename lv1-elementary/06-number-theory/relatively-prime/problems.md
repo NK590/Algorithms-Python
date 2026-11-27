@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [LeetCode 1447 — Simplified Fractions](https://leetcode.com/problems/simplified-fractions/) | 핵심 연습 | 분자와 분모의 gcd가 1인 쌍만 골라 기약분수를 생성한다 |
-| 2 | [LeetCode 2427 Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 핵심 연습 | 공약수의 개수는 gcd의 약수 개수이며 서로소이면 1뿐임을 확인한다 |
-| 3 | [CSES — Distributing Apples](https://cses.fi/problemset/task/1716) | 심화·응용 | 조합·모듈러 역원을 배운 뒤, 분모와 모듈러가 서로소여야 나눗셈을 할 수 있음을 확인한다 |
+| 1 | [백준 3036 링](https://acmicpc.net/problem/3036) | 비율 약분 | 첫 번째 링과 다른 링의 반지름 비를 약분한 뒤 분자와 분모가 서로소인지 확인한다. |
+| 2 | [백준 1735 분수 합](https://acmicpc.net/problem/1735) | 기약분수 | 통분하여 더한 결과에서도 공약수가 생길 수 있으므로 마지막에 최대공약수로 약분한다. |
+| 3 | [백준 2436 공약수](https://acmicpc.net/problem/2436) | 서로소인 인수 쌍 | 두 수를 최대공약수로 나눈 뒤 서로소인 인수 쌍만 살펴 합이 최소인 원래 두 수를 복원한다. |
 
 ## 연습 순서
 

@@ -105,7 +105,7 @@ def distances_from(grid, start):
 ## 7. 변형과 응용
 
 - **다중 시작점 BFS**: 여러 곳에서 동시에 퍼지는 문제(토마토, 불)는 시작점을 모두 큐에 넣고 시작합니다.
-- **벽을 한 번 부수는 이동**: 상태에 "벽을 부쉈는가"를 추가한 `dist[r][c][부숨 여부]` ([BFS](../bfs/)의 상태 확장)
+- **벽을 한 번 부수는 이동**에서는 칸과 파괴 여부를 함께 저장합니다. [상태 공간 BFS](../../../lv2-intermediate/01-shortest-path/state-space-bfs/)에서 좌표만 저장하면 정답을 놓치는 격자를 직접 추적합니다.
 - **연결 요소**: 격자는 칸 단위의 [연결 요소](../connected-components/) 문제입니다.
 - **가중치가 있는 칸**: 이동 비용이 다르면 [다익스트라](../../../lv2-intermediate/01-shortest-path/dijkstra/)
 

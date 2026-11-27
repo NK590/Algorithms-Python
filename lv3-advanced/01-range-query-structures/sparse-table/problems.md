@@ -6,12 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Static Range Minimum Queries](https://cses.fi/problemset/task/1647) | 핵심 연습 | 겹치는 두 블록의 최솟값을 결합한다 |
-| 2 | [Library Checker — Static RMQ](https://judge.yosupo.jp/problem/staticrmq) | 핵심 연습 | 정적 RMQ의 기본 인터페이스를 확인한다 |
-| 3 | [LeetCode 1438 Longest Continuous Subarray With Absolute Diff ≤ Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | 투 포인터 + RMQ | 구간의 `max − min`을 매번 `O(1)`로 확인. (모노톤 덱으로도 풀린다) |
+| 1 | [백준 10868 최솟값](https://acmicpc.net/problem/10868) | 정적 구간 최솟값 | 길이가 2의 거듭제곱인 구간을 전처리하고 서로 겹치는 두 구간의 최솟값을 취한다. |
+| 2 | [백준 2357 최솟값과 최댓값](https://acmicpc.net/problem/2357) | 멱등 연산 | 최솟값과 최댓값에 각각 같은 구간을 두 번 포함해도 답이 보존되는 이유를 확인한다. |
+| 3 | [백준 6549 히스토그램에서 가장 큰 직사각형](https://acmicpc.net/problem/6549) | 최솟값 위치와 분할 정복 | 가장 낮은 막대의 위치로 범위를 나눈다. 단조 스택 풀이와 같은 답이 나오는지 작은 입력에서 비교한다. |
+| 4 | [백준 17435 합성함수와 쿼리](https://acmicpc.net/problem/17435) | 거듭제곱 크기 점프 | 함수를 두 배씩 합성한 표를 만들고 반복 횟수의 이진 표현에 따라 필요한 점프만 적용한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+길이 1, 3, 4인 구간에서 조회되는 두 전처리 구간을 그려 보세요. 최솟값 대신 합을 쓰면 중복해서 더하는 자리가 어디인지 찾을 수 있습니다.

@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Depth First Search](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_11_B) | 핵심 연습 | 진입·종료 시각으로 DFS의 호출 흐름을 추적한다 |
-| 2 | [CSES — Counting Rooms](https://cses.fi/problemset/task/1192) | 핵심 연습 | 모든 칸을 순회해 서로 다른 영역을 센다 |
-| 3 | [CSES — Flight Routes Check](https://cses.fi/problemset/task/1682) | 핵심 연습 | 정방향·역방향 그래프의 도달 가능성을 검사한다 |
+| 1 | [백준 2606 바이러스](https://acmicpc.net/problem/2606) | 도달 가능성 | 1번에서 DFS로 도달한 정점을 기록하고 다른 컴퓨터의 수를 센다. |
+| 2 | [백준 24479 알고리즘 수업 - 깊이 우선 탐색 1](https://acmicpc.net/problem/24479) | 방문 순번 | 정점의 이웃을 오름차순으로 방문한 DFS 순번을 기록한다. 긴 경로에서 호출 깊이도 확인한다. |
+| 3 | [백준 1012 유기농 배추](https://acmicpc.net/problem/1012) | 격자 DFS | 배추가 있는 칸에서만 인접 칸을 따라가고 새로운 탐색을 시작할 때마다 덩어리를 하나 센다. |
 
 ## 연습 순서
 

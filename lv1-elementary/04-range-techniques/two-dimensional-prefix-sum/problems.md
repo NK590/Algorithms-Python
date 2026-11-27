@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Forest Queries](https://cses.fi/problemset/task/1652) | 핵심 연습 | 직사각형 합을 네 누적 값의 포함·배제로 구한다 |
-| 2 | [CSES — Forest Queries II](https://cses.fi/problemset/task/1739) | 핵심 연습 | 값이 바뀌는 경우 2차원 펜윅 트리로 확장한다 |
-| 3 | [LeetCode 304 Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | 기본형 | 같은 아이디어를 클래스 형태로 (생성 시 전처리, 질의 O(1)) |
+| 1 | [백준 2167 2차원 배열의 합](https://acmicpc.net/problem/2167) | 직사각형 합 | 격자의 위와 왼쪽에 0 테두리를 두고 네 개의 누적값으로 닫힌 직사각형의 합을 계산한다. |
+| 2 | [백준 11660 구간 합 구하기 5](https://acmicpc.net/problem/11660) | 반복 질의 | 정사각 격자를 한 번 전처리해 많은 부분 직사각형 합 질의에 각각 O(1)로 답한다. |
+| 3 | [백준 5549 행성 탐사](https://acmicpc.net/problem/5549) | 여러 종류의 누적표 | 지형별 개수를 각각 2차원으로 누적해 한 직사각형 안에 세 종류의 지형이 몇 칸씩 있는지 구한다. |
 
 ## 연습 순서
 

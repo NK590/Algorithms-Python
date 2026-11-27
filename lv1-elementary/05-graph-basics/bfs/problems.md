@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Breadth First Search](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_11_C) | 핵심 연습 | 거리별 탐색 순서를 확인한다 |
-| 2 | [CSES — Message Route](https://cses.fi/problemset/task/1667) | 핵심 연습 | 최단 거리뿐 아니라 부모 배열로 경로도 복원한다 |
-| 3 | [CSES — Labyrinth](https://cses.fi/problemset/task/1193) | 핵심 연습 | 장애물이 있는 격자에서 최단 이동 경로를 찾는다 |
+| 1 | [백준 24444 알고리즘 수업 - 너비 우선 탐색 1](https://acmicpc.net/problem/24444) | 방문 순서 | 인접 정점을 오름차순으로 확인하고 처음 큐에 넣을 때 방문을 기록한다. 도달할 수 없는 정점도 처리한다. |
+| 2 | [백준 2644 촌수계산](https://acmicpc.net/problem/2644) | 최단 거리 | 친족 관계를 무방향 간선으로 모델링하고 큐의 각 단계가 촌수 하나에 대응하는지 확인한다. |
+| 3 | [백준 1697 숨바꼭질](https://acmicpc.net/problem/1697) | 상태 그래프 | 위치를 정점으로 두고 세 이동 규칙으로 이웃을 만든다. 같은 위치를 두 번 큐에 넣지 않도록 한다. |
 
 ## 연습 순서
 

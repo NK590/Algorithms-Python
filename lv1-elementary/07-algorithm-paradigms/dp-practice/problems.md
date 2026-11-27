@@ -6,13 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | 핵심 연습 | 현재 위치에서 끝나는 최대 구간 합을 유지한다 |
-| 2 | [AtCoder — Grid 1](https://atcoder.jp/contests/dp/tasks/dp_h) | 핵심 연습 | 격자 상태와 장애물 기저 조건을 설계한다 |
-| 3 | [AtCoder — Knapsack 1](https://atcoder.jp/contests/dp/tasks/dp_d) | 핵심 연습 | 선택·미선택으로 배낭 DP에 연결한다 |
-| 4 | [LeetCode 53 Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 연속합 | 카데인. 모두 음수일 때 처리. `max_subarray_sum` |
-| 5 | [LeetCode 198 House Robber](https://leetcode.com/problems/house-robber/) | 이웃 금지 | `dp[i] = max(dp[i−1], dp[i−2] + a[i])`. `rob_houses` |
-| 6 | [LeetCode 64 Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | 격자 | 첫 행·열 경계. `min_path_sum` |
-| 7 | [LeetCode 63 Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | 격자 경로 수 | 장애물이면 0. 시작·끝 칸 처리. `count_paths` |
+| 1 | [백준 1912 연속합](https://acmicpc.net/problem/1912) | 연속합 | 현재 원소에서 새 구간을 시작할지 이전 구간을 연장할지 비교한다. 모두 음수인 수열로 초기값을 검산한다. |
+| 2 | [백준 1932 정수 삼각형](https://acmicpc.net/problem/1932) | 삼각형 경로 | 각 위치로 올 수 있는 부모만 비교한다. 삼각형의 왼쪽·오른쪽 경계에서 후보가 하나임을 확인한다. |
+| 3 | [백준 1149 RGB거리](https://acmicpc.net/problem/1149) | 마지막 색 | 직전 집과 색이 다른 경우만 이어 붙이도록 집 번호와 마지막 색을 상태로 둔다. |
+| 4 | [백준 2579 계단 오르기](https://acmicpc.net/problem/2579) | 연속 사용 제한 | 마지막 계단을 반드시 밟으면서 세 계단 연속을 금지하도록 직전 이동을 구분한다. |
+| 5 | [백준 2156 포도주 시식](https://acmicpc.net/problem/2156) | 선택 생략 | 연속 세 잔을 마실 수 없고 마지막 잔은 건너뛸 수 있다는 조건을 계단 점화식과 비교한다. |
+| 6 | [백준 11053 가장 긴 증가하는 부분 수열](https://acmicpc.net/problem/11053) | 부분 수열 | 각 위치에서 끝나는 최장 길이를 이전의 더 작은 값들로부터 갱신한다. |
+| 7 | [백준 14002 가장 긴 증가하는 부분 수열 4](https://acmicpc.net/problem/14002) | 해 복원 | 길이가 개선될 때 이전 인덱스도 기록해 실제 최장 증가 부분 수열 하나를 역추적한다. |
 
 ## 연습 순서
 

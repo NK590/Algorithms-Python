@@ -129,3 +129,4 @@ def greedy_coin_change(coins, amount):
 
 - 선행: [정렬 활용](../../02-sorting/sort-with-key/)
 - 이어서: [대표 그리디 유형](../greedy-patterns/), [다이나믹 프로그래밍](../dynamic-programming/), [다익스트라](../../../lv2-intermediate/01-shortest-path/dijkstra/)
+- 조건을 만족하는 예시 하나를 출력해야 한다면, 가능 범위를 먼저 정한 뒤 모든 목표값을 실제로 만드는 [구성 알고리즘](../../../lv2-intermediate/09-problem-construction/constructive-algorithms/)을 읽어 보세요.

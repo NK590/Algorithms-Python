@@ -8,7 +8,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - 원래 점화식의 길이가 L 이면 2L 개의 항이면 충분하다: 앞의 2L 항만 주면 같은 점화식(최소 다항식) 이 나온다. 그보다 적게 주면 다른 (더 짧은 우연의) 점화식이 나올 수 있다.
 - nth_term(c, init, k, mod): k 번째 항을 O(L² log k) (특성 다항식으로 x^k 를 나누는 키타마사 방식). 점화식을 구한 뒤 아주 먼 항을 얻는 데 쓴다.
 - extend(seq, count, mod): 앞부분에서 찾은 점화식으로 count 개의 항을 더 이어 쓴다.
-- 직접 실행하면 Library Checker "Find Linear Recurrence" 형식 — `N`, 이어서 a_0 … a_{N-1} (mod 998244353) — 를 받아 길이 L 과 c_1 … c_L 을 출력합니다.
+- 직접 실행하면 점화식 복원 예제 형식 — `N`, 이어서 a_0 … a_{N-1} (mod 998244353) — 를 받아 길이 L 과 c_1 … c_L 을 출력합니다.
 """
 import sys
 from typing import Sequence

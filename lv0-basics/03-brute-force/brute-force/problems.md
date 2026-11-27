@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Apple Division](https://cses.fi/problemset/task/1623) | 핵심 연습 | 작은 입력의 모든 부분집합을 확인한다 |
-| 2 | [CSES — Chessboard and Queens](https://cses.fi/problemset/task/1624) | 핵심 연습 | 가능한 배치를 열거하고 충돌을 걸러 낸다 |
-| 3 | [CSES — Sum of Three Values](https://cses.fi/problemset/task/1641) | 핵심 연습 | 세 수를 고르는 완전 탐색을 더 빠른 탐색으로 개선한다 |
+| 1 | [백준 2231 분해합](https://acmicpc.net/problem/2231) | 후보 열거 | 생성자 후보를 작은 값부터 대입한다. 가장 작은 생성자와 생성자가 없는 경우를 구분한다. |
+| 2 | [백준 2798 블랙잭](https://acmicpc.net/problem/2798) | 세 원소 선택 | 서로 다른 카드 세 장을 고르는 조합을 열거하고 제한을 넘지 않는 합 중 최댓값을 유지한다. |
+| 3 | [백준 1018 체스판 다시 칠하기](https://acmicpc.net/problem/1018) | 격자 위의 후보 | 가능한 8×8 부분 격자를 고르고 두 시작 색 각각에 필요한 수정 횟수를 비교한다. |
 
 ## 연습 순서
 

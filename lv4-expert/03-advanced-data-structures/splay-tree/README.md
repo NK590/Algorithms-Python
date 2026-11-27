@@ -122,7 +122,7 @@ def _splay(self, x, goal=0):               # x 를 goal 의 자식(0 이면 루�
 - 모든 코드가 반복문(부모 포인터)이라 사슬 모양으로 깊어진 트리(`10⁵`개를 오름차순으로 넣은 직후)에서도 재귀 한도 문제가 없습니다. 초기 배열의 균형 트리 구성만 깊이 `log n`의 재귀입니다.
 - `SplaySet`: 서로 다른 키의 순서 집합. `add`(이미 있으면 `False`), `remove`, `in`, `rank`, `kth_smallest`(1부터), `floor`/`ceil`/`predecessor`/`successor`, `min`/`max`/`pop_min`. `rotations`로 회전 횟수를 셉니다.
 - `SplaySequence`: 암시적 키. `insert`, `append`, `erase`, `get`/`[]`, `set`, `reverse(l, r)`, `range_sum(l, r)`, `to_list`(양 끝 보초 포함). 지운 노드는 `free` 목록에서 재사용합니다.
-- 직접 실행하면 Luogu P3391 "文艺平衡树" 형식 — `n m`, 이어서 `m`줄의 `l r`(1부터, 양끝 포함 뒤집기) — 을 처리해 `1..n`의 최종 배열을 출력합니다.
+- 직접 실행하면 구간 뒤집기 예제 형식 — `n m`, 이어서 `m`줄의 `l r`(1부터, 양끝 포함 뒤집기) — 을 처리해 `1..n`의 최종 배열을 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 

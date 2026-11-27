@@ -2,7 +2,7 @@
 level: 3
 order: 1
 tags: [graph, tree, lca, binary-lifting, euler-tour, sparse-table]
-prerequisites: [tree, bfs, sparse-table]
+prerequisites: [tree, bfs, sparse-table, functional-graph]
 time: 구축 O(n log n), 질의 O(log n) 또는 O(1)
 space: O(n log n)
 status: done
@@ -24,6 +24,8 @@ status: done
 ## 2. 핵심 아이디어
 
 **순진한 방법**: 두 정점의 깊이를 맞춘 뒤 한 칸씩 같이 올라가 처음 만나는 곳이 LCA. 질의당 `O(깊이)`인데 트리가 사슬이면 `O(n)`이라 질의 `10⁵`개에 `10¹⁰`.
+
+부모를 후속 정점으로 두면 [함수 그래프의 반복 합성](../../../lv2-intermediate/02-graph-algorithms/functional-graph/)에서 쓴 점프 표가 그대로 조상 표가 됩니다. 두 정점의 깊이를 먼저 맞추면 이 표를 공통 조상 탐색에도 쓸 수 있습니다.
 
 **이진 리프팅 (binary lifting)**: `up[k][v]` = `v`의 `2^k`번째 조상을 표로 만든다. `up[0]`은 부모, `up[k][v] = up[k−1][ up[k−1][v] ]`(`2^(k−1)`칸을 두 번). 루트의 부모는 루트 자신으로 둔다(넘쳐 올라가도 루트에 머문다).
 
@@ -190,5 +192,5 @@ class BinaryLiftingLCA:
 
 ## 9. 다음 단계
 
-- 선행: [트리](../../../lv1-elementary/05-graph-basics/tree/), [BFS](../../../lv1-elementary/05-graph-basics/bfs/), [희소 배열](../../01-range-query-structures/sparse-table/)
+- 선행: [트리](../../../lv1-elementary/05-graph-basics/tree/), [BFS](../../../lv1-elementary/05-graph-basics/bfs/), [희소 배열](../../01-range-query-structures/sparse-table/), [함수 그래프](../../../lv2-intermediate/02-graph-algorithms/functional-graph/)
 - 이어서: [트리 DP](../../../lv2-intermediate/03-trees/tree-dp/), [Mo's 알고리즘](../../06-query-techniques/mos-algorithm/)(트리 위의 질의), [SCC](../scc/)

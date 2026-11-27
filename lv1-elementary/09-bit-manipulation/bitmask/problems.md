@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Apple Division](https://cses.fi/problemset/task/1623) | 핵심 연습 | 비트가 켜진 위치를 부분집합의 원소로 해석한다 |
-| 2 | [AtCoder — Matching](https://atcoder.jp/contests/dp/tasks/dp_o) | 심화·응용 | 심화로 선택한 대상 집합을 DP 상태에 포함한다 |
-| 3 | [LeetCode 78 Subsets](https://leetcode.com/problems/subsets/) | 모든 부분집합 | `mask`를 `0`부터 `2ⁿ−1`까지 돌려 비트로 원소 선택 |
-| 4 | [LeetCode 1239 Maximum Length of a Concatenated String with Unique Characters](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | 문자 집합 | 문자열마다 알파벳 마스크를 만들어 겹치는지 `&`로 판정 |
-| 5 | [LeetCode 2044 Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | 부분집합 + OR | 모든 부분집합의 OR을 구해 최댓값과 같은 개수 |
+| 1 | [백준 11723 집합](https://acmicpc.net/problem/11723) | 집합 표현 | 작은 정수의 포함 여부를 한 비트씩 표현하고 추가·삭제·확인·반전 명령을 처리한다. |
+| 2 | [백준 1182 부분수열의 합](https://acmicpc.net/problem/1182) | 부분집합 열거 | 0이 아닌 마스크로 원소를 선택해 합이 목표인 부분집합 수를 센다. |
+| 3 | [백준 14889 스타트와 링크](https://acmicpc.net/problem/14889) | 팀 분할 | 한 팀의 멤버를 마스크로 정한다. 반대 팀의 마스크를 얻은 뒤 두 팀을 바꾼 경우의 대칭을 줄인다. |
+| 4 | [백준 1987 알파벳](https://acmicpc.net/problem/1987) | 방문 상태 | 경로에서 이미 쓴 알파벳을 마스크에 담고 다음 칸의 글자가 있는지 비트 연산으로 확인한다. |
+| 5 | [백준 1062 가르침](https://acmicpc.net/problem/1062) | 포함 관계 | 단어를 문자 마스크로 바꾸고 고른 글자 집합이 필요한 모든 비트를 포함하는지 검사한다. |
 
 ## 연습 순서
 

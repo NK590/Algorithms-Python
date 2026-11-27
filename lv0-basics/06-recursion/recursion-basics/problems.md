@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Tower of Hanoi](https://cses.fi/problemset/task/2165) | 핵심 연습 | 기저 사례와 크기가 작은 두 호출을 추적한다 |
-| 2 | [CSES — Creating Strings](https://cses.fi/problemset/task/1622) | 핵심 연습 | 부분 결과를 인자로 전달하고 돌아오며 복원한다 |
-| 3 | [CSES — Apple Division](https://cses.fi/problemset/task/1623) | 핵심 연습 | 선택·미선택 재귀가 모든 경우를 덮는지 확인한다 |
+| 1 | [백준 10872 팩토리얼](https://acmicpc.net/problem/10872) | 기저 조건 | 0!을 기저값으로 정하고 매 호출에서 n이 감소하는지 추적한다. |
+| 2 | [백준 25501 재귀의 귀재](https://acmicpc.net/problem/25501) | 호출 횟수 | 양 끝 문자를 비교하는 재귀에서 성공·실패로 끝나는 호출까지 포함해 호출 수를 센다. |
+| 3 | [백준 4779 칸토어 집합](https://acmicpc.net/problem/4779) | 분할 재귀 | 세 구간 중 가운데를 공백으로 두고 양옆에 같은 규칙을 적용한다. 길이 1에서 끝나는지 확인한다. |
 
 ## 연습 순서
 

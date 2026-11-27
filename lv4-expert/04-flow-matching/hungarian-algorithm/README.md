@@ -109,7 +109,7 @@ def _solve(cost):                                         # n ≤ m
 - `hungarian(cost, maximize=False)` → `(합, 행마다 배정된 열)` (`n > m`이면 배정 못 받은 행은 `-1`). `cost` 원소는 정수, 분수, 실수 모두 되고 `None`은 배정 불가.
 - `hungarian_duals(cost, maximize)` → `(합, 배정, u, v)`: 쌍대 해를 증명서로 돌려줍니다 (최대화는 부호가 바뀐 쌍대 해).
 - `bottleneck_assignment(cost)` → `(배정된 칸의 최댓값의 최솟값, 배정)`: 값의 이분 탐색 + 쿤 매칭.
-- 직접 실행하면 Library Checker "Assignment Problem" 형식 — `N`, 이어서 `N`줄의 `N`개 정수 — 를 받아 최소 비용과 행마다 배정된 열(0부터)을 출력합니다.
+- 직접 실행하면 정사각 비용 행렬 배정 예제 형식 — `N`, 이어서 `N`줄의 `N`개 정수 — 를 받아 최소 비용과 행마다 배정된 열(0부터)을 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 

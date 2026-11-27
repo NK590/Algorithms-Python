@@ -1,20 +1,15 @@
 # 연습문제 — 구간 DP
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
 [문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AtCoder — Slimes](https://atcoder.jp/contests/dp/tasks/dp_n) | 핵심 연습 | 마지막 합치는 경계를 열거한다 |
-| 2 | [CSES — Removal Game](https://cses.fi/problemset/task/1097) | 핵심 연습 | 양 끝 선택을 점수 차이 상태로 표현한다 |
-| 3 | [CSES — Rectangle Cutting](https://cses.fi/problemset/task/1744) | 핵심 연습 | 직사각형을 자르는 마지막 분할을 열거한다 |
-| 4 | [LeetCode 516 Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | 양 끝 | `longest_palindromic_subsequence` |
-| 5 | [LeetCode 312 Burst Balloons](https://leetcode.com/problems/burst-balloons/) | 마지막을 기준 | "마지막에 터뜨릴 풍선"으로 뒤집기. `burst_balloons` |
-| 6 | [LeetCode 1130 Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/) | 구간 분할 | 구간을 둘로 나누고 각 구간의 최댓값의 곱을 더한다 |
+| 1 | [백준 10942 팰린드롬?](https://acmicpc.net/problem/10942) | 양 끝을 줄이는 전이 | 양 끝 값이 같은지와 내부 구간의 결과로 답을 정한다. 질의 전에 짧은 구간부터 표를 채운다. |
+| 2 | [백준 11049 행렬 곱셈 순서](https://acmicpc.net/problem/11049) | 마지막 분할 | 두 부분의 최소 비용뿐 아니라 마지막 두 행렬을 합치는 데 드는 스칼라 곱셈 횟수도 더한다. |
+| 3 | [백준 11066 파일 합치기](https://acmicpc.net/problem/11066) | 인접 구간 합치기 | 마지막 합병의 경계를 열거하고 구간 파일 크기 합은 누적 합으로 읽는다. 인접 조건이 사라질 때와 비교한다. |
+| 4 | [백준 1509 팰린드롬 분할](https://acmicpc.net/problem/1509) | 구간 표와 접두사 DP | 팰린드롬인 구간을 먼저 찾아 두고, 각 접두사의 마지막 조각을 선택해 전체 분할 수를 줄인다. |
+| 5 | [백준 2315 가로등 끄기](https://acmicpc.net/problem/2315) | 구간 확장 | 끈 가로등의 구간과 현재 서 있는 끝점을 상태로 둔다. 걸리는 시간 동안 남은 가로등이 소비하는 전력을 더한다. |
 
-## 연습 순서
+## 풀이 뒤 확인
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+11066에서 크기가 가장 작은 두 파일을 먼저 합치는 방법이 실패하는 입력을 만들어 보세요. 구간 DP가 선택하는 마지막 합병을 그 예에서 찾아보세요.

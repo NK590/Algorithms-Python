@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Bit Strings](https://cses.fi/problemset/task/1617) | 핵심 연습 | 곱할 때마다 나머지를 유지한다 |
-| 2 | [CSES — Exponentiation](https://cses.fi/problemset/task/1095) | 핵심 연습 | 큰 거듭제곱을 모듈러 연산으로 계산한다 |
-| 3 | [CSES — Subarray Divisibility](https://cses.fi/problemset/task/1662) | 핵심 연습 | 같은 나머지의 누적 합이 만드는 구간을 센다 |
+| 1 | [백준 10430 나머지](https://acmicpc.net/problem/10430) | 덧셈과 곱셈 | 덧셈과 곱셈 각각에서 중간에 나머지를 취해도 마지막 결과의 나머지가 보존되는지 비교한다. |
+| 2 | [백준 3052 나머지](https://acmicpc.net/problem/3052) | 나머지 분류 | 열 개의 수를 42로 나눈 나머지로 분류해 서로 다른 종류의 수를 센다. |
+| 3 | [백준 11051 이항 계수 2](https://acmicpc.net/problem/11051) | 점화식에 적용 | 이항 계수를 파스칼의 삼각형으로 채우며 매번 10007로 나눈다. 동적 계획법 단원을 학습한 뒤 도전한다. |
 
 ## 연습 순서
 

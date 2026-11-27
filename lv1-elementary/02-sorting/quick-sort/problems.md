@@ -6,14 +6,12 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Partition](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_6_B) | 핵심 연습 | 피벗을 기준으로 구간을 분할한다 |
-| 2 | [AOJ — Quick Sort](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_6_C) | 핵심 연습 | 퀵 정렬의 정렬 결과와 안정성을 별도로 검사한다 |
-| 3 | [LeetCode 75 Sort Colors](https://leetcode.com/problems/sort-colors/) | 3분할 | 값이 0, 1, 2뿐인 배열을 한 번 훑어 정렬한다. 이 문서의 네덜란드 국기 분할(`_partition`)이 그대로 풀이다 |
-| 4 | [LeetCode 215 Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 퀵 셀렉트 / 힙 | k번째로 큰 값. 퀵 셀렉트(평균 O(n))와 크기 k짜리 힙(O(n log k)) 두 가지로 풀어 비교해 보자 |
-| 5 | [LeetCode 912 Sort an Array](https://leetcode.com/problems/sort-an-array/) | 직접 구현 | 내장 정렬 없이 정렬을 구현하는 문제. 퀵 정렬은 입력에 같은 값이 많거나 정렬되어 있으면 느려지는 구현이 있으니, 무작위 기준값과 3분할이 왜 필요한지 확인할 수 있다 |
+| 1 | [백준 2750 수 정렬하기](https://acmicpc.net/problem/2750) | 분할 연습 | 피벗을 고르고 작은 값과 큰 값의 경계를 만든 뒤 양쪽을 재귀적으로 정렬한다. |
+| 2 | [백준 24090 알고리즘 수업 - 퀵 정렬 1](https://acmicpc.net/problem/24090) | 분할 규칙 | 원문의 피벗 선택과 교환 규칙을 따라가 K번째로 교환되는 두 수를 찾는다. |
+| 3 | [백준 25305 커트라인](https://acmicpc.net/problem/25305) | 순위 연습 | 작은 점수 배열을 내림차순으로 정렬해 K번째를 찾는다. 같은 점수가 여럿인 예에서 K번째로 작은 원소를 찾을 때의 인덱스와 비교한다. |
+| 4 | [백준 2751 수 정렬하기 2](https://acmicpc.net/problem/2751) | 큰 입력 | 퀵 정렬을 이미 정렬된 큰 입력에도 적용해 피벗 선택에 따른 분할 균형과 재귀 깊이를 점검한다. |
+| 5 | [백준 11004 K번째 수](https://acmicpc.net/problem/11004) | 퀵 셀렉트 | 분할 후 K번째 원소가 있는 구간만 남긴다. 순위 K를 배열 인덱스로 바꾸고 같은 값이 많은 경우를 시험한다. |
 
-## 연습 순서
+## 스스로 확인하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+원문처럼 마지막 값을 피벗으로 골라 이미 정렬된 배열을 분할해 보세요. 매번 양쪽에 몇 개가 남나요? 11004번에서는 K번째 값이 있는 쪽만 계속 처리할 수 있는 이유를 설명해 보세요.

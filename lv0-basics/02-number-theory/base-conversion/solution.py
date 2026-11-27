@@ -29,8 +29,11 @@ def from_base(text: str, base: int) -> int:
     if not 2 <= base <= 36:
         raise ValueError("진법은 2 이상 36 이하여야 합니다")
     negative = text.startswith("-")
+    digits = text.removeprefix("-")
+    if not digits:
+        raise ValueError("한 자리 이상의 숫자가 필요합니다")
     value = 0
-    for ch in text.lstrip("-").upper():
+    for ch in digits.upper():
         digit = DIGITS.index(ch)
         if digit >= base:
             raise ValueError(f"{ch!r} 는 {base} 진법의 숫자가 아닙니다")

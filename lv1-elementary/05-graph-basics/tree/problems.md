@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Rooted Trees](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_7_A) | 핵심 연습 | 부모·자식·깊이라는 루트 트리의 표현을 만든다 |
-| 2 | [CSES — Tree Diameter](https://cses.fi/problemset/task/1131) | 핵심 연습 | 유일한 경로 성질로 지름을 찾는다 |
-| 3 | [CSES — Tree Distances II](https://cses.fi/problemset/task/1133) | 심화·응용 | 심화로 서브트리 크기와 거리 합을 함께 계산한다 |
+| 1 | [백준 11725 트리의 부모 찾기](https://acmicpc.net/problem/11725) | 루트와 부모 | 무방향 트리를 1번에서 탐색하며 처음 방문할 때 부모를 결정한다. |
+| 2 | [백준 1068 트리](https://acmicpc.net/problem/1068) | 리프 | 서브트리를 제거한 뒤 남은 자식이 없는 정점을 센다. 자식을 잃은 부모와 루트 삭제를 따로 확인한다. |
+| 3 | [백준 15681 트리와 쿼리](https://acmicpc.net/problem/15681) | 서브트리 크기 | 자식들의 크기를 부모에 합치는 순서로 전처리해 여러 정점의 서브트리 크기를 바로 조회한다. |
 
 ## 연습 순서
 

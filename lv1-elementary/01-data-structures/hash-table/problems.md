@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Sum of Two Values](https://cses.fi/problemset/task/1640) | 핵심 연습 | 현재 수의 보수를 이전 원소의 해시에서 찾는다 |
-| 2 | [CSES — Subarray Sums II](https://cses.fi/problemset/task/1661) | 핵심 연습 | 누적 합의 등장 횟수를 사전에 저장한다 |
-| 3 | [CSES — Distinct Numbers](https://cses.fi/problemset/task/1621) | 핵심 연습 | 중복 제거와 해시 충돌의 영향을 구분한다 |
-| 4 | [LeetCode 1 Two Sum](https://leetcode.com/problems/two-sum/) | 보수 찾기 | 이미 본 값을 기록하고 `target − x`가 있는지 본다 (`two_sum`) |
-| 5 | [LeetCode 49 Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 키 설계 | 글자를 정렬한 문자열을 키로 써서 같은 구성끼리 묶는다 (`group_anagrams`) |
+| 1 | [백준 10815 숫자 카드](https://acmicpc.net/problem/10815) | 존재 확인 | 보유한 카드 번호를 집합에 저장하고 여러 번호의 포함 여부를 평균 O(1)에 조회한다. |
+| 2 | [백준 14425 문자열 집합](https://acmicpc.net/problem/14425) | 문자열 키 | 문자열을 통째로 키로 두고 조회가 성공한 횟수를 센다. 같은 문자열을 다시 질의하는 경우도 각각 반영한다. |
+| 3 | [백준 17219 비밀번호 찾기](https://acmicpc.net/problem/17219) | 키와 값 | 사이트 주소를 키, 비밀번호를 값으로 저장하고 질의 순서대로 대응하는 값을 출력한다. |
+| 4 | [백준 1620 나는야 포켓몬 마스터 이다솜](https://acmicpc.net/problem/1620) | 양방향 조회 | 이름에서 번호로 찾는 사전과 번호에서 이름으로 찾는 배열을 함께 구성한다. |
+| 5 | [백준 9375 패션왕 신해빈](https://acmicpc.net/problem/9375) | 분류와 집계 | 의상 종류별 개수를 사전으로 센다. 각 종류에서 하나도 고르지 않는 선택까지 고려해 조합 수를 구한다. |
 
 ## 연습 순서
 

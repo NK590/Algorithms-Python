@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Tasks and Deadlines](https://cses.fi/problemset/task/1630) | 핵심 연습 | 처리 시간이 짧은 작업부터 정렬해 목적함수를 최적화한다 |
-| 2 | [CSES — Movie Festival](https://cses.fi/problemset/task/1629) | 핵심 연습 | 구간의 종료 시각을 정렬 키로 선택한다 |
-| 3 | [AOJ — Stable Sort](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_2_C) | 핵심 연습 | 같은 키의 입력 순서를 보존하는 이유를 확인한다 |
-| 4 | [LeetCode 179 Largest Number](https://leetcode.com/problems/largest-number/) | 비교 함수 | `a+b`와 `b+a`를 비교하는 `cmp_to_key` (`largest_number`) |
+| 1 | [백준 11650 좌표 정렬하기](https://acmicpc.net/problem/11650) | 복합 키 | x좌표를 첫째 키, y좌표를 둘째 키로 삼아 좌표를 정렬한다. |
+| 2 | [백준 1181 단어 정렬](https://acmicpc.net/problem/1181) | 중복과 복합 키 | 중복 단어를 한 번만 남기고 길이와 사전순을 차례대로 비교한다. |
+| 3 | [백준 10814 나이순 정렬](https://acmicpc.net/problem/10814) | 안정 정렬 | 동일한 나이끼리의 가입 순서를 보존하도록 나이만 키로 사용한다. |
+| 4 | [백준 10825 국영수](https://acmicpc.net/problem/10825) | 서로 다른 정렬 방향 | 각 과목 점수의 오름·내림차순과 이름의 사전순을 순서가 있는 하나의 키로 표현한다. |
 
 ## 연습 순서
 

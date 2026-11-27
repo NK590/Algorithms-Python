@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Sum of Two Values](https://cses.fi/problemset/task/1640) | 핵심 연습 | 정렬된 배열의 양 끝에서 합을 조절한다 |
-| 2 | [CSES — Apartments](https://cses.fi/problemset/task/1084) | 핵심 연습 | 두 정렬된 목록을 같은 방향으로 이동한다 |
-| 3 | [CSES — Subarray Sums I](https://cses.fi/problemset/task/1660) | 핵심 연습 | 양수 수열에서 창의 합이 단조로 변함을 이용한다 |
+| 1 | [백준 3273 두 수의 합](https://acmicpc.net/problem/3273) | 양 끝 포인터 | 배열을 정렬한 뒤 양 끝 합을 보고 어느 포인터를 옮기면 목표에 가까워지는지 결정한다. |
+| 2 | [백준 2003 수들의 합 2](https://acmicpc.net/problem/2003) | 같은 방향의 포인터 | 모든 수가 양수라는 조건을 이용해 구간을 늘리거나 줄이며 목표 합을 만드는 구간을 센다. |
+| 3 | [백준 1806 부분합](https://acmicpc.net/problem/1806) | 최단 구간 | 합이 기준 이상인 동안 왼쪽 끝을 앞으로 보내면서 조건을 만족하는 가장 짧은 길이를 기록한다. |
 
 ## 연습 순서
 

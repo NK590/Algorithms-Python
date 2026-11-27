@@ -110,3 +110,4 @@ def reverse(head):
 
 - 선행: [배열](../../../lv0-basics/01-data-structures/array/)
 - 이어서: [스택](../stack/), [덱](../deque/), [트리](../../05-graph-basics/tree/)
+- 각 정점에 다음 정점이 하나씩 있는 그래프 전체에서는 여러 시작점의 경로가 합쳐질 수 있습니다. [함수 그래프와 반복 합성](../../../lv2-intermediate/02-graph-algorithms/functional-graph/)

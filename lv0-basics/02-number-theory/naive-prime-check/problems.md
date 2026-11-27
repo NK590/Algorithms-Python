@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Prime Numbers](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_1_C) | 핵심 연습 | 1 이하와 2를 구분하고 제곱근 이하의 약수만 검사해 소수 개수를 센다 |
-| 2 | [AtCoder — Next Prime](https://atcoder.jp/contests/abc149/tasks/abc149_c) | 핵심 연습 | 주어진 값 이상에서 후보를 차례로 판별해 첫 소수를 찾는다 |
-| 3 | [Library Checker — Primality Test](https://judge.yosupo.jp/problem/primality_test) | 심화·응용 | 큰 정수에서는 단순 약수 탐색이 느린 이유를 확인하고, 밀러–라빈으로 개선한다 |
+| 1 | [백준 1978 소수 찾기](https://acmicpc.net/problem/1978) | 소수 판정 | 각 수에 대해 제곱근 이하의 약수를 찾는다. 1, 2, 완전제곱수에서 반복 범위를 검산한다. |
+| 2 | [백준 2581 소수](https://acmicpc.net/problem/2581) | 구간에서 선별 | 범위 안의 소수만 골라 합과 최솟값을 구하고 소수가 하나도 없는 경우를 처리한다. |
+| 3 | [백준 11653 소인수분해](https://acmicpc.net/problem/11653) | 반복 나눗셈 | 작은 약수부터 나누어 반복되는 소인수를 출력한다. 나눗셈을 끝낸 뒤 남은 소인수도 확인한다. |
 
 ## 연습 순서
 

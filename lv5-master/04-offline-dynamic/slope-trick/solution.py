@@ -9,7 +9,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - window_min(lo, hi): f(x) ← min_{x+lo ≤ y ≤ x+hi} f(y) (lo ≤ hi). 평평한 구간이 넓어진다: L 은 전체 -hi, R 은 전체 -lo 만큼 평행 이동. 힙을 건드리지 않고 지연 오프셋 두 개로 처리한다.
 - shift(d): f(x) ← f(x - d). evaluate(x): f(x) 를 변화점으로부터 O(변화점 수) 에 계산. argmin(): 최솟값이 되는 구간 (l, r).
 - 응용: min_cost_non_decreasing, min_cost_strictly_increasing, min_cost_bounded_difference (이웃한 값의 차가 d 이하), narrow_rectangles (조각이 서로 닿도록 가로로 옮기는 최소 이동 거리), max_profit_buy_sell (사고팔기).
-- 직접 실행하면 Codeforces 713C 형식 — `n`, 이어서 n 개의 정수 — 를 받아 수열을 (순) 증가하게 만드는 데 필요한 ±1 연산의 최소 횟수를 출력합니다.
+- 직접 실행하면 백준 13323번 형식 — `n`, 이어서 n 개의 정수 — 를 받아 수열을 (순) 증가하게 만드는 데 필요한 ±1 연산의 최소 횟수를 출력합니다.
 """
 import heapq
 import sys

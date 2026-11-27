@@ -1,6 +1,6 @@
 # 고급 DP (Advanced DP)
 
-Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표를 채운다"였다면, 이 단원은 **표가 너무 커서, 점화식이 너무 느려서, 값이 확률이어서** 그대로는 안 되는 DP를 다룹니다: 상한이 10¹⁸인 수, 평균을 묻는 문제, `O(n²)`를 `O(n)`~`O(n log n)`으로 줄이는 최적화, 단계 수가 10¹⁸인 점화식.
+Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표를 채운다"였다면, 이 단원은 **표가 너무 커서, 점화식이 너무 느려서, 값이 확률이어서** 그대로는 안 되는 DP를 다룹니다: 폭이 좁은 격자의 경계, 인접 구간 병합, 상한이 10¹⁸인 수, 평균을 묻는 문제, `O(n²)`를 `O(n)`~`O(n log n)`으로 줄이는 최적화, 단계 수가 10¹⁸인 점화식.
 
 ## 한눈에 비교
 
@@ -11,6 +11,8 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 | [분할 정복 최적화](divide-and-conquer-optimization/) | `dp[g][i] = min_j dp[g−1][j] + cost(j, i)`의 `O(kn²)` | 최적 분할점의 단조성 + 분할 정복 | O(k n log n) |
 | [볼록 껍질 트릭](convex-hull-trick/) | `dp[i] = min_j (m_j·x_i + c_j)` 꼴의 `O(n²)` | 직선들의 아래 껍질, 리차오 트리 | O(n) ~ O(n log n) |
 | [행렬 거듭제곱](matrix-exponentiation/) | 선형 점화식의 `n`번째 항, `n`이 10¹⁸ | 변환 행렬 + 빠른 거듭제곱 | O(k³ log n) |
+| [프로필 DP](profile-dp/) | 길고 좁은 격자의 배치 수 | 앞으로 점유된 경계의 비트마스크 | O(HW × 2^W), W는 짧은 변 |
+| [크누스 최적화](knuth-optimization/) | 인접한 구간 병합의 세제곱 DP | 양 끝을 하나씩 줄인 두 구간의 최적 분할점 | O(n²) |
 
 ## 문제 신호로 고르기
 
@@ -21,6 +23,8 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 | "연속한 `k`개 구간으로 나눠 비용 합 최소", 비용이 구간 합으로 결정 | [분할 정복 최적화](divide-and-conquer-optimization/) |
 | 점화식을 전개하면 `(i의 값) × (j의 값)` 곱 항이 남는다 | [볼록 껍질 트릭](convex-hull-trick/) |
 | "`n`번째 항 mod `P`"에서 `n ≤ 10¹⁸`, "길이 `L`의 경로/문자열 수" | [행렬 거듭제곱](matrix-exponentiation/) |
+| 작은 폭을 가진 격자를 인접한 타일로 채운다 | [프로필 DP](profile-dp/) |
+| 인접한 파일 두 묶음을 합치며 마지막 비용이 구간 합이다 | [크누스 최적화](knuth-optimization/) |
 | 위 중 둘이 겹침 (예: 층 + 곱 항) | 층마다 CHT, 또는 분할 정복 최적화 |
 
 ## 개념 사이의 관계
@@ -42,5 +46,7 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 3. [분할 정복 최적화](divide-and-conquer-optimization/): 단조성으로 가속
 4. [볼록 껍질 트릭](convex-hull-trick/): 직선의 아래 껍질로 가속
 5. [행렬 거듭제곱](matrix-exponentiation/): 단계 수가 큰 DP
+6. [프로필 DP](profile-dp/)에서 비트마스크로 격자의 경계를 표현합니다.
+7. [크누스 최적화](knuth-optimization/)에서 구간 DP의 분할점 후보를 좁힙니다.
 
-선행: [DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [비트마스크 DP](../../lv2-intermediate/04-dynamic-programming/bitmask-dp/), [구간 DP](../../lv2-intermediate/04-dynamic-programming/interval-dp/), [분할 정복](../../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/). 이후: 크누스 최적화, Aliens 트릭, 키타마사 (Lv4).
+선행: [DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [비트마스크 DP](../../lv2-intermediate/04-dynamic-programming/bitmask-dp/), [구간 DP](../../lv2-intermediate/04-dynamic-programming/interval-dp/), [분할 정복](../../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/). 다음 레벨에서는 [Aliens 트릭](../../lv4-expert/06-misc/aliens-trick/)과 [키타마사](../../lv4-expert/06-misc/kitamasa/)를 다룹니다.

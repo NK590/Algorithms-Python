@@ -68,7 +68,7 @@ B진법의 한 자릿수는 0부터 B-1까지이고, 오른쪽에서 i번째 자
 
 ## 4. 구현
 
-전체 코드는 [solution.py](solution.py)에 있습니다.
+아래 예제는 2~36진법의 유효한 자릿수와 음이 아닌 정수를 가정합니다. 전체 구현은 맨 앞에 `-`를 한 번 허용하고 자릿수가 하나 이상인지 검사합니다. 예를 들어 `from_base("-1f", 16)`은 −31을 반환하고 `"-"`와 `"--1f"`는 `ValueError`를 일으킵니다. [solution.py](solution.py)
 
 ```python
 DIGITS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"

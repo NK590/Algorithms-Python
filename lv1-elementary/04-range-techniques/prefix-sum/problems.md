@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Static Range Sum Queries](https://cses.fi/problemset/task/1646) | 핵심 연습 | 반열린 구간을 두 누적 합의 차로 계산한다 |
-| 2 | [CSES — Subarray Sums II](https://cses.fi/problemset/task/1661) | 핵심 연습 | 누적 합과 해시를 결합해 음수도 있는 구간 합을 센다 |
-| 3 | [CSES — Subarray Divisibility](https://cses.fi/problemset/task/1662) | 핵심 연습 | 누적 합의 나머지별 빈도를 센다 |
-| 4 | [LeetCode 560 Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | 합이 K인 구간 개수 | 현재 누적 합이 S이면 이전 누적 합 S-K의 빈도를 더한 뒤 S를 등록한다. 음수 원소도 허용된다 |
+| 1 | [백준 11659 구간 합 구하기 4](https://acmicpc.net/problem/11659) | 구간 합 | 길이 0의 누적 합을 먼저 두고 닫힌 구간의 합을 두 누적 합의 차로 구한다. |
+| 2 | [백준 2559 수열](https://acmicpc.net/problem/2559) | 고정 길이 | 길이 K인 구간마다 누적 합의 차를 비교한다. 모든 온도가 음수인 경우 초기 최댓값을 확인한다. |
+| 3 | [백준 16139 인간-컴퓨터 상호작용](https://acmicpc.net/problem/16139) | 문자별 누적 빈도 | 문자마다 위치별 누적 개수를 만들어 부분 문자열 속 문자의 개수를 구한다. |
+| 4 | [백준 2015 수들의 합 4](https://acmicpc.net/problem/2015) | 누적 합 빈도 | 현재 누적 합에서 K를 뺀 값이 앞서 몇 번 등장했는지 세어 음수가 있는 경우에도 구간 수를 구한다. |
 
 ## 연습 순서
 

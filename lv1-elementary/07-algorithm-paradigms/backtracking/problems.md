@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Chessboard and Queens](https://cses.fi/problemset/task/1624) | 핵심 연습 | 열·대각선 충돌을 즉시 잘라 낸다 |
-| 2 | [CSES — Creating Strings](https://cses.fi/problemset/task/1622) | 핵심 연습 | 선택 후 상태를 복원하고 중복 순열을 피한다 |
-| 3 | [CSES — Grid Paths](https://cses.fi/problemset/task/1625) | 심화·응용 | 심화로 격자의 막힌 경로를 조기에 가지치기한다 |
-| 4 | [LeetCode 78 Subsets](https://leetcode.com/problems/subsets/) | 부분집합 | 각 원소를 넣는다/넣지 않는다. `all_subsets` |
-| 5 | [LeetCode 22 Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | 가지치기 | 열린 것 ≥ 닫힌 것이라는 조건으로 가지치기. `generate_parentheses` |
+| 1 | [백준 15649 N과 M (1)](https://acmicpc.net/problem/15649) | 선택과 복구 | 원소를 고를 때 사용 표시를 하고 재귀 호출이 끝나면 표시를 되돌린다. |
+| 2 | [백준 15650 N과 M (2)](https://acmicpc.net/problem/15650) | 후보 제한 | 조합의 다음 후보를 직전에 고른 값보다 크게 제한해 같은 선택을 중복 생성하지 않는다. |
+| 3 | [백준 1182 부분수열의 합](https://acmicpc.net/problem/1182) | 부분집합 | 각 원소를 포함하는 경우와 건너뛰는 경우로 나눈다. 목표가 0일 때 빈 선택을 제외한다. |
+| 4 | [백준 14888 연산자 끼워넣기](https://acmicpc.net/problem/14888) | 남은 자원 | 연산자별 남은 개수를 갱신·복구하며 식의 최댓값과 최솟값을 구한다. |
+| 5 | [백준 9663 N-Queen](https://acmicpc.net/problem/9663) | 가지치기 | 퀸을 행마다 하나 배치하며 이미 사용한 열과 두 대각선을 검사해 불가능한 분기를 즉시 제거한다. |
 
 ## 연습 순서
 

@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Connected Components](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_11_D) | 핵심 연습 | 연결 요소 번호를 붙여 질의에 답한다 |
-| 2 | [CSES — Building Roads](https://cses.fi/problemset/task/1666) | 핵심 연습 | 각 요소의 대표 정점을 연결한다 |
-| 3 | [CSES — Counting Rooms](https://cses.fi/problemset/task/1192) | 핵심 연습 | 격자에서 요소 탐색을 반복한다 |
+| 1 | [백준 2606 바이러스](https://acmicpc.net/problem/2606) | 한 연결 요소 | 1번 컴퓨터가 속한 연결 요소의 크기를 구하고 시작 정점 자신은 답에서 뺀다. |
+| 2 | [백준 11724 연결 요소의 개수](https://acmicpc.net/problem/11724) | 모든 연결 요소 | 미방문 정점에서 새 탐색을 시작하는 횟수를 센다. 간선이 없는 정점도 한 연결 요소다. |
+| 3 | [백준 2667 단지번호붙이기](https://acmicpc.net/problem/2667) | 격자 위의 연결 요소 | 집이 있는 칸의 4방향 연결 요소마다 크기를 세고 크기를 오름차순으로 출력한다. |
 
 ## 연습 순서
 

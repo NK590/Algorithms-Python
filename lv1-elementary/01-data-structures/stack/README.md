@@ -101,7 +101,7 @@ def is_balanced(text):
 
 - **단조 스택**: 값이 한 방향으로만 증가하도록 유지하는 스택 → [모노톤 스택](../../../lv2-intermediate/08-search-techniques/monotonic-stack/)
 - **스택으로 큐 만들기 / 큐로 스택 만들기**: [큐](../queue/)의 `TwoStackQueue`
-- **중위 표기식 → 후위 표기식 변환**(연산자 우선순위): 스택에 연산자를 쌓고 우선순위가 낮은 연산자를 만나면 꺼냅니다.
+- 괄호 범위마다 연산자를 쌓아 중위식을 후위식으로 바꿀 수 있습니다. 같은 우선순위에서 먼저 나온 연산자를 언제 꺼낼지 손으로 추적해 보세요. [중위 표기식 파싱](../infix-parsing/)
 - **히스토그램에서 가장 큰 직사각형** 같은 고급 응용
 
 ## 8. 연습문제
@@ -111,4 +111,4 @@ def is_balanced(text):
 ## 9. 다음 단계
 
 - 선행: [배열](../../../lv0-basics/01-data-structures/array/)
-- 이어서: [큐](../queue/), [덱](../deque/), [DFS](../../05-graph-basics/dfs/), [모노톤 스택](../../../lv2-intermediate/08-search-techniques/monotonic-stack/)
+- 이어서: [중위 표기식 파싱](../infix-parsing/), [큐](../queue/), [덱](../deque/), [DFS](../../05-graph-basics/dfs/), [모노톤 스택](../../../lv2-intermediate/08-search-techniques/monotonic-stack/)

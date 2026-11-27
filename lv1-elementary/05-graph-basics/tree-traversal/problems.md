@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Tree Walk](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_7_C) | 핵심 연습 | 전위·중위·후위 순회의 출력 시점을 비교한다 |
-| 2 | [CSES — Subtree Queries](https://cses.fi/problemset/task/1137) | 핵심 연습 | DFS 순서로 서브트리를 연속 구간으로 바꾼다 |
-| 3 | [CSES — Path Queries](https://cses.fi/problemset/task/1138) | 핵심 연습 | 조상에서 자식으로 누적 상태를 전달한다 |
+| 1 | [백준 1991 트리 순회](https://acmicpc.net/problem/1991) | 세 가지 순회 | 같은 이진트리에서 루트를 출력하는 시점을 바꾸어 전위·중위·후위 순회 결과를 확인한다. |
+| 2 | [백준 9934 완전 이진 트리](https://acmicpc.net/problem/9934) | 중위 순회와 깊이 | 모든 층이 꽉 찬 나무에서는 중위 순회 목록의 가운데가 루트다. 같은 규칙으로 양쪽을 나누며 깊이별 노드를 구한다. |
+| 3 | [백준 2263 트리의 순회](https://acmicpc.net/problem/2263) | 심화 · 트리 복원 | 후위 순회의 마지막 값으로 루트를 찾고 중위 순회에서 두 서브트리의 범위를 나누어 전위 순회를 복원한다. |
 
 ## 연습 순서
 

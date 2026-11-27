@@ -13,6 +13,20 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 - **선수 지식**: Lv4 내용
 - **이 레벨을 마치면**: 최상위 알고리즘의 핵심 아이디어와 적용 조건을 설명하고, 참고 구현을 읽고 검증할 수 있다
 
+## 분야별로 골라 읽기
+
+그래프, 수열, 수론, 최적화 중 한 경로를 골라 작은 입력의 정답을 먼저 구해 보세요. 같은 단원 안에서도 BOJ가 요구하는 연산과 참고 프로그램의 출력 형식이 달라집니다.
+
+| 분야 | 선수 지식과 선택할 단원 | 제출 전에 확인할 것 |
+|---|---|---|
+| 동적 트리와 트리 DP | [스플레이 트리](../lv4-expert/03-advanced-data-structures/splay-tree/)와 [헤비-라이트 분할](../lv4-expert/02-tree-decomposition/heavy-light-decomposition/) → [링크-컷 트리](01-dynamic-trees/link-cut-tree/). 트리 모양이 고정되고 정점 DP 값이 바뀌면 [정적 탑 트리](01-dynamic-trees/top-tree/) | 2927번은 정점 값 대입과 연결 여부에 따른 출력이 필요하다. 13513번에는 흰 정점 사이의 지름과 클러스터 경계까지의 거리를 새로 정의해야 한다. [링크-컷 문제](01-dynamic-trees/link-cut-tree/problems.md) · [탑 트리 문제](01-dynamic-trees/top-tree/problems.md) |
+| 일반 그래프 매칭과 두 독립성 조건 | [이분 매칭](../lv3-advanced/03-graph-advanced/bipartite-matching/)에서 증가 경로를 복습한 뒤 홀수 사이클은 [블로섬](02-matching-matroid/blossom/), 두 종류의 제약은 [매트로이드 교집합](02-matching-matroid/matroid-intersection/) | 15737번은 매칭의 크기를 출력한다. 16046번은 삭제할 간선 집합을 선택하고, 색별로 남은 두 그래프의 연결 여부를 각각 검사해야 한다. [매칭 문제](02-matching-matroid/blossom/problems.md) · [교집합 문제](02-matching-matroid/matroid-intersection/problems.md) |
+| 선형 점화식과 다항식 | [키타마사](../lv4-expert/06-misc/kitamasa/)와 [모듈러 역원](../lv2-intermediate/06-number-theory/modular-inverse/) → [벌레캠프–매시](03-algebra/berlekamp-massey/). 큰 차수의 급수 계산은 [FFT·NTT](../lv4-expert/01-number-theory/fft-ntt/) → [다항식 연산](03-algebra/polynomial-operations/) | 13716번은 가중 피보나치의 누적합으로 초기 항을 만든다. 26037번은 log(1+P)와 exp(P)−1 두 줄을 요구하므로 예제 실행부의 상수항과 항 수를 조정한다. [점화식 문제](03-algebra/berlekamp-massey/problems.md) · [급수 문제](03-algebra/polynomial-operations/problems.md) |
+| 큰 범위의 곱셈적 함수 합 | [에라토스테네스의 체](../lv1-elementary/06-number-theory/sieve-of-eratosthenes/)와 [뫼비우스 반전](../lv4-expert/01-number-theory/mobius-inversion/) → [민-25 체](03-algebra/min-25-sieve/) | 30919번은 소수 개수 테이블로 답한다. 32240번은 서로소 쌍의 합을 곱셈적 함수의 합으로 바꾸고 소수 거듭제곱에서의 값을 지정한다. [연습문제](03-algebra/min-25-sieve/problems.md) |
+| 시간에 따른 변화와 최적화 | [유니온 파인드](../lv2-intermediate/02-graph-algorithms/union-find/)와 [세그먼트 트리](../lv3-advanced/01-range-query-structures/segment-tree/) → [오프라인 동적 연결성](04-offline-dynamic/offline-dynamic-connectivity/). [우선순위 큐](../lv1-elementary/01-data-structures/priority-queue/)와 [DP](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) → [기울기 트릭](04-offline-dynamic/slope-trick/) | 16911번은 각 간선의 추가 시점과 삭제 시점을 짝짓는다. 13323번은 증가 조건을 위치만큼 평행 이동해 비감소 조건으로 만들고 비용을 출력한다. [연결성 문제](04-offline-dynamic/offline-dynamic-connectivity/problems.md) · [기울기 문제](04-offline-dynamic/slope-trick/problems.md) |
+
+같은 10만 번의 링크-컷 연산도 모양과 질의 종류에 따라 시간이 달라집니다. 단원의 기존 Python 측정에서 사슬의 고정 시작점 경로 합은 5.45초, 깊은 무작위 트리의 경로 합은 10.4초였습니다. 민-25 체의 소수 계수도 10¹⁰에서 2.05초, 10¹¹에서 11.5초였습니다. 입력 한도가 더 크다면 작은 서브태스크에서 모델과 출력을 검산하고 최대 입력에 가까운 시간·메모리를 별도로 재세요. [동적 트리 측정표](01-dynamic-trees/link-cut-tree/) · [소수 계수 측정표](03-algebra/min-25-sieve/) · [Lv5 선택 복습](../docs/reference-guide.md#lv5-선택-복습)
+
 ## 개념 목록
 
 <!-- INDEX:START -->

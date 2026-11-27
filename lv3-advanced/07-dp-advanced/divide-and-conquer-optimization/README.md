@@ -168,13 +168,13 @@ def partition_cost(n, k, cost):
 - **불가능한 상태**: `g`개로 `i < g`개를 나눌 수는 없습니다. 이 구현은 층마다 `i`의 하한을 `g`로 둡니다.
 - **동점일 때 최적 `j`**: 가장 작은 `j`를 일관되게 선택해야 단조성의 증명이 그대로 성립합니다 (`value < best_value`로 처음 만난 것을 유지).
 - **`k > n`**: 비어 있지 않은 묶음 `k`개가 불가능합니다. 문제가 "최대 `k`개"를 허용하는지 읽고 `min(k, n)`으로 줄일지 결정하세요.
-- **비용 계산이 `O(1)`이 아님**: 누적 합으로 `O(1)`을 만들지 못하면 전체가 `O(k n log n · 비용)`이 됩니다. 비용이 "구간 안의 서로 다른 값의 수"처럼 어려우면 모스 알고리즘 식으로 구간을 한 칸씩 옮기며 계산합니다 (CF 868F).
+- 구간 비용을 한 번 계산하는 데 `T` 시간이 들면 전체 시간은 `O(k n log n · T)`입니다. 구간 안에서 값이 같은 쌍의 수를 비용으로 쓴다면, 양 끝을 옮기며 값별 빈도와 쌍의 수를 갱신할 수 있습니다. 이 경우에는 양 끝의 총 이동 횟수도 따져야 합니다.
 - **오버플로** (C++/Java): 비용이 `10¹⁸`에 가까울 수 있어 64비트 정수 필요. `∞` 값을 너무 크게 잡으면 덧셈에서 넘칩니다.
 - **최대화 문제**: 최솟값 대신 최댓값을 구할 때 부등식의 방향이 바뀝니다. 비용에 `−`를 붙여 최소화로 바꾸고 monge를 다시 확인하세요.
 
 ## 7. 변형과 응용
 
-- **크누스 최적화**: 구간 DP `dp[l][r] = min_k dp[l][k] + dp[k][r] + cost(l, r)`에서 `opt[l][r−1] ≤ opt[l][r] ≤ opt[l+1][r]`를 이용해 `O(n³)`을 `O(n²)`으로 (파일 합치기 예제 파일 합치기).
+- **크누스 최적화**에서 파일 `l`부터 `r`까지 합치는 비용을 `dp[l][r]`로 두면 `dp[l][l] = 0`입니다. 양 끝을 포함하는 구간 `[l, r]`을 `[l, k]`와 `[k+1, r]`로 나누면 `dp[l][r] = cost(l, r) + min_{l ≤ k < r}(dp[l][k] + dp[k+1][r])`입니다. 파일 크기의 구간 합을 `cost(l, r)`로 쓰면 최적 분할점이 `opt[l][r−1] ≤ opt[l][r] ≤ opt[l+1][r]`를 만족해 전체 계산을 `O(n³)`에서 `O(n²)`으로 줄일 수 있습니다. [백준 11066 파일 합치기](https://acmicpc.net/problem/11066)
 - **볼록 껍질 트릭**: 비용이 `(누적 합의 차)²`이고 `dp[i] = min_j dp[j] + (S_i − S_j)² + c`처럼 *층이 없으면* [CHT](../convex-hull-trick/)로 `O(n)`~`O(n log n)`. 층이 있어도 각 층에 CHT를 쓸 수 있습니다.
 - **Aliens 트릭 (WQS 이분 탐색)**: 층 수 `k`가 큰 경우 묶음마다 상수 `λ`의 벌점을 매겨 층 차원을 없애고 `λ`를 이분 탐색합니다 (Lv4).
 - **온라인 분할 정복**: `dp[i] = min_{j<i} dp[j] + cost(j, i)`처럼 같은 배열 안에서 자기를 참조하는 DP는 분할 정복 안에서 *왼쪽 → 오른쪽 기여 → 오른쪽* 순서로 계산합니다 (CDQ 분할 정복과 같은 틀).
@@ -188,4 +188,4 @@ def partition_cost(n, k, cost):
 ## 9. 다음 단계
 
 - 선행: [DP](../../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [분할 정복](../../../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/), [구간 DP](../../../lv2-intermediate/04-dynamic-programming/interval-dp/), [누적 합](../../../lv1-elementary/04-range-techniques/prefix-sum/)
-- 이어서: [볼록 껍질 트릭](../convex-hull-trick/), Aliens 트릭·크누스 최적화 (Lv4)
+- 이어서 [볼록 껍질 트릭](../convex-hull-trick/)과 [Lv4 Aliens 트릭](../../../lv4-expert/06-misc/aliens-trick/)을 학습할 수 있습니다. 인접 구간 병합의 분할점 경계와 증명은 [크누스 최적화](../knuth-optimization/)에서 다룹니다.

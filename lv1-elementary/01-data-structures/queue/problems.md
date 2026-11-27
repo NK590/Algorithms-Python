@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Queue](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_3_B) | 핵심 연습 | 라운드 로빈의 대기 순서를 큐로 시뮬레이션한다 |
-| 2 | [CSES — Message Route](https://cses.fi/problemset/task/1667) | 핵심 연습 | BFS에서 FIFO 순서가 최단 거리를 보장하는 이유를 확인한다 |
-| 3 | [CSES — Labyrinth](https://cses.fi/problemset/task/1193) | 핵심 연습 | 격자 BFS와 경로 복원을 결합한다 |
+| 1 | [백준 10845 큐](https://acmicpc.net/problem/10845) | 큐 명령 | 앞에서 꺼내고 뒤에 넣는 FIFO 순서와 빈 큐에서 각 명령의 반환값을 확인한다. |
+| 2 | [백준 2164 카드2](https://acmicpc.net/problem/2164) | 큐 시뮬레이션 | 맨 앞의 카드를 버리고 다음 카드를 뒤로 옮기는 과정을 한 장이 남을 때까지 반복한다. |
+| 3 | [백준 18258 큐 2](https://acmicpc.net/problem/18258) | 대량 명령 | 많은 명령을 처리하면서 목록 맨 앞 삭제에 드는 원소 이동을 피하고 입력·출력 비용을 함께 관리한다. |
 
 ## 연습 순서
 

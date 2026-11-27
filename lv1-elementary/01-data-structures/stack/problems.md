@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Stack](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_3_A) | 핵심 연습 | 후위 표기식을 스택으로 계산하며 피연산자 순서를 지킨다 |
-| 2 | [CSES — Nearest Smaller Values](https://cses.fi/problemset/task/1645) | 핵심 연습 | 단조 스택으로 확장해 불필요한 후보를 제거한다 |
-| 3 | [CSES — Chessboard and Queens](https://cses.fi/problemset/task/1624) | 심화·응용 | 심화 연습으로 탐색 상태를 저장하고 되돌리는 과정을 이해한다 |
+| 1 | [백준 10828 스택](https://acmicpc.net/problem/10828) | 스택 명령 | 마지막에 들어온 값을 먼저 꺼낸다. 빈 스택에서 top과 pop을 호출한 결과를 확인한다. |
+| 2 | [백준 10773 제로](https://acmicpc.net/problem/10773) | 실행 취소 | 0이 나올 때 가장 최근에 남겨 둔 수 하나를 제거하고 최종 합을 구한다. |
+| 3 | [백준 4949 균형잡힌 세상](https://acmicpc.net/problem/4949) | 여러 종류의 괄호 | 닫는 괄호가 나올 때 맨 위의 여는 괄호와 종류를 비교하고 끝에 남은 괄호도 검사한다. |
 
 ## 연습 순서
 

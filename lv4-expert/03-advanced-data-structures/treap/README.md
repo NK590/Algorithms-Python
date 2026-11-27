@@ -121,7 +121,7 @@ def _merge(self, a, b):                         # a 의 모든 원소가 b 의 �
 - `ImplicitTreap(values, seed)`: `insert`, `append`, `erase`(값 반환), `get`/`[]`, `reverse(l, r)`, `add(l, r, d)`, `range_sum`, `range_min`, `move(l, r, to)`, `to_list`. 초기 배열은 데카르트 트리 방식으로 `O(n)`에 만듭니다 (스택으로 오른쪽 척추 유지).
 - `OrderedMultiset(values, seed)`: `add`, `remove`(하나, 성공 여부), `count`, `rank`, `count_at_most`, `kth_smallest`(1부터), `[i]`(0부터), `floor`/`ceil`/`predecessor`/`successor`, `pop_min`/`pop_max`, `in`.
 - 우선순위는 시드가 있는 난수라 같은 입력이면 같은 모양입니다. 분할·병합이 재귀지만 기대 깊이가 `O(log n)`이라 재귀 한도 문제가 없습니다 (아래 표 참고).
-- 직접 실행하면 Library Checker "Range Reverse Range Sum" 형식 — `N Q`, 수열, 질의 `0 l r`(반열린 `[l, r)` 뒤집기) 또는 `1 l r`(합 출력) — 을 처리합니다.
+- 직접 실행하면 구간 뒤집기와 구간 합 예제 형식 — `N Q`, 수열, 질의 `0 l r`(반열린 `[l, r)` 뒤집기) 또는 `1 l r`(합 출력) — 을 처리합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 

@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Creating Strings](https://cses.fi/problemset/task/1622) | 핵심 연습 | 중복 문자를 가진 서로 다른 순열을 만든다 |
-| 2 | [CSES — Apple Division](https://cses.fi/problemset/task/1623) | 핵심 연습 | 부분집합의 선택·미선택을 탐색한다 |
-| 3 | [CSES — Chessboard and Queens](https://cses.fi/problemset/task/1624) | 핵심 연습 | 행마다 하나씩 고르는 순열과 가지치기를 연결한다 |
+| 1 | [백준 15649 N과 M (1)](https://acmicpc.net/problem/15649) | 순열 | 1부터 N까지 서로 다른 M개를 골라 순서를 구분한다. 사전순 첫 수열과 마지막 수열을 손으로 확인한다. |
+| 2 | [백준 15650 N과 M (2)](https://acmicpc.net/problem/15650) | 조합 | 같은 원소를 고르는 여러 순서를 하나로 묶기 위해 다음 원소를 이전 값보다 큰 수로 제한한다. |
+| 3 | [백준 2309 일곱 난쟁이](https://acmicpc.net/problem/2309) | 조합의 조건 | 아홉 키 중 일곱 개를 선택해 합 조건을 검사한다. 빠진 두 명을 고르는 방법과 후보 수를 비교한다. |
 
 ## 연습 순서
 

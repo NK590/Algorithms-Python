@@ -6,17 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [Library Checker — Z Algorithm](https://judge.yosupo.jp/problem/zalgorithm) | 핵심 연습 | 접두사와 각 접미사의 LCP 길이를 구한다 |
-| 2 | [CSES — String Matching](https://cses.fi/problemset/task/1753) | 핵심 연습 | 패턴과 본문을 구분자로 연결해 매칭한다 |
-| 3 | [LeetCode 28 Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 문자열 찾기 | `z_search`의 가장 기본형. 내장 `find`와 결과를 비교해 보기 |
-| 4 | [LeetCode 459 Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | 완전한 반복 | 최소 주기 `p`가 `n`의 약수이고 `p < n`인가 |
-| 5 | [LeetCode 214 Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | 접두사 회문 | `s + 구분자 + reverse(s)`의 Z에서 가장 긴 "접두사 회문"을 찾는다 |
-| 6 | [LeetCode 2223 Sum of Scores of Built Strings](https://leetcode.com/problems/sum-of-scores-of-built-strings/) | `sum(z)` | 모든 접미사의 점수가 곧 `z` 값. 한 줄 문제이지만 Z의 정의를 정확히 이해해야 한다 |
-| 7 | [Codeforces 126B Password](https://codeforces.com/problemset/problem/126/B) | 테두리가 중간에도 | 접두사이자 접미사이면서 **가운데에도** 나오는 가장 긴 조각. 테두리 + 앞쪽 위치의 `z` 최댓값 |
-| 8 | [Codeforces 432D Prefixes and Suffixes](https://codeforces.com/problemset/problem/432/D) | 테두리별 출현 횟수 | 모든 테두리의 길이와 문자열 안 출현 횟수를 함께. `prefix_occurrence_counts` |
+| 1 | [백준 16916 부분 문자열](https://acmicpc.net/problem/16916) | 존재 여부 | 패턴과 텍스트 사이에 구분자를 넣고 패턴 길이만큼 일치하는 위치가 있는지 검사한다. |
+| 2 | [백준 1786 찾기](https://acmicpc.net/problem/1786) | 모든 시작점 | 겹치는 출현을 포함해 일치하는 모든 위치를 원문이 요구하는 1 기반 좌표로 바꾼다. |
+| 3 | [백준 4354 문자열 제곱](https://acmicpc.net/problem/4354) | 주기 | 접두사와 접미사가 맞는 이동량 중 전체 길이를 나누는 가장 작은 값을 찾는다. |
+| 4 | [백준 13713 문자열과 쿼리](https://acmicpc.net/problem/13713) | 뒤집은 Z 배열 | 원문의 접미사 비교를 뒤집은 문자열의 접두사 비교로 바꿔 질의마다 Z 값을 읽는다. |
+| 5 | [백준 13576 Prefix와 Suffix](https://acmicpc.net/problem/13576) | 길이별 출현 횟수 | 접두사와 접미사가 같은 길이를 찾고 Z 값이 그 길이 이상인 위치의 수를 합산한다. |
+| 6 | [백준 16229 반복 패턴](https://acmicpc.net/problem/16229) | 주기를 완성하는 접미사 | 각 후보 길이에서 Z 값으로 기존 부분의 일치를 검사한 뒤 허용된 추가 길이로 패턴을 두 번 이상 완성할 수 있는지 확인한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+본문 aaaa에서 패턴 aa가 시작되는 세 위치를 모두 찾으세요. 구분자를 넣은 문자열의 인덱스와 원래 본문의 인덱스를 따로 표시하면 좌표 변환을 검산할 수 있습니다.

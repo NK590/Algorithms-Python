@@ -6,15 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Apple Division](https://cses.fi/problemset/task/1623) | 핵심 연습 | 부분집합을 두 절반으로 나눠 합을 결합한다 |
-| 2 | [CSES — Sum of Four Values](https://cses.fi/problemset/task/1642) | 핵심 연습 | 두 쌍의 합을 결합하되 인덱스 중복을 제외한다 |
-| 3 | [LeetCode 1755 Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/) | 목표에 가장 가까운 합 | `n ≤ 40`, 음수 가능. `closest_subset_sum`의 기본형. 빈 부분수열이 허용된다 |
-| 4 | [LeetCode 2035 Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | 두 배열로 나눠 합의 차 최소화 | 원소 `2n ≤ 30`. 각 절반에서 *고른 개수별*로 합을 나열해 맞춘다 |
-| 5 | [LeetCode 805 Split Array With Same Average](https://leetcode.com/problems/split-array-with-same-average/) | 평균이 같은 두 부분으로 나누기 | 개수별 합 집합 + 평균 조건을 정수로 바꾸는 법 |
-| 6 | [Codeforces 1006F Xor-Paths](https://codeforces.com/problemset/problem/1006/F) | 격자 경로의 XOR | 출발점과 도착점에서 중간 대각선까지 각각 탐색해 대각선에서 만난다 |
+| 1 | [백준 1450 냅색문제](https://acmicpc.net/problem/1450) | 용량 이하 조합 | 양쪽 부분집합 합을 구한 뒤 한쪽 합마다 남은 용량 이하인 다른 쪽 합의 개수를 찾는다. |
+| 2 | [백준 1208 부분수열의 합 2](https://acmicpc.net/problem/1208) | 목표 합과 중복 | 음수와 중복 합을 허용해 양쪽의 경우의 수를 곱하고 목표가 0이면 빈 선택 하나를 뺀다. |
+| 3 | [백준 2143 두 배열의 합](https://acmicpc.net/problem/2143) | 연속 부분 배열 | 두 배열에서 연속 부분 배열의 합을 따로 나열하고 목표 합을 만드는 쌍의 빈도를 센다. |
+| 4 | [백준 7453 합이 0인 네 정수](https://acmicpc.net/problem/7453) | 네 묶음 분할 | 두 배열씩 합쳐 두 목록으로 줄인 뒤 합이 서로 반대인 쌍과 중복 개수를 구한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+서로 같은 값이 있거나 목표 합이 0인 작은 배열을 완전 탐색하세요. 같은 합을 만드는 서로 다른 선택과 양쪽에서 모두 아무것도 고르지 않는 선택을 구분해야 합니다.

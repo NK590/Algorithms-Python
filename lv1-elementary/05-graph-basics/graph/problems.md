@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Graph](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_11_A) | 핵심 연습 | 정점 번호와 인접 행렬을 대응시킨다 |
-| 2 | [CSES — Building Roads](https://cses.fi/problemset/task/1666) | 핵심 연습 | 간선 목록을 인접 리스트로 바꿔 연결성을 살핀다 |
-| 3 | [CSES — Message Route](https://cses.fi/problemset/task/1667) | 핵심 연습 | 무방향 간선을 양쪽에 추가하고 경로를 찾는다 |
+| 1 | [백준 2606 바이러스](https://acmicpc.net/problem/2606) | 무방향 그래프 | 한 연결을 인접 리스트 양쪽에 기록하고 1번에서 갈 수 있는 다른 정점 수를 구한다. |
+| 2 | [백준 1260 DFS와 BFS](https://acmicpc.net/problem/1260) | 이웃 순서 | 같은 무방향 그래프를 한 번 구성한 뒤 인접 정점을 작은 번호부터 처리하는 DFS와 BFS 결과를 비교한다. |
+| 3 | [백준 11403 경로 찾기](https://acmicpc.net/problem/11403) | 방향과 도달 가능성 | 인접 행렬로 입력된 방향 그래프에서 길이가 양수인 경로가 있는지 조사한다. 시작점으로 돌아오는 순환도 확인한다. |
 
 ## 연습 순서
 

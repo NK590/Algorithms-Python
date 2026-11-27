@@ -136,7 +136,7 @@ def completed_concept(tmp_path):
     path = tmp_path / "concept"
     write(path / "test_solution.py", "def test_example():\n    assert 2 + 2 == 4\n")
     write(path / "problems.md", "\n".join(
-        f"| {i} | [problem](https://example.com/{i}) | 핵심 연습 | 상태와 전이를 확인한다 |"
+        f"| {i} | [백준 {1000 + i} 문제 제목](https://acmicpc.net/problem/{1000 + i}) | 핵심 연습 | 상태와 전이를 확인한다 |"
         for i in range(1, 4)))
     body = "\n".join(f"## {i}. 설명\n본문" for i in range(1, 10))
     for heading in gi.EXPLANATION_HEADINGS:
@@ -156,14 +156,16 @@ def test_done_rejects_empty_tests_and_duplicate_or_unexplained_problems(tmp_path
     path, meta, body = completed_concept(tmp_path)
     write(path / "test_solution.py", "# Tests will be added later.\n")
     write(path / "problems.md", "\n".join([
-        "| 1 | [a](https://example.com/a) | 핵심 연습 | 설명 |",
-        "| 2 | [a again](https://example.com/a) | 핵심 연습 | 설명 |",
-        "| 3 | [b](https://example.com/b) | 핵심 연습 | |",
-        "| 4 | [c](https://example.com/c) | 핵심 연습 | |",
+        "| 1 | [백준 1000 A+B](https://acmicpc.net/problem/1000) | 핵심 연습 | 설명 |",
+        "| 2 | [백준 1001 A-B](https://www.acmicpc.net/problem/1000) | 핵심 연습 | 설명 |",
+        "| 3 | [백준 1001 A-B](https://acmicpc.net/problem/1001) | 핵심 연습 | |",
+        "| 4 | [백준 1002 터렛](https://acmicpc.net/problem/1002) | 핵심 연습 | |",
     ]))
     repo = gi.Repo(tmp_path)
     gi.validate_done_content(repo, path, meta, body)
     assert any("실제 테스트 함수" in error for error in repo.errors)
+    assert any("중복된 백준 문제 번호" in error for error in repo.errors)
+    assert any("URL 번호와 맞추세요" in error for error in repo.errors)
     assert any("문제 링크를 3개" in error for error in repo.errors)
 
 
@@ -219,12 +221,15 @@ def test_invalid_external_urls_are_reported(tmp_path, url):
     assert len(repo.errors) == 1 and "잘못된 외부 URL" in repo.errors[0]
 
 
-def test_replaced_problem_platform_is_rejected(tmp_path):
+@pytest.mark.parametrize("url", ["https://example.com/problem/1000", "https://acmicpc.net/problem/abc",
+                                 "https://acmicpc.net.evil.example/problem/1000"])
+def test_practice_lists_require_boj_problem_urls_even_outside_the_table(tmp_path, url):
     root = make_repo(tmp_path)
-    write(root / "docs.md", "[old problem](https://www.acmicpc.net/problem/1000)\n")
+    write(root / "problems.md", f"[practice]({url})\n")
+    write(root / "guide.md", "[백준 공지](https://acmicpc.net/board/view/166446)\n")
     repo = gi.load_repo(root)
     gi.check_links(repo)
-    assert any("교체가 필요한 문제 레퍼런스" in error for error in repo.errors)
+    assert len(repo.errors) == 1 and "백준 문제 원문" in repo.errors[0]
 
 
 # ---------------------------------------------------------------- 실제 리포지토리

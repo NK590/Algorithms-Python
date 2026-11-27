@@ -77,6 +77,12 @@ def test_small_and_special_trees():
     assert solution.tree_diameter(4, [(0, 1, 0), (1, 2, 0), (2, 3, 0)])[0] == 0  # 가중치가 모두 0
 
 
+def test_centers_connected_by_zero_weight_edges():
+    edges = [(0, 1, 1), (1, 2, 0), (2, 3, 0), (3, 4, 1)]
+    assert solution.eccentricities(5, edges) == [2, 1, 1, 1, 2]
+    assert solution.tree_centers(5, edges) == [1, 2, 3]
+
+
 def test_readme_example():
     # 정점 0..5: 0-1(3), 1-2(2), 1-3(4), 3-4(1), 3-5(6)
     edges = [(0, 1, 3), (1, 2, 2), (1, 3, 4), (3, 4, 1), (3, 5, 6)]

@@ -8,7 +8,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - 층마다 실제 값의 접두사 합도 저장하면 "구간에서 x 보다 작은 수들의 합", "가장 작은 k 개의 합" 도 같은 방식으로 나온다.
 - WaveletMatrix: access, kth_smallest(1 부터), count_less / count_at_most / count_equal / count_in_range, predecessor / successor, sum_less, sum_smallest, median.
   준비 O(n log σ) 시간·메모리, 질의 O(log σ) (σ = 서로 다른 값의 수). 값은 정수. 구간은 모두 반열린 [l, r).
-- 직접 실행하면 Library Checker "Range Kth Smallest" 형식 — `N Q`, 수열, 질의 `l r k` (반열린 구간 [l, r), k 는 0 부터) — 를 받아 각 질의의 답을 출력합니다.
+- 직접 실행하면 구간 순위 질의 예제 형식 — `N Q`, 수열, 질의 `l r k` (반열린 구간 [l, r), k 는 0 부터) — 를 받아 각 질의의 답을 출력합니다.
 """
 import sys
 from bisect import bisect_left, bisect_right

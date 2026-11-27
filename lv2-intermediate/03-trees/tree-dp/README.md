@@ -139,8 +139,8 @@ def max_weight_independent_set(n, weights, edges):
 
 - **서브트리 크기·합**: `size[v] = 1 + Σ size[자식]`. ([트리](../../../lv1-elementary/05-graph-basics/tree/)에서 다룸)
 - **트리의 지름, 중심**: DP로도 구할 수 있습니다. → [트리의 지름](../tree-diameter/)
-- **이진 트리 위의 카메라/집 도둑**: 같은 틀(LeetCode 337, 968)
-- **루트를 바꾸는 DP(리루팅)**: 모든 정점을 루트로 했을 때의 값을 O(n)에 구하려면 위로 올라오는 값을 한 번 더 계산합니다.
+- **선택 복원**: [백준 2213 트리의 독립집합](https://acmicpc.net/problem/2213)에서는 최댓값과 함께 해당 정점들도 출력합니다. 부모를 선택하면 자식에서는 미선택 상태를 따라갑니다.
+- 모든 정점을 루트로 삼을 때의 거리 합은 부모의 답에서 자식의 답을 `O(1)`에 구해 전체 `O(n)`에 계산할 수 있습니다. [리루팅 DP](../rerooting/)
 - **트리 배낭(서브트리 크기 제한)**: 서브트리를 합칠 때 개수별로 합쳐 `dp[v][k]`를 만들고 크기 합의 성질로 O(n²) 또는 O(nk).
 - **구간 DP, 비트마스크 DP**: 트리가 아닌 다른 구조에서의 DP. → [구간 DP](../../04-dynamic-programming/interval-dp/), [비트마스크 DP](../../04-dynamic-programming/bitmask-dp/)
 

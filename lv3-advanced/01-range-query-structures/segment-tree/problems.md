@@ -6,15 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Range Minimum Query](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A) | 핵심 연습 | 점 갱신과 구간 최솟값을 구현한다 |
-| 2 | [CSES — Dynamic Range Minimum Queries](https://cses.fi/problemset/task/1649) | 핵심 연습 | 구간을 결합하는 항등원을 정한다 |
-| 3 | [CSES — Hotel Queries](https://cses.fi/problemset/task/1143) | 심화·응용 | 심화로 노드의 최댓값을 이용해 첫 가능한 위치를 찾는다 |
-| 4 | [LeetCode 307 Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | 점 갱신 + 구간 합 | 가장 기본적인 점 갱신. 합은 펜윅 트리로도 가능 |
-| 5 | [LeetCode 699 Falling Squares](https://leetcode.com/problems/falling-squares/) | 구간 최댓값 + 구간 대입 | 떨어지는 정사각형의 높이. 구간 갱신이 필요해 [느리게 갱신되는 세그먼트 트리](../lazy-propagation/) 연습으로 이어진다 |
-| 6 | [LeetCode 2407 Longest Increasing Subsequence II](https://leetcode.com/problems/longest-increasing-subsequence-ii/) | 트리 위의 DP | 값 구간 `[x − k, x − 1]`의 최대 길이를 트리에서 질의하고 `x` 위치를 갱신 |
+| 1 | [백준 10868 최솟값](https://acmicpc.net/problem/10868) | 정적 구간 질의 | 각 노드에 최솟값을 저장하고 질의 구간을 덮는 노드들의 값을 합친다. |
+| 2 | [백준 2357 최솟값과 최댓값](https://acmicpc.net/problem/2357) | 두 통계량 | 한 노드에 최솟값과 최댓값을 쌍으로 저장하고 각각의 결합 연산을 정한다. |
+| 3 | [백준 14438 수열과 쿼리 17](https://acmicpc.net/problem/14438) | 점 갱신 | 값을 바꾼 리프에서 루트까지 다시 계산해 이후 구간 최솟값 질의에 답한다. |
+| 4 | [백준 11505 구간 곱 구하기](https://acmicpc.net/problem/11505) | 곱의 항등원 | 합을 모듈러 곱으로 바꾸고, 빈 구간과 채우기용 리프에 1을 둔다. |
+| 5 | [백준 16993 연속합과 쿼리](https://acmicpc.net/problem/16993) | 순서가 있는 노드 결합 | 합·최대 접두 합·최대 접미 합·최대 부분 합을 저장하고 경계를 가로지르는 해를 계산한다. |
+| 6 | [백준 2336 굉장한 학생](https://acmicpc.net/problem/2336) | 순위에 대한 구간 최솟값 | 첫 시험 순서로 학생을 처리하면서 두 번째 순위가 더 높은 학생들의 세 번째 순위 중 최솟값을 조회한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+배열이 모두 음수일 때도 빈 구간을 허용하지 않는 최대 부분 합은 음수가 나와야 합니다. 왼쪽과 오른쪽 누산기를 따로 두고 원래 순서로 합쳤는지 확인하세요.

@@ -6,20 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AtCoder — Coins](https://atcoder.jp/contests/dp/tasks/dp_i) | 핵심 연습 | 확률 질량을 동전의 두 결과로 나눠 전달한다 |
-| 2 | [AtCoder — Sushi](https://atcoder.jp/contests/dp/tasks/dp_j) | 핵심 연습 | 자기 상태로 되돌아오는 확률을 식의 왼쪽으로 옮긴다 |
-| 3 | [LeetCode 1230 Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | 앞면이 정확히 `k`번일 확률 | 확률 DP(앞으로 전파). `dp[i][j]` = `i`개를 던져 앞면 `j`개 |
-| 4 | [LeetCode 837 New 21 Game](https://leetcode.com/problems/new-21-game/) | 합이 `K` 이상에서 멈출 때 `N` 이하일 확률 | 슬라이딩 윈도우로 `O(N)`. [expected_rolls_to_reach](solution.py)와 같은 윈도우 구조 |
-| 5 | [LeetCode 688 Knight Probability in Chessboard](https://leetcode.com/problems/knight-probability-in-chessboard/) | 나이트가 `k`번 움직인 뒤 판 위에 남을 확률 | 확률 DP, 상태 = (칸, 남은 횟수) |
-| 6 | [LeetCode 808 Soup Servings](https://leetcode.com/problems/soup-servings/) | 먼저 비는 확률 | `n`이 매우 크면 확률이 1에 수렴하는 성질로 잘라 낸다 |
-| 7 | [AtCoder ABC275 E - Sugoroku 4](https://atcoder.jp/contests/abc275/tasks/abc275_e) | 확률 `mod 998244353` | 역원을 곱해 모듈러로. `fraction_mod`와 같은 변환. 목표를 넘으면 되돌아오는 규칙 |
-| 8 | [Codeforces 518D Ilya and Escalator](https://codeforces.com/problemset/problem/518/D) | 에스컬레이터의 평균 인원 | 확률 DP(`n, t ≤ 2000`), 기댓값의 선형성 (각 사람이 탔는지의 확률) |
-| 9 | [Codeforces 280C Game on Tree](https://codeforces.com/problemset/problem/280/C) | 정점 지우기 게임의 평균 횟수 | 선형성: 정점 `v`가 한 번의 선택이 되는 확률 `1/depth(v)`의 합 |
-| 10 | [AtCoder ABC189 F - Sugoroku2](https://atcoder.jp/contests/abc189/tasks/abc189_f) | 주사위 + 되돌아가는 칸 | `E[s] = a_s + b_s·E[0]` 꼴로 쓰는 "a + b·x 트릭". 무한 루프(불가능) 판정 |
-| 11 | [Codeforces 24D Broken Robot](https://codeforces.com/problemset/problem/24/D) | 격자 위 로봇의 평균 이동 횟수 | 한 줄이 삼중 대각 연립방정식. 가우스 소거를 `O(m)`에 (토마스 알고리즘) |
+| 1 | [백준 1344 축구](https://acmicpc.net/problem/1344) | 선행 · 확률 DP | 구간 수와 득점 수를 상태로 각 팀의 확률분포를 구하고 적어도 한 팀이 소수 득점일 확률을 계산한다. |
+| 2 | [백준 13250 주사위 게임](https://acmicpc.net/problem/13250) | 기댓값 점화식 | 남은 사탕 수를 상태로 한 번 던지는 비용 1과 여섯 다음 상태의 기댓값 평균을 더한다. |
+| 3 | [백준 17367 공교육 도박](https://acmicpc.net/problem/17367) | 최적 정지 | 최근 세 눈과 남은 횟수를 상태로 지금 멈출 상금과 계속 던질 때의 기대 상금을 비교한다. |
+| 4 | [백준 13249 공의 충돌](https://acmicpc.net/problem/13249) | 비교 · 기댓값의 선형성 | 공이 서로 통과한다고 보아 일정 시간 안에 만날 쌍을 찾고 쌍별 충돌 확률을 더한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+남은 사탕 수가 1인 경우를 손으로 계산한 뒤, 최적 정지 문제에서는 마지막 주사위를 이미 던진 상태의 값을 먼저 정해 보세요.

@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Concert Tickets](https://cses.fi/problemset/task/1091) | 핵심 연습 | 예산 이하의 마지막 후보를 이분 탐색한다 |
-| 2 | [CSES — Towers](https://cses.fi/problemset/task/1073) | 핵심 연습 | 현재 원소보다 큰 첫 위치를 찾는다 |
-| 3 | [CSES — Factory Machines](https://cses.fi/problemset/task/1620) | 심화·응용 | 심화로 단조 판정 함수에 이분 탐색을 적용한다 |
-| 4 | [LeetCode 704 Binary Search](https://leetcode.com/problems/binary-search/) | 기본형 | 정렬된 배열에서 값의 위치를 찾는다 (`binary_search`) |
-| 5 | [LeetCode 69 Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 배열 없는 이분 탐색 | `x * x <= n`을 만족하는 가장 큰 x를 찾는다 (`integer_sqrt`) |
+| 1 | [백준 1920 수 찾기](https://acmicpc.net/problem/1920) | 존재 확인 | 배열을 한 번 정렬한 뒤 질의마다 탐색 구간을 줄여 원하는 값이 있는지 확인한다. |
+| 2 | [백준 2776 암기왕](https://acmicpc.net/problem/2776) | 반복 질의 | 테스트 케이스마다 탐색 자료를 새로 정렬하고 여러 질의의 성공 여부를 각각 출력한다. |
+| 3 | [백준 2417 정수 제곱근](https://acmicpc.net/problem/2417) | 정수 경계 | 제곱이 입력값 이상인 최소 정수를 찾는다. 완전제곱수와 그 양옆에서 경계를 검산한다. |
+| 4 | [백준 1654 랜선 자르기](https://acmicpc.net/problem/1654) | 가능한 최댓값 | 잘라 낼 길이를 후보로 정한 뒤 필요한 개수 이상이 나오는 최대 길이를 찾는다. |
+| 5 | [백준 2805 나무 자르기](https://acmicpc.net/problem/2805) | 판정 함수 | 절단기 높이에 따라 얻는 나무의 총길이가 단조롭게 줄어드는 이유를 설명하고 가능한 최고 높이를 찾는다. |
 
 ## 연습 순서
 

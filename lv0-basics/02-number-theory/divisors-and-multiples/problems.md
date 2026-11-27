@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Counting Divisors](https://cses.fi/problemset/task/1713) | 핵심 연습 | 약수를 제곱근까지 짝으로 찾는다 |
-| 2 | [CSES — Common Divisors](https://cses.fi/problemset/task/1081) | 핵심 연습 | 여러 수의 공약수를 약수 빈도로 찾는다 |
-| 3 | [CSES — Divisor Analysis](https://cses.fi/problemset/task/2182) | 핵심 연습 | 소인수 지수에서 약수 개수·합·곱을 도출한다 |
+| 1 | [백준 5086 배수와 약수](https://acmicpc.net/problem/5086) | 관계 판별 | 두 양의 정수 중 어느 쪽이 다른 쪽을 나누어떨어지게 하는지 나머지 연산으로 구분한다. |
+| 2 | [백준 2501 약수 구하기](https://acmicpc.net/problem/2501) | 약수 열거 | 약수를 오름차순으로 세고 K번째 값이 존재하는지 확인한다. |
+| 3 | [백준 9506 약수들의 합](https://acmicpc.net/problem/9506) | 완전수 | 자기 자신을 제외한 약수의 합을 계산하고 완전수의 약수들을 요구된 순서로 출력한다. |
 
 ## 연습 순서
 

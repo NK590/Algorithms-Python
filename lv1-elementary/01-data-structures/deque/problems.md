@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [LeetCode 641 — Design Circular Deque](https://leetcode.com/problems/design-circular-deque/) | 핵심 연습 | 양 끝 삽입·삭제와 빈 덱·가득 찬 덱의 경계를 직접 구현한다 |
-| 2 | [AOJ — Doubly Linked List](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_3_C) | 핵심 연습 | 양 끝 연산과 값으로 찾는 삭제를 구분한다. 값 검색에는 별도 탐색이 필요하다 |
-| 3 | [LeetCode 239 — Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 심화·응용 | 덱의 앞에서는 창을 벗어난 인덱스, 뒤에서는 최댓값 후보가 될 수 없는 인덱스를 제거한다 |
+| 1 | [백준 10866 덱](https://acmicpc.net/problem/10866) | 양 끝 연산 | 덱 양쪽에서 삽입·조회·삭제하고 비어 있을 때의 각 명령 출력을 구분한다. |
+| 2 | [백준 1021 회전하는 큐](https://acmicpc.net/problem/1021) | 회전 | 다음으로 꺼낼 값까지의 좌우 회전 횟수를 비교한 뒤 꺼낸 위치를 다음 단계에 반영한다. |
+| 3 | [백준 5430 AC](https://acmicpc.net/problem/5430) | 방향 플래그 | 배열을 매번 뒤집지 않고 방향만 전환한다. 삭제할 끝과 빈 덱에서의 오류를 처리한다. |
 
 ## 연습 순서
 

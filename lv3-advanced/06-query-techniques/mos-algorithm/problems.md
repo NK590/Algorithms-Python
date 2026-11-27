@@ -6,14 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Distinct Numbers](https://cses.fi/problemset/task/1621) | 선행 연습 | 선행으로 서로 다른 값의 수를 빈도 상태로 유지한다 |
-| 2 | [SPOJ DQUERY](https://www.spoj.com/problems/DQUERY/) | 서로 다른 값의 수 | 모스의 기본형. 입력이 1부터이고 양 끝을 포함한다 |
-| 3 | [Codeforces 220B Little Elephant and Array](https://codeforces.com/problemset/problem/220/B) | `값 == 등장 횟수`인 값의 수 | 횟수가 바뀔 때마다 조건을 만족하는 값의 수를 같이 갱신한다 |
-| 4 | [Codeforces 617E XOR and Favorite Number](https://codeforces.com/problemset/problem/617/E) | 구간 XOR이 `k`인 부분 구간의 수 | 접두사 XOR을 만들고 쌍의 수를 센다. `add` 때 `count[x ^ k]`를 더한다 |
-| 5 | [Codeforces 86D Powerful array](https://codeforces.com/problemset/problem/86/D) | `Σ (등장 횟수)² × 값` | 값이 큰 정수일 때 오버플로가 없는 파이썬의 이점. `add`/`remove`의 증분 계산 |
+| 1 | [백준 13547 수열과 쿼리 5](https://acmicpc.net/problem/13547) | 서로 다른 값의 수 | 오프라인으로 구간 순서를 바꾸고 원소 빈도가 0에서 1 또는 1에서 0으로 변할 때만 답을 바꾼다. |
+| 2 | [백준 8462 배열의 힘](https://acmicpc.net/problem/8462) | 빈도의 제곱 | 원소 하나를 추가하거나 뺄 때 해당 값의 빈도 제곱 항의 차이만 갱신한다. |
+| 3 | [백준 13548 수열과 쿼리 6](https://acmicpc.net/problem/13548) | 최빈값의 빈도 | 각 빈도를 갖는 값의 수까지 저장해 최빈값을 제거한 직후의 최대 빈도를 복구한다. |
+| 4 | [백준 13546 수열과 쿼리 4](https://acmicpc.net/problem/13546) | 동일 값의 양 끝 | 현재 구간에서 같은 값이 나타난 처음과 마지막 위치를 관리하고 최대 차이를 유지한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+같은 값을 양끝에 둔 구간에서 왼쪽을 한 칸 줄였다가 원래대로 늘려 보세요. 원소별 빈도와 현재 답이 함께 원래 값으로 돌아와야 합니다.

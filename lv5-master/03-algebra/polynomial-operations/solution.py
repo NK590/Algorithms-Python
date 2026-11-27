@@ -8,7 +8,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - poly_divmod: a = b q + r 에서 뒤집은 다항식의 역수로 몫을 한 번에 구한다 (몫은 뒤집으면 x^{deg a - deg b + 1} 의 나머지로 정해진다).
 - multipoint_evaluate: ∏(x - x_i) 의 부분곱 트리를 만들고 f 를 루트에서 잎으로 나머지를 내려 보낸다. interpolate: P'(x_i) 로 가중치를 구하고 부분곱 트리를 올라가며 합친다. taylor_shift: f(x + c) 를 컨볼루션 한 번으로.
 - 응용: bell_numbers (exp(e^x - 1)), partition_numbers (오일러의 오각수 급수의 역수), catalan_numbers (제곱근).
-- 직접 실행하면 Library Checker "Exp of Formal Power Series" 형식 — `N`, 이어서 a_0 … a_{N-1} (a_0 = 0) — 를 받아 exp(f) 의 처음 N 개 계수를 mod 998244353 으로 출력합니다.
+- 직접 실행하면 지수 급수 예제 형식 — `N`, 이어서 a_0 … a_{N-1} (a_0 = 0) — 를 받아 exp(f) 의 처음 N 개 계수를 mod 998244353 으로 출력합니다.
 """
 import sys
 from typing import Optional, Sequence

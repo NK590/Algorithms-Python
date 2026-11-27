@@ -155,7 +155,7 @@ def test_main_nim_game_format(monkeypatch, capsys):
         assert capsys.readouterr().out.strip() == expected
 
 
-def test_main_handles_multiple_cses_nim_cases(monkeypatch, capsys):
+def test_main_handles_multiple_nim_cases(monkeypatch, capsys):
     monkeypatch.setattr("sys.stdin", io.StringIO("3\n3\n1 2 3\n2\n1 2\n1\n0\n"))
     solution.main()
     assert capsys.readouterr().out.splitlines() == ["second", "first", "second"]

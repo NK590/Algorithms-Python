@@ -112,7 +112,7 @@ class StaticTopTree:
 - `StaticTopTree(n, edges, add_vertex, compress, add_edge, rake, root)`: `update(v)`, `root_value()`, `depth_of(v)`(갱신 비용). 노드는 배열에 저장되고 자식이 항상 부모보다 먼저 만들어집니다. 트리가 아니면(`n − 1`개의 간선이 아님, 사이클, 비연결) `ValueError`.
 - `TreeMaxIndependentSet(n, edges, weights)`: `set_weight(v, w)`, `best()`. 가중치는 음수가 있어도 되고 빈 집합이 허용됩니다.
 - `LinearTreeDP(n, edges, a, b, mod)`: `set_values(v, a=…, b=…)`, `root_val()`.
-- 직접 실행하면 Luogu P4719 "动态 DP" 형식 — `n m`, 정점 가중치, 간선 `n − 1`개, 질의 `x y`(`a_x = y`로 바꾸고) — 마다 최대 가중치 독립 집합의 값을 출력합니다.
+- 직접 실행하면 정적 탑 트리의 정점 가중치 갱신 예제 형식 — `n m`, 정점 가중치, 간선 `n − 1`개, 질의 `x y`(`a_x = y`로 바꾸고) — 마다 최대 가중치 독립 집합의 값을 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -160,7 +160,7 @@ class StaticTopTree:
 
 ## 8. 연습문제
 
-[problems.md](problems.md)에 쉬운 것부터 어려운 순서로 정리했습니다.
+[백준 연습문제](problems.md)에서 정적 독립 집합 DP를 검산하고, 흰 정점의 지름을 클러스터에 저장하는 응용을 연습합니다.
 
 ## 9. 다음 단계
 

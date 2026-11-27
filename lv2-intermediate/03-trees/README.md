@@ -9,6 +9,7 @@
 | [이진 탐색 트리](binary-search-tree/) | 값을 넣고 빼며 검색, 순서 질의(k번째, 순위, 다음 값) | 왼쪽 < 키 < 오른쪽, 중위 순회 = 정렬 | 평균 O(log n), 최악 O(n) |
 | [트리 DP](tree-dp/) | 서브트리의 답을 자식들의 답으로 계산 (독립 집합, 정점 덮개, 지배 집합) | 루트를 정하고 후위 순서로 `dp[v][상태]` | O(n) |
 | [트리의 지름](tree-diameter/) | 가장 먼 두 정점 사이의 거리, 이심률, 중심 | 아무 정점에서 가장 먼 정점을 찾고 거기서 다시 | O(n) |
+| [리루팅 DP](rerooting/) | 모든 출발점의 가중 거리 합 | 간선을 건널 때 양쪽의 정점 수로 거리 합의 변화를 계산 | O(n) |
 
 ## 고르는 기준
 
@@ -18,6 +19,7 @@
 | 트리에서 정점/간선을 고르는데 인접 제약이 있다 | [트리 DP](tree-dp/) |
 | 서브트리 단위로 답을 합친다 | [트리 DP](tree-dp/) |
 | 트리에서 가장 먼 두 정점, 중심, 최소 높이 루트 | [트리의 지름](tree-diameter/) |
+| 모든 루트에서 거리 합이나 간선 반전 비용을 비교 | [리루팅 DP](rerooting/) |
 | 그래프에 사이클이 있다 | 트리가 아니다 → [그래프 알고리즘](../02-graph-algorithms/), [SCC](../../lv3-advanced/03-graph-advanced/scc/) |
 
 ## 파이썬에서의 주의
@@ -30,5 +32,6 @@
 1. [이진 탐색 트리](binary-search-tree/): 트리에 값을 정렬해 두기
 2. [트리 DP](tree-dp/): 서브트리 단위 DP
 3. [트리의 지름](tree-diameter/): 트리 위의 거리
+4. [리루팅 DP](rerooting/)에서 한 루트의 거리 합을 이웃 루트의 답으로 옮겨 보세요.
 
 선행 지식은 [트리](../../lv1-elementary/05-graph-basics/tree/), [트리 순회](../../lv1-elementary/05-graph-basics/tree-traversal/)입니다. 이후 [LCA](../../lv3-advanced/03-graph-advanced/lca/)와 [세그먼트 트리](../../lv3-advanced/01-range-query-structures/segment-tree/)로 이어집니다.

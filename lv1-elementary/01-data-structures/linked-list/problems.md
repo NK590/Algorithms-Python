@@ -6,11 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AOJ — Doubly Linked List](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_3_C) | 핵심 연습 | 앞뒤 연결을 바꾸며 삽입과 삭제를 수행한다 |
-| 2 | [LeetCode 206 Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 뒤집기 | `previous`, `node`로 링크 방향을 바꾼다. [solution.py](solution.py)의 `reverse` |
-| 3 | [LeetCode 876 Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 가운데 | 한 칸/두 칸 포인터를 함께 쓴다 (`middle`) |
-| 4 | [LeetCode 21 Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 합치기 | 두 리스트의 앞에서 작은 쪽을 이어 붙인다 (`merge_sorted`) |
-| 5 | [LeetCode 141 Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 사이클 | 토끼와 거북이로 추가 메모리 없이 판별한다 (`has_cycle`) |
+| 1 | [백준 1158 요세푸스 문제](https://acmicpc.net/problem/1158) | 원형 리스트 | 다음 노드 번호를 저장한 배열로 원을 만든다. 제거할 노드의 앞 노드를 찾아 다음 링크를 건너 연결한다. |
+| 2 | [백준 1406 에디터](https://acmicpc.net/problem/1406) | 커서 편집 | 커서 바로 왼쪽 노드를 기준으로 삽입·삭제한다. 맨 앞에서 지우거나 맨 뒤에서 이동할 때를 확인한다. |
+| 3 | [백준 5397 키로거](https://acmicpc.net/problem/5397) | 양방향 이동 | 양방향 링크로 키 입력에 따른 커서 이동과 삭제를 처리한다. 두 스택 풀이와 같은 입력의 결과를 비교한다. |
+| 4 | [백준 2346 풍선 터뜨리기](https://acmicpc.net/problem/2346) | 원형 이중 연결 리스트 | 풍선을 제거하고 남은 이웃을 연결한 뒤 적힌 수의 부호에 따라 앞으로 또는 뒤로 이동한다. |
+| 5 | [백준 23309 철도 공사](https://acmicpc.net/problem/23309) | 심화 · 번호로 이웃 찾기 | 역 번호별 이전·다음 역을 배열에 저장하고 신설·폐쇄 때 양쪽 연결을 함께 갱신한다. 시간 제약이 빡빡해 작은 원형 리스트에서 먼저 이웃 갱신을 검산한다. |
 
 ## 연습 순서
 

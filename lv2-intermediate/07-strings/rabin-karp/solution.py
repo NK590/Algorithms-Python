@@ -9,7 +9,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 import sys
 
 BASE = 257
-MOD = (1 << 61) - 1  # 큰 소수: 충돌 확률이 매우 낮다
+MOD = (1 << 61) - 1  # 다항 해시의 모듈러로 쓰는 큰 소수
 
 
 def polynomial_hash(s: str, base: int = BASE, mod: int = MOD) -> int:
@@ -20,7 +20,7 @@ def polynomial_hash(s: str, base: int = BASE, mod: int = MOD) -> int:
 
 
 def rabin_karp(text: str, pattern: str, base: int = BASE, mod: int = MOD) -> list[int]:
-    """text 에서 pattern 이 시작하는 모든 위치(0 부터). 해시가 같으면 실제 문자열을 비교하므로 mod 가 작아도 결과가 정확하다(느려질 뿐)."""
+    """패턴의 모든 시작 위치. 길이 m인 창의 해시가 h번 일치하면 슬라이스 검증에 O(h·m)이 든다."""
     n, m = len(text), len(pattern)
     if m == 0 or m > n:
         return []
@@ -68,7 +68,7 @@ def has_repeated_substring(s: str, length: int, base: int = BASE, mod: int = MOD
 
 
 def longest_repeated_substring_length(s: str, base: int = BASE, mod: int = MOD) -> int:
-    """두 번 이상 나오는 가장 긴 부분 문자열의 길이 (겹쳐도 됨). 길이 L 이 가능하면 L-1 도 가능하므로 L 을 이분 탐색한다. O(n log n)."""
+    """두 번 이상 나오는 가장 긴 부분 문자열의 길이 (겹쳐도 됨). 길이를 이분 탐색해 해시를 O(n log n)에 계산하고 후보를 대조한다."""
     lo, hi = 0, len(s) - 1  # 가능한 최대 길이
     while lo < hi:
         mid = (lo + hi + 1) // 2

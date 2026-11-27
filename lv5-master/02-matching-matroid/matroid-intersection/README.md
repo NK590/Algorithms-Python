@@ -149,7 +149,7 @@ def matroid_intersection(n, m1, m2, initial=()):
 
 ## 8. 연습문제
 
-[problems.md](problems.md)에 쉬운 것부터 어려운 순서로 정리했습니다.
+[백준 연습문제](problems.md)에서 색별 간선 수에 제한이 있는 신장 트리와 두 연결성 조건을 동시에 만족하는 간선 삭제를 다룹니다.
 
 ## 9. 다음 단계
 

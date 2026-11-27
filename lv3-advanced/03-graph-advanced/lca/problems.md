@@ -6,15 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Company Queries II](https://cses.fi/problemset/task/1688) | 핵심 연습 | 깊이를 맞추고 두 정점을 함께 올린다 |
-| 2 | [CSES — Distance Queries](https://cses.fi/problemset/task/1135) | 핵심 연습 | LCA로 트리 경로 거리를 계산한다 |
-| 3 | [Library Checker — Lowest Common Ancestor](https://judge.yosupo.jp/problem/lca) | 핵심 연습 | 0 기반 정점 입력의 기본 LCA를 구현한다 |
-| 4 | [LeetCode 235 Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | BST의 LCA | 값의 대소만으로 내려가며 갈라지는 곳이 LCA. 표가 필요 없는 가장 쉬운 경우 |
-| 5 | [LeetCode 236 Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 이진 트리의 LCA | 질의가 한 번이면 DFS 한 번으로 충분하다. 두 노드를 서브트리에서 각각 찾았는지 올려 보낸다 |
-| 6 | [LeetCode 1483 Kth Ancestor of a Tree Node](https://leetcode.com/problems/kth-ancestor-of-a-tree-node/) | `k`번째 조상 | `kth_ancestor`. 루트를 넘어가면 -1을 돌려주는 규칙에 주의 |
+| 1 | [백준 3584 가장 가까운 공통 조상](https://acmicpc.net/problem/3584) | 선행 · 부모 추적 | 부모가 없는 정점을 찾아 루트를 정하고 부모를 따라간 두 경로가 어디서 만나는지 확인한다. |
+| 2 | [백준 11437 LCA](https://acmicpc.net/problem/11437) | 기본 질의 | 두 정점의 깊이를 먼저 맞춘 뒤 같은 조상에 도달할 때까지 함께 올라간다. |
+| 3 | [백준 11438 LCA 2](https://acmicpc.net/problem/11438) | 이진 리프팅 | 2의 거듭제곱 거리 조상을 전처리해 많은 질의에 로그 시간으로 답한다. |
+| 4 | [백준 1761 정점들의 거리](https://acmicpc.net/problem/1761) | 가중치 거리 | 두 루트 경로 길이의 합에서 공통 조상까지의 경로 길이를 두 번 뺀다. |
+| 5 | [백준 3176 도로 네트워크](https://acmicpc.net/problem/3176) | 경로 위 최솟값·최댓값 | 조상 점프 표와 같은 범위의 간선 최솟값·최댓값을 저장해 두 경로를 합친다. |
+| 6 | [백준 13511 트리와 쿼리 2](https://acmicpc.net/problem/13511) | 경로의 k번째 정점 | 시작점에서 공통 조상까지의 길이와 k를 비교해 어느 끝점에서 몇 칸 올라갈지 결정한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+한 정점이 다른 정점의 조상인 경우와 두 정점이 같은 경우부터 확인하세요. 경로의 k번째 정점을 묻는다면 첫 번째와 마지막 정점도 직접 대입하세요.

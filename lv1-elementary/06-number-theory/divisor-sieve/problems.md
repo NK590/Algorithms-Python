@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Common Divisors](https://cses.fi/problemset/task/1081) | 핵심 연습 | 각 약수의 배수에 속하는 입력 수를 센다 |
-| 2 | [CSES — Counting Divisors](https://cses.fi/problemset/task/1713) | 핵심 연습 | 단일 수의 약수 열거와 전체 범위 전처리를 비교한다 |
-| 3 | [CSES — Sum of Divisors](https://cses.fi/problemset/task/1082) | 심화·응용 | 심화로 몫이 같은 구간을 묶어 약수 합을 계산한다 |
-| 4 | [LeetCode 1492 The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | 약수 하나 | 약수를 오름차순으로 나열한다 |
+| 1 | [백준 2501 약수 구하기](https://acmicpc.net/problem/2501) | 한 수의 약수 | 나누어떨어지는 정수들을 찾아 K번째 약수를 구한다. 약수 쌍을 사용할 때 제곱수의 중복을 확인한다. |
+| 2 | [백준 9506 약수들의 합](https://acmicpc.net/problem/9506) | 진약수의 합 | 약수에서 자기 자신을 빼고 합과 목록을 구한다. 여러 수를 입력할 때 결과를 따로 검산한다. |
+| 3 | [백준 17427 약수의 합 2](https://acmicpc.net/problem/17427) | 한 질의의 합 | 1부터 n까지 d의 배수가 몇 개인지 세어 각 d의 총 기여를 더한다. 전처리 표의 비용과 비교한다. |
+| 4 | [백준 17425 약수의 합](https://acmicpc.net/problem/17425) | 약수 합 전처리 | 각 d를 그 배수들의 약수 합에 더한 뒤 한 번 더 누적해 여러 상한 질의에 답한다. |
 
 ## 연습 순서
 

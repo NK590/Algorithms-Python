@@ -6,13 +6,11 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AtCoder — Frog 3](https://atcoder.jp/contests/dp/tasks/dp_z) | 핵심 연습 | 제곱식을 전개해 직선의 기울기와 절편을 분리한다 |
-| 2 | [Codeforces 319C Kalila and Dimna](https://codeforces.com/problemset/problem/319/C) | 같은 점화식 + 입력 정렬이 보장됨 | 문제 조건에서 기울기·질의의 단조성을 찾아내는 연습 |
-| 3 | [Codeforces 660F Bear and Bowling 4](https://codeforces.com/problemset/problem/660/F) | 부분 배열의 점수 최대화 | 질의 `x`가 정렬되지 않아 이진 탐색 `query`나 리차오 트리가 필요 |
-| 4 | [Codeforces 1083E The Fair Nut and Rectangles](https://codeforces.com/problemset/problem/1083/E) | 직사각형 합집합 넓이 − 비용 | 정렬 후 `dp[i] = max_j dp[j] − x_j·y_i + ...`. 겹치는 부분을 빼는 항의 분리 |
+| 1 | [백준 13263 나무 자르기](https://acmicpc.net/problem/13263) | 단조 기울기·질의 | 이전 절단 비용을 절편으로, 나무의 비용을 기울기로 둔 직선에서 최솟값을 찾는다. |
+| 2 | [백준 6171 땅따먹기](https://acmicpc.net/problem/6171) | 전처리와 단조성 | 다른 땅에 완전히 포함되는 후보를 제거해 너비와 높이의 단조성을 얻은 뒤 직선 DP를 적용한다. |
+| 3 | [백준 4008 특공대](https://acmicpc.net/problem/4008) | 이차식 전개 | 구간 합의 제곱을 전개해 이전 위치만의 절편과 현재 누적합에 곱할 기울기를 분리한다. |
+| 4 | [백준 10067 수열 나누기](https://acmicpc.net/problem/10067) | 여러 DP 층과 복원 | 분할 횟수별 직선 집합을 만들고 최적 직선의 출처를 저장해 분할 위치를 복원한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+점이 몇 개 없을 때 모든 이전 상태를 확인하는 이차 시간 DP와 비교하세요. 교점에서 두 직선의 값이 같은 경우에는 최적 비용과 복원되는 분할을 따로 검사하세요.

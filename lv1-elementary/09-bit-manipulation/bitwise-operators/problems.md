@@ -6,15 +6,15 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Bit Strings](https://cses.fi/problemset/task/1617) | 핵심 연습 | 비트 하나의 두 선택을 경우의 수와 연결한다 |
-| 2 | [CSES — Gray Code](https://cses.fi/problemset/task/2205) | 핵심 연습 | XOR로 그레이 코드를 구성한다 |
-| 3 | [LeetCode 191 Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | popcount | `x & (x−1)` 반복 (`popcount`) |
-| 4 | [LeetCode 231 Power of Two](https://leetcode.com/problems/power-of-two/) | 판별 | `x > 0 and x & (x−1) == 0` (`is_power_of_two`) |
-| 5 | [LeetCode 136 Single Number](https://leetcode.com/problems/single-number/) | XOR | 모두 XOR하면 한 번만 나온 수가 남는다 (`single_number`) |
-| 6 | [LeetCode 338 Counting Bits](https://leetcode.com/problems/counting-bits/) | DP | `bits[i] = bits[i >> 1] + (i & 1)` (`count_bits_table`) |
-| 7 | [LeetCode 461 Hamming Distance](https://leetcode.com/problems/hamming-distance/) | XOR + popcount | 다른 비트의 수 = `popcount(a ^ b)` |
-| 8 | [LeetCode 268 Missing Number](https://leetcode.com/problems/missing-number/) | XOR | 0..n과 배열을 모두 XOR하면 빠진 수만 남는다 |
-| 9 | [LeetCode 190 Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 비트 뒤집기 | 폭을 고정해 한 비트씩 옮긴다 (`reverse_bits`) |
+| 1 | [백준 12813 이진수 연산](https://acmicpc.net/problem/12813) | 비트별 논리 | 같은 길이의 두 비트열에 AND, OR, XOR, NOT을 적용한다. NOT 결과와 선행 0을 지정한 폭 안에서 유지한다. |
+| 2 | [백준 1094 막대기](https://acmicpc.net/problem/1094) | 켜진 비트 수 | 선택한 막대 길이를 2의 거듭제곱으로 나타내어 막대 개수와 이진 표현에 있는 1의 수를 연결한다. |
+| 3 | [백준 17419 비트가 넘쳐흘러](https://acmicpc.net/problem/17419) | 하위 비트 지우기 | 가장 오른쪽에 남은 1을 한 번에 하나씩 제거하는 연산과 전체 연산 횟수의 관계를 확인한다. |
+| 4 | [백준 24389 2의 보수](https://acmicpc.net/problem/24389) | 고정 폭과 XOR | 32비트에서 수와 그 2의 보수의 다른 자리 수를 센다. 음수의 비트 표현을 지정된 폭으로 제한한다. |
+| 5 | [백준 1740 거듭제곱](https://acmicpc.net/problem/1740) | 자리와 거듭제곱 | 순서 번호의 이진수에서 켜진 자리마다 해당 지수의 3의 거듭제곱을 더한다. |
+| 6 | [백준 11723 집합](https://acmicpc.net/problem/11723) | 비트 집합 | 시프트로 원소에 대응하는 마스크를 만들고 여러 집합 연산을 한 정수로 표현한다. |
+| 7 | [백준 13701 중복 제거](https://acmicpc.net/problem/13701) | 심화 · 압축 방문표 | 정수를 바이트 번호와 비트 위치로 나눠 등장 여부를 비트 하나에 저장한다. 최대 입력에서는 입력 전체를 한 번에 split할 때의 메모리도 고려한다. |
+| 8 | [백준 10464 XOR](https://acmicpc.net/problem/10464) | 구간 XOR | 0부터 n까지의 XOR를 n을 4로 나눈 나머지에 따라 분류하고 누적값 두 개로 구간 결과를 구한다. |
+| 9 | [백준 2830 행성 X3](https://acmicpc.net/problem/2830) | 비트별 기여 | 각 비트에서 0인 행성과 1인 행성의 쌍 수를 센 뒤 자릿값을 곱해 모든 쌍의 XOR 합을 구한다. |
 
 ## 연습 순서
 

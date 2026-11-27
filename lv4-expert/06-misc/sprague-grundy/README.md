@@ -114,7 +114,7 @@ def nim_winning_move(piles):                       # XOR != 0 이면 (더미 번
 - `mex`, `grundy_subtraction(n, moves)`, `grundy_of(start, next_positions)`(일반 게임: 위치에서 다음 위치들을 돌려주는 함수, 반복형 DFS + 메모), `nim_sum`, `nim_winning_move`, `misere_nim_first_player_wins`.
 - `octal_game_grundy(code, n)`, `kayles_grundy(n)`, `dawsons_kayles_grundy(n)`: 8진 게임.
 - `winning_move_in_sum(components, grundy, next_positions)`: 합 게임에서 이기는 수 (성분 번호, 새 위치). 그런디 수가 `(전체 XOR) ⊕ (그 성분의 그런디 수)`인 이웃 위치를 찾는다.
-- 직접 실행하면 CSES Nim Game I 형식 — 테스트 수 T, 각 테스트의 더미 수 N과 N개의 크기 — 을 받아 선공이 이기면 `first`, 지면 `second`를 한 줄씩 출력합니다.
+- 직접 실행하면 여러 판의 님 게임 예제 형식 — 테스트 수 T, 각 테스트의 더미 수 N과 N개의 크기 — 을 받아 선공이 이기면 `first`, 지면 `second`를 한 줄씩 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -149,7 +149,7 @@ def nim_winning_move(piles):                       # XOR != 0 이면 (더미 번
 - **그린 하켄부시(Green Hackenbush, 트리)**: 정점 `v`의 그런디 수는 자식 `c`들의 `(g(c) + 1)`의 XOR. 나무 자르기 게임.
 - **Moore's Nim**: 한 번에 최대 `k`개 더미에서 가져가는 님 → 각 비트 위치에서 `1`의 개수가 `(k + 1)`의 배수인지 확인.
 - **구간 게임**: 구간을 쪼개는 게임 (`[l, r]`에서 중간 구간을 지우면 양쪽이 독립). 구간 `(l, r)`마다 그런디 수를 구하는 `O(n³)` 또는 `O(n²)`.
-- **비트셋 최적화**: 한 번에 가져가는 수가 많은 뺄셈 게임은 (예: 소수 개수) 비트셋으로 `mex` 후보를 한꺼번에 처리 (CF 1091H).
+- **비트셋 최적화**: 한 번에 가져가는 수가 많은 뺄셈 게임은 (예: 소수 개수) 비트셋으로 `mex` 후보를 한꺼번에 처리.
 - **위트호프 게임**: 두 더미에서 같은 개수를 동시에 가져갈 수도 있는 게임은 합이 아니라 별도의 황금비 공식이 있습니다.
 - **합이 아닌 게임**: 규칙이 다르면(partisan) 초현실수(surreal numbers) 이론이 필요합니다.
 

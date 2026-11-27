@@ -1,19 +1,9 @@
 # 연습문제 — 스플레이 트리
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
-[문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
+표의 순서대로 풀며 각 문제에서 사용하는 연산과 제약을 확인하세요. 참고 구현의 입력·출력을 제출 형식에 맞추는 방법은 [백준 문제 이용 안내](../../../docs/reference-guide.md)에 정리했습니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [Library Checker — Range Reverse Range Sum](https://judge.yosupo.jp/problem/range_reverse_range_sum) | 핵심 연습 | 원하는 구간을 회전으로 드러내고 집계한다 |
-| 2 | [Library Checker — Dynamic Sequence Range Affine Range Sum](https://judge.yosupo.jp/problem/dynamic_sequence_range_affine_range_sum) | 핵심 연습 | 아핀 갱신과 지연 표시를 동적 수열에 적용한다 |
-| 3 | [SPOJ ORDERSET - Order statistic set](https://www.spoj.com/problems/ORDERSET/) | 삽입·삭제·`k`번째·순위 | `SplaySet`의 기본 연산. [트립](../treap/)의 `OrderedMultiset`과 같은 문제를 두 구조로 풀어 비교 |
-| 4 | [Luogu P3369 【模板】普通平衡树](https://www.luogu.com.cn/problem/P3369) | 삽입·삭제(중복 허용)·순위·`k`번째·이전·다음 | 정렬된 **다중**집합. `SplaySet`은 중복을 허용하지 않으므로 키 옆에 개수를 두거나 `(값, 번호)` 쌍으로 만들어야 한다 |
-| 5 | [Luogu P3391 【模板】文艺平衡树](https://www.luogu.com.cn/problem/P3391) | 구간 뒤집기 후 최종 배열 | [solution.py](solution.py)의 `main()`이 같은 형태. 보초 노드와 지연 뒤집기의 기본 |
-
-## 연습 순서
-
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+| 1 | [백준 16994 로프와 쿼리](https://acmicpc.net/problem/16994) | 문자열 구간 이동 | 양쪽 경계를 스플레이해 부분 문자열을 분리한다. 앞이나 뒤에 다시 붙인 뒤 문자 위치를 조회한다. |
+| 2 | [백준 3444 Robotic Sort](https://acmicpc.net/problem/3444) | 순위 조회와 뒤집기 | 선택한 노드를 루트로 올려 현재 순위를 구한다. 구간 반전 표시를 전파하며 값이 같은 원소의 원래 순서를 지킨다. |
+| 3 | [백준 13159 배열](https://acmicpc.net/problem/13159) | 여러 종류의 수열 질의 | 구간의 최소·최대·합을 유지하면서 뒤집기와 회전을 처리한다. 원소 값에서 노드를 찾는 표로 현재 위치도 복원한다. |

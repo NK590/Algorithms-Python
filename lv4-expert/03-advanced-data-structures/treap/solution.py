@@ -9,7 +9,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
   뒤집기와 더하기는 지연 전파(lazy): 노드에 표시만 해 두고 내려갈 때 자식에게 밀어 준다.
 - OrderedMultiset(순서 있는 다중집합): 값 자체가 키. add / remove(하나) / count / rank(x 보다 작은 원소 수) / kth_smallest / floor·ceil·predecessor·successor / pop_min·pop_max.
 - 우선순위는 시드가 있는 난수라서 같은 입력이면 같은 모양이다. 분할·병합이 재귀지만 기대 깊이가 O(log n) 이므로 재귀 한도는 문제가 되지 않는다.
-- 직접 실행하면 Library Checker "Range Reverse Range Sum" 형식 — `N Q`, 수열, 질의 `0 l r`(반열린 [l, r) 뒤집기) 또는 `1 l r`(합 출력) — 을 처리합니다.
+- 직접 실행하면 구간 뒤집기와 구간 합 예제 형식 — `N Q`, 수열, 질의 `0 l r`(반열린 [l, r) 뒤집기) 또는 `1 l r`(합 출력) — 을 처리합니다.
 """
 import random
 import sys

@@ -1,22 +1,16 @@
 # 연습문제 — 모노톤 스택
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
 [문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Nearest Smaller Values](https://cses.fi/problemset/task/1645) | 핵심 연습 | 이전의 더 작은 원소를 스택에서 찾는다 |
-| 2 | [CSES — Increasing Array Queries](https://cses.fi/problemset/task/2416) | 심화·응용 | 심화로 정렬된 후보 경계와 구간 비용을 연결한다 |
-| 3 | [LeetCode 739 Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 위치 차이 | 오큰수의 거리. `days_until_warmer` |
-| 4 | [LeetCode 503 Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | 원형 배열 | 수열을 두 번 훑는다 (인덱스 `i % n`) |
-| 5 | [LeetCode 42 Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | 빗물 | 스택으로 층별 계산 (`trapped_rain_water`), 양쪽 최댓값 배열이나 투 포인터로도 풀린다 |
-| 6 | [LeetCode 402 Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | 그리디 + 스택 | 앞 자리가 크면 pop하는 오름차순 스택, 남은 `k`는 끝에서 제거 |
-| 7 | [LeetCode 907 Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | 기여도 계산 | 각 원소가 최솟값인 구간의 왼쪽·오른쪽 한계를 스택으로 구해 `값 × 왼쪽 개수 × 오른쪽 개수`. 중복 값은 한쪽만 `≤` |
-| 8 | [LeetCode 85 Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | 히스토그램으로 환원 | 행마다 위로 연속한 1의 개수를 막대 높이로 하는 히스토그램 문제 |
+| 1 | [백준 17298 오큰수](https://acmicpc.net/problem/17298) | 오른쪽의 첫 큰 값 | 아직 답이 없는 인덱스를 쌓는다. 더 큰 값이 나타났을 때 스택에서 꺼낸 인덱스의 답을 정한다. |
+| 2 | [백준 2493 탑](https://acmicpc.net/problem/2493) | 왼쪽의 후보 | 신호를 받을 수 없는 낮은 탑을 제거하고 남은 가장 가까운 탑의 번호를 읽는다. |
+| 3 | [백준 17299 오등큰수](https://acmicpc.net/problem/17299) | 비교 기준 바꾸기 | 값을 비교하기 전에 등장 횟수를 구한다. 비교에 쓸 빈도와 정답으로 출력할 값을 구분한다. |
+| 4 | [백준 6198 옥상 정원 꾸미기](https://acmicpc.net/problem/6198) | 남은 후보 세기 | 현재 건물 이하의 높이를 제거한 뒤 남은 건물이 모두 현재 건물을 볼 수 있다는 점으로 쌍을 센다. |
+| 5 | [백준 6549 히스토그램에서 가장 큰 직사각형](https://acmicpc.net/problem/6549) | 양쪽 경계 | 높이가 낮아지는 순간 꺼낸 막대의 최대 너비가 확정된다. 마지막에 남은 막대도 처리한다. |
+| 6 | [백준 3015 오아시스 재결합](https://acmicpc.net/problem/3015) | 같은 키 묶기 | 같은 키를 하나의 묶음으로 저장하고, 더 큰 사람이 뒤에 남아 있는 경우까지 보이는 쌍에 반영한다. |
 
-## 연습 순서
+## 풀이 뒤 확인
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+높이가 모두 같은 막대 세 개로 6198과 3015를 비교해 보세요. 같을 때 꺼낼지, 남길지, 혹은 개수를 묶을지 결정하는 조건이 무엇인가요?

@@ -1,20 +1,14 @@
 # 연습문제 — 좌표 압축
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
 [문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Distinct Numbers](https://cses.fi/problemset/task/1621) | 핵심 연습 | 서로 다른 값을 정렬하고 순위로 바꾼다 |
-| 2 | [CSES — Concert Tickets](https://cses.fi/problemset/task/1091) | 핵심 연습 | 원래 가격과 순위의 대응을 유지한다 |
-| 3 | [CSES — Forest Queries II](https://cses.fi/problemset/task/1739) | 심화·응용 | 심화로 좌표와 구간 길이를 혼동하지 않는 전처리를 연습한다 |
-| 4 | [LeetCode 1331 Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | 1부터 시작하는 순위 | `compress` 결과에 1을 더한 값. 같은 값은 같은 순위 |
-| 5 | [LeetCode 315 Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | 압축 + 펜윅 트리 | 값을 순위로 바꾸고 뒤에서부터 센다 |
-| 6 | [LeetCode 327 Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | 접두사 합 압축 | 접두사 합들을 압축하고 `lower ≤ P[j] − P[i] ≤ upper`인 쌍을 센다 |
+| 1 | [백준 18870 좌표 압축](https://acmicpc.net/problem/18870) | 값의 순위 | 중복을 없애고 정렬해 각 값보다 작은 서로 다른 값의 개수를 구한다. |
+| 2 | [백준 1015 수열 정렬](https://acmicpc.net/problem/1015) | 동점의 순서 | 같은 값에도 서로 다른 위치를 배정해야 한다. 값과 원래 인덱스를 함께 정렬해 순서를 보존한다. |
+| 3 | [백준 2517 달리기](https://acmicpc.net/problem/2517) | 압축과 빈도 질의 | 선수의 실력을 순위로 압축하고 앞서 달리는 더 빠른 선수 수를 펜윅 트리로 센다. |
+| 4 | [백준 1517 버블 소트](https://acmicpc.net/problem/1517) | 역전 쌍 | 값을 순위로 바꾼 뒤 앞에서 본 더 큰 값의 개수를 누적한다. 값이 같은 쌍은 세지 않는다. |
 
-## 연습 순서
+## 풀이 뒤 확인
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+같은 값 두 개가 있는 입력으로 18870의 압축 번호와 1015의 순서 번호를 비교해 보세요. 두 문제에서 원래 인덱스가 필요한 경우는 언제인가요?

@@ -6,12 +6,12 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Distinct Numbers](https://cses.fi/problemset/task/1621) | 핵심 연습 | 집합으로 서로 다른 값의 수를 센다 |
-| 2 | [CSES — Playlist](https://cses.fi/problemset/task/1141) | 핵심 연습 | 창 안에서 값의 위치·빈도를 사전에 기록한다 |
-| 3 | [CSES — Subarray Sums II](https://cses.fi/problemset/task/1661) | 핵심 연습 | 집합이 아니라 등장 횟수 사전이 필요한 이유를 확인한다 |
-| 4 | [LeetCode 217 Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 중복 확인 | 집합의 크기와 리스트의 크기를 비교하거나 `first_duplicate`처럼 훑는다 |
-| 5 | [LeetCode 347 Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 빈도 | `Counter`로 세고 횟수 기준으로 상위 k개를 고른다 (`top_k_frequent`) |
-| 6 | [LeetCode 128 Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 집합 + 시작점 | 정렬 없이 O(n)에 가장 긴 연속 수열을 찾는다 (`longest_consecutive`) |
+| 1 | [백준 10815 숫자 카드](https://acmicpc.net/problem/10815) | 존재 확인 | 숫자 카드를 집합으로 만들어 매 질의의 포함 여부를 구한다. |
+| 2 | [백준 1269 대칭 차집합](https://acmicpc.net/problem/1269) | 집합 연산 | 두 집합 중 한쪽에만 들어 있는 원소를 골라 대칭 차집합의 크기를 구한다. |
+| 3 | [백준 1764 듣보잡](https://acmicpc.net/problem/1764) | 교집합과 출력 순서 | 두 명단에서 공통 이름을 찾고 정답 명단만 사전순으로 정렬한다. |
+| 4 | [백준 7785 회사에 있는 사람](https://acmicpc.net/problem/7785) | 변하는 집합 | 출입 기록에 따라 이름을 추가·제거한 뒤 남아 있는 이름을 역순으로 출력한다. |
+| 5 | [백준 1302 베스트셀러](https://acmicpc.net/problem/1302) | 빈도와 동률 | 책 제목별 횟수를 세고 최댓값이 같은 제목 중 사전순으로 앞선 것을 고른다. |
+| 6 | [백준 20291 파일 정리](https://acmicpc.net/problem/20291) | 분류와 집계 | 확장자를 키로 삼아 파일 수를 누적하고 확장자 순으로 빈도를 출력한다. |
 
 ## 연습 순서
 

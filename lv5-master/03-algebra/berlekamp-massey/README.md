@@ -97,7 +97,7 @@ def berlekamp_massey(seq, mod):
 - `check_recurrence(seq, c, mod)`: 항 전체가 점화식을 만족하는지 정의대로 검사.
 - `nth_term(c, init, k, mod)`: 점화식과 처음 `L`개 항에서 `k`번째(0부터) 항, `O(L² log k)`.
 - `extend(seq, count, mod)`: 점화식을 찾아 항을 `count`개 더 이어 쓴다.
-- 직접 실행하면 Library Checker "Find Linear Recurrence" 형식 — `N`, 이어서 `a₀ … a_{N−1}` — 을 받아 `L`과 `c₁ … c_L`을 출력합니다 (`mod = 998244353`).
+- 직접 실행하면 점화식 복원 예제 형식 — `N`, 이어서 `a₀ … a_{N−1}` — 을 받아 `L`과 `c₁ … c_L`을 출력합니다 (`mod = 998244353`).
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -137,7 +137,7 @@ def berlekamp_massey(seq, mod):
 
 ## 8. 연습문제
 
-[problems.md](problems.md)에 쉬운 것부터 어려운 순서로 정리했습니다.
+[백준 연습문제](problems.md)에서 알려진 수열로 계수를 검산하고 타일링 수와 가중 피보나치 누적합의 먼 항을 구합니다.
 
 ## 9. 다음 단계
 

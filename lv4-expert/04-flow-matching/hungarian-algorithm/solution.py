@@ -7,7 +7,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다.
 - hungarian(cost, maximize=False): n ≤ m 이면 모든 행이 배정되고, n > m 이면 (행과 열을 바꿔 풀어서) 일부 행은 배정되지 않아 -1. cost 의 None 은 "배정 불가" 로 취급 (모든 행을 배정할 수 없으면 ValueError).
 - hungarian_duals(cost): (최소 합, 배정, u, v) — 쌍대 해를 증명서로 쓸 수 있다.
 - bottleneck_assignment(cost): 합이 아니라 "배정된 칸 중 최댓값" 을 최소화 (비용 값에 대한 이분 탐색 + 이분 매칭).
-- 직접 실행하면 Library Checker "Assignment Problem" 형식 — `N`, 이어서 N 줄의 N 개 정수 — 를 받아 최소 비용과 행마다 배정된 열(0 부터)을 출력합니다.
+- 직접 실행하면 정사각 비용 행렬 배정 예제 형식 — `N`, 이어서 N 줄의 N 개 정수 — 를 받아 최소 비용과 행마다 배정된 열(0 부터)을 출력합니다.
 """
 import sys
 from typing import Optional, Sequence

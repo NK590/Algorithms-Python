@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Counting Rooms](https://cses.fi/problemset/task/1192) | 핵심 연습 | 벽을 제외한 4방향 이웃으로 연결 요소를 센다 |
-| 2 | [CSES — Labyrinth](https://cses.fi/problemset/task/1193) | 핵심 연습 | 탐색 거리와 이동 방향을 저장한다 |
-| 3 | [CSES — Monsters](https://cses.fi/problemset/task/1194) | 심화·응용 | 심화로 여러 출발점의 BFS와 시간 제약을 결합한다 |
+| 1 | [백준 1012 유기농 배추](https://acmicpc.net/problem/1012) | 4방향 탐색 | 가로·세로와 좌표 입력 순서를 구분하고 이웃한 배추 칸들로 이루어진 덩어리를 센다. |
+| 2 | [백준 2178 미로 탐색](https://acmicpc.net/problem/2178) | 격자 최단 거리 | 이동 가능한 칸을 큐로 탐색한다. 거리가 지난 칸 수를 뜻하므로 시작 칸도 포함한다. |
+| 3 | [백준 7576 토마토](https://acmicpc.net/problem/7576) | 다중 출발점 | 익은 토마토를 모두 거리 0에서 큐에 넣고 모든 칸에 도달하는 데 걸린 날 수를 구한다. |
 
 ## 연습 순서
 

@@ -6,12 +6,12 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Movie Festival](https://cses.fi/problemset/task/1629) | 핵심 연습 | 끝나는 시간이 가장 빠른 구간을 골라 교환 논증을 연습한다 |
-| 2 | [CSES — Ferris Wheel](https://cses.fi/problemset/task/1090) | 핵심 연습 | 가장 무거운 사람과 가장 가벼운 사람을 짝짓는다 |
-| 3 | [CSES — Tasks and Deadlines](https://cses.fi/problemset/task/1630) | 핵심 연습 | 작업 순서를 서로 바꾸어 비용 차이를 계산한다 |
-| 4 | [LeetCode 455 Assign Cookies](https://leetcode.com/problems/assign-cookies/) | 정렬 + 짝짓기 | 둘 다 정렬하고 작은 것끼리 맞춘다 |
-| 5 | [LeetCode 435 Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 활동 선택 | 지워야 하는 최소 개수 = 전체 − 고를 수 있는 최대 개수 |
-| 6 | [LeetCode 122 Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | 증가분 | 오르는 구간의 차이를 모두 더한다 |
+| 1 | [백준 4796 캠핑](https://acmicpc.net/problem/4796) | 주기 분해 | 휴가를 완전한 주기와 나머지 날로 나눠 실제 사용할 수 있는 날만 더한다. |
+| 2 | [백준 5585 거스름돈](https://acmicpc.net/problem/5585) | 큰 동전부터 선택 | 거스름돈을 큰 동전부터 채운다. 주어진 동전 단위에서 작은 동전 여러 개를 큰 동전으로 바꿀 수 있는 이유를 설명한다. |
+| 3 | [백준 11047 동전 0](https://acmicpc.net/problem/11047) | 동전 체계 | 동전 단위가 앞 단위의 배수인 조건을 사용해 큰 동전부터 선택해도 되는 이유를 확인한다. |
+| 4 | [백준 2217 로프](https://acmicpc.net/problem/2217) | 정렬 후 선택 | 선택한 로프 중 가장 약한 로프가 기준이 된다. 정렬 뒤 각 로프를 기준으로 견딜 수 있는 무게를 비교한다. |
+| 5 | [백준 13305 주유소](https://acmicpc.net/problem/13305) | 최솟값 유지 | 앞에서 지금까지 본 가장 낮은 기름값을 유지하며 다음 도시까지의 비용을 더한다. |
+| 6 | [백준 1931 회의실 배정](https://acmicpc.net/problem/1931) | 구간 선택 | 끝 시각이 가장 이른 회의를 선택하고 같은 시각에 끝나는 회의의 정렬 순서도 확인한다. |
 
 ## 연습 순서
 

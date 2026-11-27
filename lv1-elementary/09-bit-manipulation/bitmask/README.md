@@ -143,6 +143,7 @@ def count_subsets_with_sum(numbers, target):     # 비어 있지 않은 부분�
 
 - **비트마스크 DP**: `dp[mask]` = 방문한 집합이 `mask`일 때의 최솟값. 외판원 순회가 대표 문제. → [비트마스크 DP](../../../lv2-intermediate/04-dynamic-programming/bitmask-dp/)
 - **격자 위의 방문 집합**: 지나온 알파벳을 `mask`에 모으며 DFS (문자별 방문 집합 예제). → [백트래킹](../../07-algorithm-paradigms/backtracking/)
+- 모든 마스크에 대해 포함된 부분마스크의 합이 필요하면 [부분집합 제타 변환](../../../lv4-expert/06-misc/subset-zeta-transform/)으로 비트별 누적 결과를 재사용합니다.
 - **모든 k개 선택**: `masks_with_k_bits`로 조합을 반복문으로 순회 (스타트와 링크, 가르침)
 - **큰 비트셋**: 값의 범위가 10⁵~10⁶이면 파이썬 정수를 비트셋처럼 써서 `|`, `&` 한 번으로 집합 연산을 합니다. 가끔 `set`보다 빠르고 메모리가 작습니다.
 

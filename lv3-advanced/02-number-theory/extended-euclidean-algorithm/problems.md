@@ -6,12 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [AtCoder — Throne](https://atcoder.jp/contests/abc186/tasks/abc186_e) | 핵심 연습 | 선형 합동식의 해 존재 조건과 역원을 구한다 |
-| 2 | [LeetCode 1250 Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | 베주 항등식 | 정수 결합으로 1을 만들 수 있는가 ⟺ 전체 gcd가 1. 구현 없이 항등식만 알아도 풀린다 |
-| 3 | [LeetCode 365 Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 베주 항등식 | 두 물통으로 `z`리터를 만들 수 있는가 ⟺ `z`가 두 용량의 `gcd`의 배수이고 `z ≤ x + y` |
+| 1 | [백준 14565 역원(Inverse) 구하기](https://acmicpc.net/problem/14565) | 모듈러 역원 | 덧셈 역원과 곱셈 역원을 구분하고, 곱셈 역원은 베주 계수와 최대공약수로 판정한다. |
+| 2 | [백준 6670 C Looooops](https://acmicpc.net/problem/6670) | 일차 합동식 | 반복 횟수 t에 대한 식 C·t ≡ B−A (mod 2ᵏ)를 세우고 해가 있으면 음이 아닌 최소 해를 구한다. |
+| 3 | [백준 3955 캔디 분배](https://acmicpc.net/problem/3955) | 해의 범위 제한 | 한 정수 해에서 일반해를 구한 뒤 사탕을 받는 수량의 양수 조건과 봉지 수 상한을 적용한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+확장 유클리드가 돌려준 계수를 원래 식에 대입하고, 일반해의 매개변수를 하나씩 움직여도 좌변이 보존되는지 확인하세요.

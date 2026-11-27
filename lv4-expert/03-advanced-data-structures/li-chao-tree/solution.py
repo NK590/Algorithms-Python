@@ -8,7 +8,7 @@ README.md 의 설명과 짝을 이루는 참고 구현입니다. (Lv3 convex-hul
 - 최대/최소: maximize=True 면 기울기·절편의 부호를 뒤집어 최솟값 구조로 처리하고 답의 부호를 되돌린다.
 - 되돌리기: 삽입이 바꾼 (노드, 이전 직선) 을 기록해 두고 snapshot() / rollback(snapshot) 으로 되돌린다.
 - min_over_time: 직선마다 "살아 있는 시간 구간 [start, end)" 이 있고 질의가 (시각, x) 인 오프라인 문제. 시간에 대한 구간 트리의 노드마다 직선을 걸어 두고, DFS 로 내려가며 삽입, 올라오며 되돌린다. O((L + Q) log Q · log C).
-- 직접 실행하면 Library Checker "Segment Add Get Min" 형식 — `N Q`, 선분 N 개 `l r a b` (직선 y = a·x + b, 반열린 [l, r)), 질의 Q 개 `0 l r a b`(선분 추가) 또는 `1 p`(x = p 에서의 최솟값, 없으면 INFINITY) — 를 처리합니다.
+- 직접 실행하면 선분 추가와 최솟값 예제 형식 — `N Q`, 선분 N 개 `l r a b` (직선 y = a·x + b, 반열린 [l, r)), 질의 Q 개 `0 l r a b`(선분 추가) 또는 `1 p`(x = p 에서의 최솟값, 없으면 INFINITY) — 를 처리합니다.
 """
 import sys
 from bisect import bisect_left, bisect_right

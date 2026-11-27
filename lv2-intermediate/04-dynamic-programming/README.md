@@ -11,6 +11,7 @@
 | [LCS와 편집 거리](lcs/) | `dp[i][j]` (두 문자열의 접두사) | 마지막 글자가 같은가 | O(nm) |
 | [구간 DP](interval-dp/) | `dp[l][r]` (구간) | 분할 위치 `k`, 양 끝 | O(n³) |
 | [비트마스크 DP](bitmask-dp/) | `dp[집합][마지막]` | 집합에 원소 하나 추가 | O(2ⁿ·n²) |
+| [사전순 K번째 답 복원](lexicographic-unranking/) | 남은 개수·예산별 완성 수 | 앞쪽 접두사 블록의 크기로 다음 글자 선택 | 두 문자 O((A+1)(Z+1)) |
 
 ## 상태의 모양으로 고르기
 
@@ -21,6 +22,7 @@
 | 두 수열/문자열을 맞춘다 | `(첫 번째의 i, 두 번째의 j)` | [LCS](lcs/) |
 | 연속 구간을 합치거나 쪼갠다 | `(l, r)` | [구간 DP](interval-dp/) |
 | 모든 원소를 한 번씩 (n ≤ 20) | `(사용한 집합, 마지막 원소)` | [비트마스크 DP](bitmask-dp/) |
+| 제약을 만족하는 문자열 중 K번째 하나를 찾는다 | 남은 문자 수, 남은 1의 예산 | [사전순 K번째 답 복원](lexicographic-unranking/) |
 | 트리 위에서 서브트리를 합친다 | `(정점, 상태)` | [트리 DP](../03-trees/tree-dp/) |
 
 ## DP를 설계하는 순서
@@ -38,5 +40,6 @@
 2. [LIS](lis/) → [LCS](lcs/): 수열과 문자열
 3. [구간 DP](interval-dp/): 2차원 상태, 길이 순서
 4. [비트마스크 DP](bitmask-dp/): 집합이 상태
+5. [사전순 K번째 답 복원](lexicographic-unranking/)에서 각 선택으로 완성할 수 있는 답의 수를 실제 문자열 복원에 사용합니다.
 
 선행: [Lv1 DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [DP 연습](../../lv1-elementary/07-algorithm-paradigms/dp-practice/). 이후 [자릿수 DP, 행렬 거듭제곱 등](../../lv3-advanced/07-dp-advanced/)으로 이어집니다.

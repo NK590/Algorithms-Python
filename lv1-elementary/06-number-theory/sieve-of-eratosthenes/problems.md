@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Counting Divisors](https://cses.fi/problemset/task/1713) | 핵심 연습 | 소인수 전처리로 여러 수의 약수 개수를 계산한다 |
-| 2 | [CSES — Common Divisors](https://cses.fi/problemset/task/1081) | 핵심 연습 | 배수 순회로 많은 수의 공약수를 찾는다 |
-| 3 | [CSES — Divisor Analysis](https://cses.fi/problemset/task/2182) | 핵심 연습 | 소인수 정보에서 약수 관련 공식을 적용한다 |
-| 4 | [LeetCode 204 Count Primes](https://leetcode.com/problems/count-primes/) | 개수 | `count_primes`. n 미만이라는 경계에 주의 |
+| 1 | [백준 1929 소수 구하기](https://acmicpc.net/problem/1929) | 소수 목록 | 최댓값까지 체를 만들고 출력할 구간만 순회한다. 0과 1을 소수 후보에서 제외한다. |
+| 2 | [백준 2960 에라토스테네스의 체](https://acmicpc.net/problem/2960) | 삭제 순서 | 원문의 작은 소수부터 배수를 지우는 순서를 따른다. 처음 지워지는 수만 세고 소수 자신도 포함한다. |
+| 3 | [백준 4948 베르트랑 공준](https://acmicpc.net/problem/4948) | 여러 구간 | 최대 질의 범위까지 한 번 체를 만들고 n보다 크고 2n 이하인 소수의 개수를 구한다. |
+| 4 | [백준 17103 골드바흐 파티션](https://acmicpc.net/problem/17103) | 소수의 합 | 체로 소수 여부를 빠르게 조회하고 짝수를 두 소수의 합으로 나타내는 경우에서 순서에 따른 중복을 피한다. |
 
 ## 연습 순서
 

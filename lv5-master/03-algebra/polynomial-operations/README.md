@@ -113,7 +113,7 @@ def poly_exp(f, n, mod):                                 # g <- g (1 - ln g + f)
 - `multipoint_evaluate(f, xs)`, `interpolate(xs, ys)`(`xs`가 서로 달라야 함), `taylor_shift(f, c)`.
 - `bell_numbers(n)`, `partition_numbers(n)`, `catalan_numbers(n)`: 급수로 푸는 대표 예.
 - 모든 함수는 `mod`(소수, 기본 998244353)를 받는다. 다항식은 낮은 차수부터의 계수 리스트, `n`은 구할 항의 개수.
-- 직접 실행하면 Library Checker "Exp of Formal Power Series" 형식 — `N`, 이어서 `a₀ … a_{N−1}` (`a₀ = 0`) — 를 받아 `exp(f)`의 처음 `N`개 계수를 `mod 998244353`으로 출력합니다.
+- 직접 실행하면 지수 급수 예제 형식 — `N`, 이어서 `a₀ … a_{N−1}` (`a₀ = 0`) — 를 받아 `exp(f)`의 처음 `N`개 계수를 `mod 998244353`으로 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -173,7 +173,7 @@ def poly_exp(f, n, mod):                                 # g <- g (1 - ln g + f)
 
 ## 8. 연습문제
 
-[problems.md](problems.md)에 쉬운 것부터 어려운 순서로 정리했습니다.
+[백준 연습문제](problems.md)에서 로그·지수의 계수와 다항식의 여러 점에서의 값을 구합니다. 문제마다 요구하는 상수항과 모듈러를 확인하세요.
 
 ## 9. 다음 단계
 

@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Tower of Hanoi](https://cses.fi/problemset/task/2165) | 핵심 연습 | 이동 횟수와 실제 이동 목록을 재귀로 구성한다 |
-| 2 | [CSES — Creating Strings](https://cses.fi/problemset/task/1622) | 심화·응용 | 심화로 재귀 호출 트리를 서로 다른 열거 문제와 비교한다 |
-| 3 | [LeetCode 779 K-th Symbol in Grammar](https://leetcode.com/problems/k-th-symbol-in-grammar/) | k번째만 | 전체를 만들지 않고 위 줄의 어느 칸에서 왔는지로 내려간다. `hanoi_kth_move`와 같은 발상 |
-| 4 | [LeetCode 50 Pow(x, n)](https://leetcode.com/problems/powx-n/) | 반으로 줄이기 | `x^n = (x^(n/2))²`. 재귀 깊이가 log n → [빠른 거듭제곱](../../../lv2-intermediate/05-divide-and-conquer/fast-exponentiation/) |
+| 1 | [백준 4779 칸토어 집합](https://acmicpc.net/problem/4779) | 재귀 준비 | 가운데 구간은 비우고 양옆의 같은 규칙을 재귀 호출로 표현한다. 기저 조건을 먼저 정한다. |
+| 2 | [백준 11729 하노이 탑 이동 순서](https://acmicpc.net/problem/11729) | 이동 순서 | n−1개를 보조 기둥으로 옮긴 뒤 가장 큰 원판을 이동하고 나머지를 목적지로 옮기는 순서를 출력한다. |
+| 3 | [백준 1914 하노이 탑](https://acmicpc.net/problem/1914) | 큰 n과 출력량 | 이동 횟수 2ⁿ−1은 직접 계산하고 원문이 이동 목록을 요구하는 작은 n에서만 경로를 생성한다. |
+| 4 | [백준 5904 Moo 게임](https://acmicpc.net/problem/5904) | 재귀 구간 찾기 | 전체 문자열을 만들지 않고 원하는 위치가 어느 하위 구간에 속하는지 판단한다. 하노이의 특정 이동을 찾는 방법과 비교한다. |
 
 ## 연습 순서
 

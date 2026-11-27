@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Missing Number](https://cses.fi/problemset/task/1083) | 핵심 연습 | 수열을 훑으며 빠진 값을 찾고 인덱스와 원소를 구분한다 |
-| 2 | [CSES — Increasing Array](https://cses.fi/problemset/task/1094) | 핵심 연습 | 앞 원소와 비교하면서 배열을 갱신한다 |
-| 3 | [CSES — Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | 핵심 연습 | 연속 구간을 배열의 시작·끝으로 표현한다 |
+| 1 | [백준 10818 최소, 최대](https://acmicpc.net/problem/10818) | 순회 | 첫 원소로 최솟값과 최댓값을 초기화한 뒤 배열을 한 번 훑는다. 원소가 모두 음수인 경우에도 검산한다. |
+| 2 | [백준 2562 최댓값](https://acmicpc.net/problem/2562) | 값과 위치 | 최댓값을 갱신할 때 그 인덱스도 기록하고 출력에서는 1부터 세는 위치로 바꾼다. |
+| 3 | [백준 10811 바구니 뒤집기](https://acmicpc.net/problem/10811) | 구간 갱신 | 두 끝의 원소를 교환하며 지정된 구간만 뒤집는다. 길이 1인 구간과 배열 양 끝을 시험한다. |
 
 ## 연습 순서
 

@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Weird Algorithm](https://cses.fi/problemset/task/1068) | 핵심 연습 | 문제의 상태 전이 규칙을 그대로 구현한다 |
-| 2 | [CSES — Increasing Array](https://cses.fi/problemset/task/1094) | 핵심 연습 | 각 단계의 변경량과 누적 비용을 분리한다 |
-| 3 | [CSES — Number Spiral](https://cses.fi/problemset/task/1071) | 핵심 연습 | 작은 좌표부터 규칙을 검산한 뒤 큰 좌표로 일반화한다 |
+| 1 | [백준 2884 알람 시계](https://acmicpc.net/problem/2884) | 시간 갱신 | 시각을 분 단위로 바꿔 45분을 뺀다. 자정을 지나는 경우 날짜 경계를 처리한다. |
+| 2 | [백준 14467 소가 길을 건너간 이유 1](https://acmicpc.net/problem/14467) | 관찰 기록 | 소마다 마지막으로 본 위치를 저장한다. 처음 본 경우를 제외하고 위치가 달라질 때만 건넌 횟수를 센다. |
+| 3 | [백준 10157 자리배정](https://acmicpc.net/problem/10157) | 방향 전환 | 좌석을 지정된 순서로 한 칸씩 채운다. 벽이나 채운 칸에서 회전하고 수용 인원을 넘긴 번호는 따로 처리한다. |
 
 ## 연습 순서
 

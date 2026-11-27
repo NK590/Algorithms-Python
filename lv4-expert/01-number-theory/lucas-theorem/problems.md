@@ -1,18 +1,10 @@
 # 연습문제 — 뤼카 정리
 
-아래 순서는 개념의 기본 연산을 익힌 뒤 응용으로 넘어가기 위한 추천 순서입니다. 문제 지문은 원문 링크에서 확인하고, 표의 **배울 점**을 먼저 읽어 어떤 상태와 전이를 사용할지 정리하세요.
-
-[문제 사이트 이용 안내](../../../docs/reference-guide.md)를 참고하세요. `solution.py`는 개념의 참고 구현입니다. 제출 전에는 원문의 입력·출력, 인덱스, 제약 조건에 맞게 호출부를 작성해야 합니다.
+표의 순서대로 풀며 각 문제에서 사용하는 연산과 제약을 확인하세요. 참고 구현의 입력·출력을 제출 형식에 맞추는 방법은 [백준 문제 이용 안내](../../../docs/reference-guide.md)에 정리했습니다.
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [Library Checker — Binomial Coefficient (Prime Mod)](https://judge.yosupo.jp/problem/binomial_coefficient_prime_mod) | 핵심 연습 | n과 r을 소수 진법의 자릿수로 나눠 조합을 곱한다 |
-| 2 | [LeetCode 62 Unique Paths](https://leetcode.com/problems/unique-paths/) | `C(m + n − 2, m − 1)` | 정확한 값. `math.comb`와 `binomial_mod`가 같은 나머지를 내는지 비교 |
-| 3 | [Project Euler 148 - Exploring Pascal's triangle](https://projecteuler.net/problem=148) | 파스칼 삼각형 처음 10⁹줄에서 7로 나누어떨어지지 않는 항의 수 | `n`번째 줄의 개수 `Π (nᵢ + 1)`(7진법), 줄 합을 자릿수 DP처럼 |
-| 4 | [Library Checker - Binomial Coefficient](https://judge.yosupo.jp/problem/binomial_coefficient) | 임의의 `m ≤ 10⁷` | 소인수 `p^e`마다 곱 표 + CRT. `binomial_mod`가 그대로 대응 |
-
-## 연습 순서
-
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+| 1 | [백준 11401 이항 계수 3](https://acmicpc.net/problem/11401) | 선행 · 팩토리얼과 역원 | 소수 모듈러가 입력보다 클 때 팩토리얼의 역원을 구해 조합을 계산한다. |
+| 2 | [백준 11402 이항 계수 4](https://acmicpc.net/problem/11402) | 소수 진법 자릿수 분해 | N과 K를 M진법으로 함께 나누며 각 자리의 작은 이항 계수를 곱한다. 한 자리에서 선택할 개수가 더 큰 경우도 확인한다. |
+| 3 | [백준 15718 돌아온 떡파이어](https://acmicpc.net/problem/15718) | 뤼카 정리와 중국인의 나머지 정리 | 양의 정수의 순서 있는 합을 이항 계수로 바꾼 뒤 100007의 소인수마다 계산해 합친다. 먹은 날이 없는 경계 사례를 따로 처리한다. |
+| 4 | [백준 14854 이항 계수 6](https://acmicpc.net/problem/14854) | 소수 거듭제곱 모듈러 | 142857을 소수 거듭제곱들의 곱으로 나눈다. 소수가 반복되는 인수에서는 팩토리얼의 소인수 지수를 따로 관리한 뒤 CRT로 결과를 합친다. |

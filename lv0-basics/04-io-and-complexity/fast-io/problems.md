@@ -6,9 +6,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Missing Number](https://cses.fi/problemset/task/1083) | 핵심 연습 | 정수 입력을 읽어 한 번의 순회로 처리한다 |
-| 2 | [CSES — Static Range Sum Queries](https://cses.fi/problemset/task/1646) | 핵심 연습 | 여러 질의의 답을 모아서 출력한다 |
-| 3 | [CSES — Shortest Routes I](https://cses.fi/problemset/task/1671) | 핵심 연습 | 큰 간선 입력을 인접 리스트로 구성한다 |
+| 1 | [백준 15552 빠른 A+B](https://acmicpc.net/problem/15552) | 대량 입력 | 테스트 수가 큰 덧셈에서 한 줄씩 빠르게 읽는다. 출력 버퍼까지 포함해 실행 시간을 비교한다. |
+| 2 | [백준 10951 A+B - 4](https://acmicpc.net/problem/10951) | EOF 입력 | 테스트 수가 주어지지 않을 때 입력 스트림을 끝까지 순회해 합을 한 줄씩 출력한다. |
+| 3 | [백준 11719 그대로 출력하기 2](https://acmicpc.net/problem/11719) | 공백 보존 | 빈 줄과 앞뒤 공백이 있는 입력을 그대로 보존한다. 줄마다 strip을 적용했을 때 사라지는 문자를 확인한다. |
 
 ## 연습 순서
 

@@ -4,9 +4,9 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Shortest Routes I](https://cses.fi/problemset/task/1671) | 핵심 연습 | 비음수 간선에서 시작점의 최단 거리를 구한다 |
-| 2 | [CSES — Flight Discount](https://cses.fi/problemset/task/1195) | 응용 | 할인 사용 여부를 상태에 추가한다 |
-| 3 | [Codeforces — Dijkstra?](https://codeforces.com/problemset/problem/20/C) | 경로 복원 | 거리 개선 때 부모를 기록하고 실제 경로를 출력한다 |
+| 1 | [백준 1753 최단경로](https://acmicpc.net/problem/1753) | 핵심 연습 | 한 출발점의 거리 배열을 만들고 도달할 수 없는 정점에 INF를 출력한다 |
+| 2 | [백준 11779 최소비용 구하기 2](https://acmicpc.net/problem/11779) | 경로 복원 | 거리를 갱신할 때 부모를 저장하고 도착점에서 경로를 되짚는다 |
+| 3 | [백준 1504 특정한 최단 경로](https://acmicpc.net/problem/1504) | 응용 | 두 필수 정점의 방문 순서를 나눠 계산하고 각 구간의 거리를 합친다 |
 
 ## 함께 보면 좋은 문제
 

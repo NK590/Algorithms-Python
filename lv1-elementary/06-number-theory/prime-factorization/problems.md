@@ -6,10 +6,10 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Counting Divisors](https://cses.fi/problemset/task/1713) | 핵심 연습 | 소인수 지수에 1을 더해 약수 개수를 곱한다 |
-| 2 | [CSES — Divisor Analysis](https://cses.fi/problemset/task/2182) | 핵심 연습 | 약수의 합·곱을 소인수별로 계산한다 |
-| 3 | [Library Checker — Factorize](https://judge.yosupo.jp/problem/factorize) | 핵심 연습 | 큰 정수에서는 폴라드 로가 필요한 이유를 확인한다 |
-| 4 | [LeetCode 2521 Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 소인수의 합집합 | 곱을 만들지 않고 각 수의 서로 다른 소인수를 `set`에 모은다 |
+| 1 | [백준 11653 소인수분해](https://acmicpc.net/problem/11653) | 소인수 추출 | 가장 작은 약수로 나눌 수 있을 때까지 나눈다. 마지막 남은 소인수와 입력 1을 확인한다. |
+| 2 | [백준 2312 수 복원하기](https://acmicpc.net/problem/2312) | 지수 기록 | 같은 소인수가 몇 번 나누어지는지 세어 소인수와 지수를 오름차순으로 출력한다. |
+| 3 | [백준 1124 언더프라임](https://acmicpc.net/problem/1124) | 중복도 | 정수를 소인수의 곱으로 나타냈을 때 중복을 포함한 소인수 개수가 소수인지 판정한다. |
+| 4 | [백준 16563 어려운 소인수분해](https://acmicpc.net/problem/16563) | 다수의 질의 | 가장 작은 소인수를 체로 미리 구한 뒤 각 수를 표에 기록한 소인수로 반복해서 나눈다. |
 
 ## 연습 순서
 

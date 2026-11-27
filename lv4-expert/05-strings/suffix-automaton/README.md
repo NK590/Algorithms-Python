@@ -121,7 +121,7 @@ def extend(self, ch):
 - `SuffixAutomaton(text)` (임의의 문자 시퀀스, 정수 리스트도 됨): `extend`, `contains`, `count_occurrences`, `first_occurrence`, `occurrence_positions`, `longest_repeated_substring_length`, `kth_distinct_substring`, `longest_common_substring_with(other)`, `shortest_absent_string(alphabet)`, `distinct`(서로 다른 부분 문자열 수), `state_count`, `transition_count()`.
 - `longest_common_substring_of_many(strings)`: 여러 문자열의 최장 공통 부분 문자열.
 - 간선은 상태마다 딕셔너리라 알파벳이 커도 되고 정수 리스트도 됩니다. 출현 횟수와 `len` 순서 같은 계산 결과는 캐시하고 `extend` 때 무효화합니다.
-- 직접 실행하면 Library Checker "Number of Substrings" 형식 — 문자열 하나 — 를 받아 서로 다른 (비어 있지 않은) 부분 문자열의 수를 출력합니다.
+- 직접 실행하면 서로 다른 부분 문자열 개수 예제 형식 — 문자열 하나 — 를 받아 서로 다른 (비어 있지 않은) 부분 문자열의 수를 출력합니다.
 
 ## 5. 복잡도와 입력 크기 가이드
 
@@ -160,7 +160,7 @@ def extend(self, ch):
 - **일반화 접미사 자동자(트라이 위의 자동자)**: 여러 문자열을 한 자동자에 넣을 때 문자열마다 `last = 0`으로 시작하되, 이미 있는 전이를 만나면 새 상태를 만들지 않도록 `extend`를 조금 고칩니다. 여러 문자열의 모든 부분 문자열을 다룰 때.
 - **접미사 트리**: *뒤집은 문자열* 의 접미사 자동자의 링크 트리가 원래 문자열의 접미사 트리입니다. 접미사 트리를 직접 만드는 대신 쓰는 경우가 많습니다.
 - **오프라인 위치 질의**: 링크 트리에서 서브트리에 속한 끝 위치의 집합 — 병합 가능한 구간 트리나 작은 쪽을 큰 쪽에 합치기로 "구간 `[l, r]` 안에 시작하는 출현이 있는가" 같은 질의를 처리합니다.
-- **길이별 최대 출현 횟수**: `best[len[v]] = max(cnt[v])`를 구한 뒤 길이를 줄여 가며 최댓값을 아래로 전파 (SPOJ NSUBSTR).
+- **길이별 최대 출현 횟수**: `best[len[v]] = max(cnt[v])`를 구한 뒤 길이를 줄여 가며 최댓값을 아래로 전파.
 - **가중치 있는 문자열**: 상태마다 값을 가지고 링크 트리 위의 DP — 문자열의 길이 × 출현 횟수의 최댓값(`len[v] × cnt[v]`) 등.
 - **접미사 배열과의 선택**: 접미사 배열은 사전순 순서와 `LCP`가 필요한 문제(`k`번째 접미사, 사전순 비교)에, 접미사 자동자는 온라인이거나 출현 횟수·위치를 트리 위에서 계산하는 문제에 맞습니다.
 - **회문 트리(eertree)**: 회문 부분 문자열에 특화된 비슷한 구조(이 저장소에는 다루지 않습니다).

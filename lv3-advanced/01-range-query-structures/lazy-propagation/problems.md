@@ -6,14 +6,13 @@
 
 | # | 문제 | 유형 | 배울 점 |
 |---|---|---|---|
-| 1 | [CSES — Range Updates and Sums](https://cses.fi/problemset/task/1735) | 핵심 연습 | 구간 대입과 더하기의 합성 순서를 구분한다 |
-| 2 | [AtCoder — Range Affine Range Sum](https://atcoder.jp/contests/practice2/tasks/practice2_k) | 핵심 연습 | 아핀 변환을 갱신 연산으로 일반화한다 |
-| 3 | [AOJ — Range Add Query](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_G) | 핵심 연습 | 구간 더하기와 구간 합을 구현한다 |
-| 4 | [LeetCode 699 Falling Squares](https://leetcode.com/problems/falling-squares/) | 구간 대입 + 구간 최댓값 | 떨어진 사각형의 윗면이 구간의 높이가 된다. 좌표 압축 + 대입 갱신 |
-| 5 | [LeetCode 732 My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | 구간 더하기 + 전체 최댓값 | 겹치는 일정의 최대 개수. 동적 개설이거나 좌표 압축 |
+| 1 | [백준 16975 수열과 쿼리 21](https://acmicpc.net/problem/16975) | 구간 증가와 점 질의 | 갱신 구간을 덮는 노드에 증가량을 남기고 한 잎으로 내려가면서 합친다. |
+| 2 | [백준 10999 구간 합 구하기 2](https://acmicpc.net/problem/10999) | 구간 증가와 구간 합 | 구간 길이와 증가량의 곱만큼 노드 합을 바꾸고 자식에 보낼 갱신을 기록한다. |
+| 3 | [백준 1395 스위치](https://acmicpc.net/problem/1395) | 반전의 합성 | 켜진 스위치 수를 구간 길이에서 빼고, 두 번 반전한 갱신이 사라지도록 표시를 합친다. |
+| 4 | [백준 12844 XOR](https://acmicpc.net/problem/12844) | 구간 길이의 홀짝 | 같은 값을 구간 전체에 XOR할 때 구간 길이가 홀수인 노드에서만 원소들의 XOR가 변한다. |
+| 5 | [백준 12895 화려한 마을](https://acmicpc.net/problem/12895) | 대입 갱신 | 색의 집합은 비트 OR로 합치고 나중에 들어온 색칠 연산이 이전 대입을 덮도록 한다. |
+| 6 | [백준 13925 수열과 쿼리 13](https://acmicpc.net/problem/13925) | 아핀 변환의 합성 | 더하기·곱하기·대입을 일차식으로 표현하고 시간 순서에 맞게 두 식을 합성한다. |
 
-## 연습 순서
+## 손으로 검산하기
 
-1. 기본 연산을 작은 입력에서 손으로 실행하고, 코드의 중간 상태와 비교합니다.
-2. 핵심 연습을 풀 때 적용 조건과 시간 복잡도를 먼저 확인합니다. 선행 연습은 해당 도구가 반드시 필요한 문제라는 뜻은 아닙니다.
-3. 응용 문제에서는 추가 상태, 자료구조, 전처리가 필요한지 구분하고 작은 입력의 단순한 풀이로 답을 검산합니다.
+길이 3인 배열 전체에 갱신을 적용하고, 가운데 한 칸에만 다른 갱신을 한 뒤 세 칸을 각각 조회해 보세요. 두 갱신의 순서를 바꾸었을 때 결과가 달라지는 대입·덧셈 사례도 확인하세요.
