@@ -1,6 +1,6 @@
 # 흐름과 매칭 심화 (Flow & Matching)
 
-Lv3에서 [디닉](../../lv3-advanced/03-graph-advanced/dinic/)(최대 유량)과 [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/)(최대 매칭)을 배웠습니다. 이 단원은 거기에 **비용**을 붙입니다 — "가장 많이" 가 아니라 "가장 싸게". 같은 문제(비용 있는 이분 배정)를 흐름과 쌍대 변수라는 두 가지 방법으로 푸는 두 개념이 짝을 이룹니다.
+Lv3에서 [디닉](../../lv3-advanced/03-graph-advanced/dinic/)(최대 유량)과 [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/)(최대 매칭)을 배웠습니다. 이 단원에서는 비용을 줄이는 배정·수송과, 간선별 하한 및 정점별 수급을 만족하는 계획의 복원을 다룹니다.
 
 ## 한눈에 비교
 
@@ -8,6 +8,7 @@ Lv3에서 [디닉](../../lv3-advanced/03-graph-advanced/dinic/)(최대 유량)�
 |---|---|---|---|
 | [최소 비용 최대 유량](min-cost-max-flow/) | 비용이 있는 네트워크의 (최대) 유량 중 최소 비용 | 가장 싼 증가 경로를 반복 (역간선 비용 −w), 퍼텐셜 + 다익스트라 | O(F · E log V) |
 | [헝가리안 알고리즘](hungarian-algorithm/) | 꽉 찬 비용 행렬의 완전 배정(할당 문제) | 퍼텐셜 u, v를 키우며 등호 간선으로 교대 경로 탐색 (쌍대성) | O(n²m) |
+| [하한·상한과 수급이 있는 순환 유량](bounded-circulation/) | 모든 간선의 하한·상한과 정점별 순공급을 동시에 만족 | 하한 선배정, 보조 정점 사이 최대 유량, 간선별 복원 | O((V+2)²(E+V)) |
 
 같은 완전 이분 `n × n` 배정을 두 방법으로 풀어 이 환경에서 측정했습니다 (비용 무작위, 두 결과가 일치).
 
@@ -27,6 +28,7 @@ Lv3에서 [디닉](../../lv3-advanced/03-graph-advanced/dinic/)(최대 유량)�
 | 위와 같은데 일부 칸이 불가능하고 "가능한 만큼 최대로 배정" | [최소 비용 최대 유량](min-cost-max-flow/) (또는 가상 열을 넣은 헝가리안) |
 | 용량이 있는 간선, 운송 문제, 정확히 `k`만큼 보내는 최소 비용 | [최소 비용 최대 유량](min-cost-max-flow/) |
 | 서로 겹치지 않는 경로 `k`개의 최단 총 길이 | [최소 비용 최대 유량](min-cost-max-flow/) |
+| 매 통로에는 최소·최대량이 있고 각 지점의 순공급이 정해져 있다 | [하한·상한과 수급이 있는 순환 유량](bounded-circulation/) |
 | 이득이 나는 동안만 보내기 | [최소 비용 최대 유량](min-cost-max-flow/) (`flow_curve`의 볼록성) |
 | 가장 큰 한 칸을 최소로 (병목 배정) | [헝가리안](hungarian-algorithm/)의 `bottleneck_assignment` |
 | 비용 없이 최대 유량/최대 매칭 | [디닉](../../lv3-advanced/03-graph-advanced/dinic/) / [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/) |
@@ -50,5 +52,6 @@ Lv3에서 [디닉](../../lv3-advanced/03-graph-advanced/dinic/)(최대 유량)�
 
 1. [최소 비용 최대 유량](min-cost-max-flow/): 비용 있는 네트워크 유량의 일반 모델
 2. [헝가리안 알고리즘](hungarian-algorithm/): 꽉 찬 행렬에 특화된 더 빠른 방법과 쌍대성
+3. [하한·상한과 수급이 있는 순환 유량](bounded-circulation/)에서 간선별 수송량을 복원합니다.
 
 선행: [디닉](../../lv3-advanced/03-graph-advanced/dinic/), [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/), [다익스트라](../../lv2-intermediate/01-shortest-path/dijkstra/), [벨만-포드](../../lv2-intermediate/01-shortest-path/bellman-ford/). 이후: [블로섬](../../lv5-master/02-matching-matroid/blossom/), [매트로이드 교집합](../../lv5-master/02-matching-matroid/matroid-intersection/) (Lv5).

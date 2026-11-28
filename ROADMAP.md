@@ -65,6 +65,7 @@ flowchart LR
   n_prefix_sum["prefix-sum"]
   n_two_dimensional_prefix_sum["two-dimensional-prefix-sum"]
   n_two_pointers["two-pointers"]
+  n_two_dimensional_difference_array["two-dimensional-difference-array"]
   n_graph["graph"]
   n_tree["tree"]
   n_dfs["dfs"]
@@ -109,6 +110,7 @@ flowchart LR
   n_interval_dp["interval-dp"]
   n_bitmask_dp["bitmask-dp"]
   n_lexicographic_unranking["lexicographic-unranking"]
+  n_game_dp["game-dp"]
   n_divide_and_conquer["divide-and-conquer"]
   n_fast_exponentiation["fast-exponentiation"]
   n_euler_phi["euler-phi"]
@@ -127,6 +129,7 @@ flowchart LR
   n_numerical_search["numerical-search"]
   n_constructive_algorithms["constructive-algorithms"]
   n_deadline_scheduling["deadline-scheduling"]
+  n_weighted_interval_scheduling["weighted-interval-scheduling"]
   n_fenwick_tree["fenwick-tree"]
   n_segment_tree["segment-tree"]
   n_lazy_propagation["lazy-propagation"]
@@ -162,6 +165,7 @@ flowchart LR
   n_matrix_exponentiation["matrix-exponentiation"]
   n_profile_dp["profile-dp"]
   n_knuth_optimization["knuth-optimization"]
+  n_monotone_deque_dp["monotone-deque-dp"]
   n_miller_rabin["miller-rabin"]
   n_pollard_rho["pollard-rho"]
   n_fft_ntt["fft-ntt"]
@@ -178,6 +182,7 @@ flowchart LR
   n_splay_tree["splay-tree"]
   n_parallel_binary_search["parallel-binary-search"]
   n_xor_basis["xor-basis"]
+  n_bounded_circulation["bounded-circulation"]
   n_min_cost_max_flow["min-cost-max-flow"]
   n_hungarian_algorithm["hungarian-algorithm"]
   n_suffix_automaton["suffix-automaton"]
@@ -187,6 +192,7 @@ flowchart LR
   n_aliens_trick["aliens-trick"]
   n_half_plane_intersection["half-plane-intersection"]
   n_subset_zeta_transform["subset-zeta-transform"]
+  n_minkowski_sum["minkowski-sum"]
   n_link_cut_tree["link-cut-tree"]
   n_top_tree["top-tree"]
   n_blossom["blossom"]
@@ -227,6 +233,8 @@ flowchart LR
   n_prefix_sum --> n_two_dimensional_prefix_sum
   n_two_dimensional_array --> n_two_dimensional_prefix_sum
   n_array --> n_two_pointers
+  n_prefix_sum --> n_two_dimensional_difference_array
+  n_two_dimensional_prefix_sum --> n_two_dimensional_difference_array
   n_array --> n_graph
   n_graph --> n_tree
   n_graph --> n_dfs
@@ -317,6 +325,8 @@ flowchart LR
   n_dp_practice --> n_bitmask_dp
   n_permutations_and_combinations --> n_lexicographic_unranking
   n_dynamic_programming --> n_lexicographic_unranking
+  n_dynamic_programming --> n_game_dp
+  n_interval_dp --> n_game_dp
   n_tower_of_hanoi --> n_divide_and_conquer
   n_merge_sort --> n_divide_and_conquer
   n_recursion_basics --> n_divide_and_conquer
@@ -368,6 +378,9 @@ flowchart LR
   n_string_basics --> n_constructive_algorithms
   n_greedy_patterns --> n_deadline_scheduling
   n_priority_queue --> n_deadline_scheduling
+  n_dynamic_programming --> n_weighted_interval_scheduling
+  n_lower_upper_bound --> n_weighted_interval_scheduling
+  n_greedy --> n_weighted_interval_scheduling
   n_prefix_sum --> n_fenwick_tree
   n_bitwise_operators --> n_fenwick_tree
   n_coordinate_compression --> n_fenwick_tree
@@ -451,6 +464,8 @@ flowchart LR
   n_bitmask_dp --> n_profile_dp
   n_interval_dp --> n_knuth_optimization
   n_prefix_sum --> n_knuth_optimization
+  n_dynamic_programming --> n_monotone_deque_dp
+  n_sliding_window --> n_monotone_deque_dp
   n_fermat_little_theorem --> n_miller_rabin
   n_fast_exponentiation --> n_miller_rabin
   n_miller_rabin --> n_pollard_rho
@@ -499,6 +514,7 @@ flowchart LR
   n_union_find --> n_parallel_binary_search
   n_bitwise_operators --> n_xor_basis
   n_bitmask --> n_xor_basis
+  n_dinic --> n_bounded_circulation
   n_dinic --> n_min_cost_max_flow
   n_bellman_ford --> n_min_cost_max_flow
   n_dijkstra --> n_min_cost_max_flow
@@ -524,6 +540,8 @@ flowchart LR
   n_bitmask --> n_subset_zeta_transform
   n_bitmask_dp --> n_subset_zeta_transform
   n_lucas_theorem --> n_subset_zeta_transform
+  n_ccw --> n_minkowski_sum
+  n_convex_hull --> n_minkowski_sum
   n_splay_tree --> n_link_cut_tree
   n_heavy_light_decomposition --> n_link_cut_tree
   n_lca --> n_link_cut_tree
@@ -553,13 +571,13 @@ flowchart LR
   classDef lv0 fill:#d8f0d8,stroke:#555,color:#111
   class n_array,n_two_dimensional_array,n_string_basics,n_naive_prime_check,n_divisors_and_multiples,n_base_conversion,n_modular_arithmetic,n_brute_force,n_permutations_and_combinations,n_fast_io,n_time_complexity,n_simulation,n_string_processing,n_recursion_basics lv0
   classDef lv1 fill:#d6e6fb,stroke:#555,color:#111
-  class n_stack,n_infix_parsing,n_queue,n_deque,n_linked_list,n_hash_table,n_priority_queue,n_set_and_dict,n_bubble_sort,n_selection_sort,n_insertion_sort,n_merge_sort,n_quick_sort,n_heap_sort,n_sort_with_key,n_binary_search,n_lower_upper_bound,n_prefix_sum,n_two_dimensional_prefix_sum,n_two_pointers,n_graph,n_tree,n_dfs,n_bfs,n_tree_traversal,n_grid_search,n_connected_components,n_synchronous_grid,n_multi_source_bfs,n_euclidean_algorithm,n_relatively_prime,n_sieve_of_eratosthenes,n_prime_factorization,n_divisor_sieve,n_greedy,n_backtracking,n_dynamic_programming,n_greedy_patterns,n_dp_practice,n_tower_of_hanoi,n_bitwise_operators,n_bitmask lv1
+  class n_stack,n_infix_parsing,n_queue,n_deque,n_linked_list,n_hash_table,n_priority_queue,n_set_and_dict,n_bubble_sort,n_selection_sort,n_insertion_sort,n_merge_sort,n_quick_sort,n_heap_sort,n_sort_with_key,n_binary_search,n_lower_upper_bound,n_prefix_sum,n_two_dimensional_prefix_sum,n_two_pointers,n_two_dimensional_difference_array,n_graph,n_tree,n_dfs,n_bfs,n_tree_traversal,n_grid_search,n_connected_components,n_synchronous_grid,n_multi_source_bfs,n_euclidean_algorithm,n_relatively_prime,n_sieve_of_eratosthenes,n_prime_factorization,n_divisor_sieve,n_greedy,n_backtracking,n_dynamic_programming,n_greedy_patterns,n_dp_practice,n_tower_of_hanoi,n_bitwise_operators,n_bitmask lv1
   classDef lv2 fill:#fdf0c4,stroke:#555,color:#111
-  class n_dijkstra,n_bellman_ford,n_floyd_warshall,n_zero_one_bfs,n_state_space_bfs,n_union_find,n_topological_sort,n_kruskal,n_prim,n_bipartite_graph,n_functional_graph,n_eulerian_trail,n_binary_search_tree,n_tree_dp,n_tree_diameter,n_rerooting,n_knapsack,n_lis,n_lcs,n_interval_dp,n_bitmask_dp,n_lexicographic_unranking,n_divide_and_conquer,n_fast_exponentiation,n_euler_phi,n_fermat_little_theorem,n_modular_inverse,n_ncr_mod,n_inclusion_exclusion,n_kmp,n_rabin_karp,n_trie,n_parametric_search,n_monotonic_stack,n_sliding_window,n_coordinate_compression,n_sweeping,n_numerical_search,n_constructive_algorithms,n_deadline_scheduling lv2
+  class n_dijkstra,n_bellman_ford,n_floyd_warshall,n_zero_one_bfs,n_state_space_bfs,n_union_find,n_topological_sort,n_kruskal,n_prim,n_bipartite_graph,n_functional_graph,n_eulerian_trail,n_binary_search_tree,n_tree_dp,n_tree_diameter,n_rerooting,n_knapsack,n_lis,n_lcs,n_interval_dp,n_bitmask_dp,n_lexicographic_unranking,n_game_dp,n_divide_and_conquer,n_fast_exponentiation,n_euler_phi,n_fermat_little_theorem,n_modular_inverse,n_ncr_mod,n_inclusion_exclusion,n_kmp,n_rabin_karp,n_trie,n_parametric_search,n_monotonic_stack,n_sliding_window,n_coordinate_compression,n_sweeping,n_numerical_search,n_constructive_algorithms,n_deadline_scheduling,n_weighted_interval_scheduling lv2
   classDef lv3 fill:#fbd9c8,stroke:#555,color:#111
-  class n_fenwick_tree,n_segment_tree,n_lazy_propagation,n_sparse_table,n_extended_euclidean_algorithm,n_chinese_remainder_theorem,n_lca,n_scc,n_two_sat,n_articulation_and_bridges,n_dinic,n_bipartite_matching,n_subtree_flattening,n_weighted_union_find,n_state_space_dijkstra,n_small_to_large,n_ccw,n_segment_intersection,n_convex_hull,n_closest_pair,n_rectangle_union_sweep,n_z_algorithm,n_manacher,n_aho_corasick,n_suffix_array_lcp,n_mos_algorithm,n_sqrt_decomposition,n_meet_in_the_middle,n_digit_dp,n_expected_value_dp,n_divide_and_conquer_optimization,n_convex_hull_trick,n_matrix_exponentiation,n_profile_dp,n_knuth_optimization lv3
+  class n_fenwick_tree,n_segment_tree,n_lazy_propagation,n_sparse_table,n_extended_euclidean_algorithm,n_chinese_remainder_theorem,n_lca,n_scc,n_two_sat,n_articulation_and_bridges,n_dinic,n_bipartite_matching,n_subtree_flattening,n_weighted_union_find,n_state_space_dijkstra,n_small_to_large,n_ccw,n_segment_intersection,n_convex_hull,n_closest_pair,n_rectangle_union_sweep,n_z_algorithm,n_manacher,n_aho_corasick,n_suffix_array_lcp,n_mos_algorithm,n_sqrt_decomposition,n_meet_in_the_middle,n_digit_dp,n_expected_value_dp,n_divide_and_conquer_optimization,n_convex_hull_trick,n_matrix_exponentiation,n_profile_dp,n_knuth_optimization,n_monotone_deque_dp lv3
   classDef lv4 fill:#f2d0ee,stroke:#555,color:#111
-  class n_miller_rabin,n_pollard_rho,n_fft_ntt,n_mobius_inversion,n_lucas_theorem,n_burnside_lemma,n_heavy_light_decomposition,n_centroid_decomposition,n_persistent_segment_tree,n_merge_sort_tree,n_wavelet_tree,n_li_chao_tree,n_treap,n_splay_tree,n_parallel_binary_search,n_xor_basis,n_min_cost_max_flow,n_hungarian_algorithm,n_suffix_automaton,n_palindromic_tree,n_kitamasa,n_sprague_grundy,n_aliens_trick,n_half_plane_intersection,n_subset_zeta_transform lv4
+  class n_miller_rabin,n_pollard_rho,n_fft_ntt,n_mobius_inversion,n_lucas_theorem,n_burnside_lemma,n_heavy_light_decomposition,n_centroid_decomposition,n_persistent_segment_tree,n_merge_sort_tree,n_wavelet_tree,n_li_chao_tree,n_treap,n_splay_tree,n_parallel_binary_search,n_xor_basis,n_bounded_circulation,n_min_cost_max_flow,n_hungarian_algorithm,n_suffix_automaton,n_palindromic_tree,n_kitamasa,n_sprague_grundy,n_aliens_trick,n_half_plane_intersection,n_subset_zeta_transform,n_minkowski_sum lv4
   classDef lv5 fill:#e0e0e0,stroke:#555,color:#111
   class n_link_cut_tree,n_top_tree,n_blossom,n_matroid_intersection,n_berlekamp_massey,n_polynomial_operations,n_min_25_sieve,n_offline_dynamic_connectivity,n_slope_trick lv5
 ```
@@ -599,7 +617,7 @@ flowchart LR
 - [x] [이분 탐색](lv1-elementary/03-binary-search/binary-search/), [하한과 상한](lv1-elementary/03-binary-search/lower-upper-bound/)
 
 **04-range-techniques**
-- [x] [누적 합](lv1-elementary/04-range-techniques/prefix-sum/), [2차원 누적 합](lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/), [투 포인터](lv1-elementary/04-range-techniques/two-pointers/)
+- [x] [누적 합](lv1-elementary/04-range-techniques/prefix-sum/), [2차원 누적 합](lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/), [투 포인터](lv1-elementary/04-range-techniques/two-pointers/), [2차원 차분 배열](lv1-elementary/04-range-techniques/two-dimensional-difference-array/)
 
 **05-graph-basics**
 - [x] [그래프](lv1-elementary/05-graph-basics/graph/), [트리](lv1-elementary/05-graph-basics/tree/), [깊이 우선 탐색](lv1-elementary/05-graph-basics/dfs/), [너비 우선 탐색](lv1-elementary/05-graph-basics/bfs/), [트리 순회](lv1-elementary/05-graph-basics/tree-traversal/), [격자 탐색](lv1-elementary/05-graph-basics/grid-search/), [연결 요소](lv1-elementary/05-graph-basics/connected-components/), [격자의 동시 갱신](lv1-elementary/05-graph-basics/synchronous-grid/), [다중 시작점 BFS와 위험 확산](lv1-elementary/05-graph-basics/multi-source-bfs/)
@@ -628,7 +646,7 @@ flowchart LR
 - [x] [이진 탐색 트리](lv2-intermediate/03-trees/binary-search-tree/), [트리 DP](lv2-intermediate/03-trees/tree-dp/), [트리의 지름](lv2-intermediate/03-trees/tree-diameter/), [리루팅](lv2-intermediate/03-trees/rerooting/)
 
 **04-dynamic-programming**
-- [x] [배낭 문제](lv2-intermediate/04-dynamic-programming/knapsack/), [가장 긴 증가하는 부분 수열](lv2-intermediate/04-dynamic-programming/lis/), [LCS (최장 공통 부분 수열)와 편집 거리](lv2-intermediate/04-dynamic-programming/lcs/), [구간 DP](lv2-intermediate/04-dynamic-programming/interval-dp/), [비트마스크 DP](lv2-intermediate/04-dynamic-programming/bitmask-dp/), [사전순 K번째 답 복원](lv2-intermediate/04-dynamic-programming/lexicographic-unranking/)
+- [x] [배낭 문제](lv2-intermediate/04-dynamic-programming/knapsack/), [가장 긴 증가하는 부분 수열](lv2-intermediate/04-dynamic-programming/lis/), [LCS (최장 공통 부분 수열)와 편집 거리](lv2-intermediate/04-dynamic-programming/lcs/), [구간 DP](lv2-intermediate/04-dynamic-programming/interval-dp/), [비트마스크 DP](lv2-intermediate/04-dynamic-programming/bitmask-dp/), [사전순 K번째 답 복원](lv2-intermediate/04-dynamic-programming/lexicographic-unranking/), [두 사람의 최선 전략과 게임 DP](lv2-intermediate/04-dynamic-programming/game-dp/)
 
 **05-divide-and-conquer**
 - [x] [분할 정복](lv2-intermediate/05-divide-and-conquer/divide-and-conquer/), [빠른 거듭제곱](lv2-intermediate/05-divide-and-conquer/fast-exponentiation/)
@@ -643,7 +661,7 @@ flowchart LR
 - [x] [매개변수 탐색](lv2-intermediate/08-search-techniques/parametric-search/), [모노톤 스택](lv2-intermediate/08-search-techniques/monotonic-stack/), [슬라이딩 윈도우](lv2-intermediate/08-search-techniques/sliding-window/), [좌표 압축](lv2-intermediate/08-search-techniques/coordinate-compression/), [스위핑](lv2-intermediate/08-search-techniques/sweeping/), [수치 탐색과 오차](lv2-intermediate/08-search-techniques/numerical-search/)
 
 **09-problem-construction**
-- [x] [구성 알고리즘](lv2-intermediate/09-problem-construction/constructive-algorithms/), [마감시간과 보상 최적화](lv2-intermediate/09-problem-construction/deadline-scheduling/)
+- [x] [구성 알고리즘](lv2-intermediate/09-problem-construction/constructive-algorithms/), [마감시간과 보상 최적화](lv2-intermediate/09-problem-construction/deadline-scheduling/), [가중 구간 스케줄링](lv2-intermediate/09-problem-construction/weighted-interval-scheduling/)
 
 ## Lv3 · 고급 (Platinum)
 
@@ -666,7 +684,7 @@ flowchart LR
 - [x] [모스 알고리즘](lv3-advanced/06-query-techniques/mos-algorithm/), [제곱근 분할](lv3-advanced/06-query-techniques/sqrt-decomposition/), [중간에서 만나기](lv3-advanced/06-query-techniques/meet-in-the-middle/)
 
 **07-dp-advanced**
-- [x] [자릿수 DP](lv3-advanced/07-dp-advanced/digit-dp/), [기댓값 DP](lv3-advanced/07-dp-advanced/expected-value-dp/), [분할 정복 최적화](lv3-advanced/07-dp-advanced/divide-and-conquer-optimization/), [볼록 껍질 트릭](lv3-advanced/07-dp-advanced/convex-hull-trick/), [행렬 거듭제곱](lv3-advanced/07-dp-advanced/matrix-exponentiation/), [프로필 DP](lv3-advanced/07-dp-advanced/profile-dp/), [크누스 최적화](lv3-advanced/07-dp-advanced/knuth-optimization/)
+- [x] [자릿수 DP](lv3-advanced/07-dp-advanced/digit-dp/), [기댓값 DP](lv3-advanced/07-dp-advanced/expected-value-dp/), [분할 정복 최적화](lv3-advanced/07-dp-advanced/divide-and-conquer-optimization/), [볼록 껍질 트릭](lv3-advanced/07-dp-advanced/convex-hull-trick/), [행렬 거듭제곱](lv3-advanced/07-dp-advanced/matrix-exponentiation/), [프로필 DP](lv3-advanced/07-dp-advanced/profile-dp/), [크누스 최적화](lv3-advanced/07-dp-advanced/knuth-optimization/), [단조 덱 DP](lv3-advanced/07-dp-advanced/monotone-deque-dp/)
 
 ## Lv4 · 최상급 (Diamond)
 
@@ -680,13 +698,16 @@ flowchart LR
 - [x] [퍼시스턴트 세그먼트 트리](lv4-expert/03-advanced-data-structures/persistent-segment-tree/), [머지 소트 트리](lv4-expert/03-advanced-data-structures/merge-sort-tree/), [웨이블릿 트리](lv4-expert/03-advanced-data-structures/wavelet-tree/), [리 차오 트리 심화](lv4-expert/03-advanced-data-structures/li-chao-tree/), [트립](lv4-expert/03-advanced-data-structures/treap/), [스플레이 트리](lv4-expert/03-advanced-data-structures/splay-tree/), [병렬 이분 탐색](lv4-expert/03-advanced-data-structures/parallel-binary-search/), [XOR 선형 기저](lv4-expert/03-advanced-data-structures/xor-basis/)
 
 **04-flow-matching**
-- [x] [최소 비용 최대 유량](lv4-expert/04-flow-matching/min-cost-max-flow/), [헝가리안 알고리즘](lv4-expert/04-flow-matching/hungarian-algorithm/)
+- [x] [최소 비용 최대 유량](lv4-expert/04-flow-matching/min-cost-max-flow/), [헝가리안 알고리즘](lv4-expert/04-flow-matching/hungarian-algorithm/), [하한과 상한이 있는 순환 유량](lv4-expert/04-flow-matching/bounded-circulation/)
 
 **05-strings**
 - [x] [접미사 자동자](lv4-expert/05-strings/suffix-automaton/), [회문 트리](lv4-expert/05-strings/palindromic-tree/)
 
 **06-misc**
 - [x] [키타마사](lv4-expert/06-misc/kitamasa/), [스프라그-그런디 정리](lv4-expert/06-misc/sprague-grundy/), [에일리언 트릭](lv4-expert/06-misc/aliens-trick/), [반평면 교집합](lv4-expert/06-misc/half-plane-intersection/), [부분집합 제타 변환과 SOS DP](lv4-expert/06-misc/subset-zeta-transform/)
+
+**07-geometry**
+- [x] [볼록 다각형의 민코프스키 합](lv4-expert/07-geometry/minkowski-sum/)
 
 ## Lv5 · 마스터 (Ruby)
 
@@ -747,6 +768,18 @@ flowchart LR
 - 두 비트 마스크 00, 01, 10, 11의 빈도가 차례로 1, 2, 3, 4일 때, 각 마스크가 포함하는 부분마스크들의 빈도 합은 1, 3, 4, 10입니다. 첫 비트를 처리한 직후의 네 값을 적어 보세요. 변환이 끝난 뒤에는 비트 단계를 거꾸로 밟으며 덧셈을 뺄셈으로 바꿔 원래 빈도를 복원할 수 있습니다. [부분집합 제타 변환과 SOS DP](lv4-expert/06-misc/subset-zeta-transform/)
 - `ababa`에서 서로 다른 회문은 `a, b, aba, bab, ababa`입니다. 겹친 등장까지 세면 `aba`가 두 번 나와 길이와 빈도의 곱이 6입니다. 각 위치에서 끝나는 가장 긴 회문에 먼저 한 표씩 줘 보세요. 문자열을 다 읽은 뒤 긴 회문부터 접미 링크로 표를 전달하면 각 회문의 등장 횟수가 됩니다. [회문 트리](lv4-expert/05-strings/palindromic-tree/)
 
+### 조건을 바꿔 다시 풀기
+
+같은 회의 목록도 목표가 바뀌면 선택이 달라집니다. 0~2시, 2~4시, 0~4시 회의의 가치가 각각 4, 4, 9라고 해 보세요. 개수로는 짧은 회의 두 개가 최적이고 가치로는 긴 회의 하나가 최적입니다. 끝나는 시각순으로 정렬한 뒤, 각 회의를 건너뛴 경우와 선택한 경우의 누적 가치를 표에 나란히 적어 보세요. [가중 구간 스케줄링](lv2-intermediate/09-problem-construction/weighted-interval-scheduling/)
+
+| 이미 익힌 풀이 | 조건을 바꿔 풀어 볼 질문 | 이어 읽을 단원 |
+|---|---|---|
+| 직사각형의 합을 구하는 2차원 누적 합 | 큰 직사각형을 여러 번 칠하고 마지막 상태만 읽는다면, 한 번 칠할 때 어느 네 모서리에 변화량을 써야 할까? | [2차원 차분 배열](lv1-elementary/04-range-techniques/two-dimensional-difference-array/) |
+| 양끝을 하나씩 줄이는 구간 DP | 남은 카드가 8, 15, 3, 7일 때 8과 7 중 어느 쪽을 먼저 가져가야 최선인가? 상대 차례로 바뀌면 점수 차의 기준은 어떻게 되는가? | [두 사람의 최선 전략과 게임 DP](lv2-intermediate/04-dynamic-programming/game-dp/) |
+| 슬라이딩 윈도우 최댓값 | 점수가 모두 음수이고 적어도 한 칸을 밟아야 할 때, 새로 시작하는 선택과 전체 정답의 초깃값을 어떻게 구분할까? | [단조 덱 DP](lv3-advanced/07-dp-advanced/monotone-deque-dp/) |
+| 디닉의 최대 유량 | 공급량이 3인 A에서 수요량이 3인 B로 보내야 한다. A→B 간선의 허용 범위가 1~4라면 하한을 먼저 배정한 뒤 얼마를 더 보내야 할까? | [하한과 상한이 있는 순환 유량](lv4-expert/04-flow-matching/bounded-circulation/) |
+| 볼록 껍질과 외적 | 단위 정사각형 두 개에서 점을 하나씩 골라 더해 보자. 같은 방향의 두 변을 더한 결과는 두 사각형의 꼭짓점 쌍 16개를 모두 더해 얻은 볼록 껍질과 어떻게 대응하는가? | [볼록 다각형의 민코프스키 합](lv4-expert/07-geometry/minkowski-sum/) |
+
 ### 독학 경로와 평가
 
 1. 각 레벨의 첫 페이지에서 선수 개념을 확인하고, 장 끝의 백준 문제를 풉니다. 예제와 결과가 다르면 직접 만든 가장 작은 입력으로 돌아가 상태를 한 단계씩 대조합니다.
@@ -777,6 +810,7 @@ flowchart LR
 7. **Phase 6 · 선수 개념 보완과 종합 복습** — 새 단원 여덟 개, Lv0~5 종합 복습, 분야별 심화 경로와 기출 종합 평가를 반영했습니다.
 8. **Phase 7 · 모델링과 자료구조 응용** — 수식 파싱과 상태 설계에서 출발해 수치 탐색, 트리 질의, 평면 스위핑, XOR 선형 기저까지 연결했습니다.
 9. **Phase 8 · 격자·순위 복원·상위권 응용** — 격자 구현에서 가중 경로와 집합 병합까지 연결하고, Lv4에 마스크 변환과 회문별 빈도 집계를 추가했습니다.
+10. **Phase 9 · 조건을 바꿔 다시 풀기** — 일정 선택, 직사각형 갱신, 게임·단조 덱 DP, 하한 유량, 볼록 다각형의 합을 여섯 단원으로 추가했습니다.
 
 ## 알려진 이슈 (기존 코드)
 
@@ -790,6 +824,7 @@ flowchart LR
 
 ## 검증과 보강 이력
 
+- 조건을 바꿔 푸는 여섯 단원을 더해 171개 단원과 백준 추천 671건(서로 다른 문제 562개)을 수록했습니다. 새 단원의 추천 20건을 백준 원문과 대조했습니다. 대표 구현 6개에 공식 예제 입력 12개를 전달해 검산했고, 여러 유량 배치가 가능한 20135번은 간선별 한도와 각 정점의 수급을 확인했습니다. [여섯 단원의 학습 경로](#조건을-바꿔-다시-풀기)
 - 격자·순위 복원·상위권 응용 8개 단원을 보강해 총 165개 단원과 백준 연습 추천 651건(서로 다른 문제 546개)을 수록했습니다. 새 단원에서 다루는 28문제의 번호·제목을 백준 원문과 대조하고, 대표 구현 8개는 공식 예제 입력 18개를 표준 입력으로 전달해 예상 출력과 대조했습니다. [새 단원의 학습 경로](#시뮬레이션에서-상위권-문제까지)
 - 모델링과 자료구조 응용을 보강한 시점에는 총 157개 단원, 백준 추천 623건(서로 다른 문제 522개)이 되었습니다. 새 단원의 연습문제 27개는 번호와 제목을 백준 원문과 대조했습니다. 각 단원의 대표 구현을 표준 입출력으로 실행해 공식 예제 20개를 검산했습니다. 구성 문제는 출력 조건, 실수 문제는 원문이 허용하는 오차로 판정했습니다. [응용 단원 학습 순서](#문제-모델링과-자료구조-응용)
 - 이번 확장 직전의 1판에는 149개 단원과 백준 추천 596건(서로 다른 문제 497개)을 수록했습니다. 새 8개 단원의 참고 구현으로 백준 공식 예제 13개를 로컬에서 실행해 출력을 대조했습니다. [단원별 학습 목표](#1판-학습-목표)

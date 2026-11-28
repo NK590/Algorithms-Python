@@ -45,6 +45,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 변수의 참/거짓 제약 (`A 이거나 B`) | [2-SAT](../lv3-advanced/03-graph-advanced/two-sat/) |
 | 없애면 그래프가 끊기는 정점/간선 | [단절점과 단절선](../lv3-advanced/03-graph-advanced/articulation-and-bridges/) |
 | 네트워크의 최대 유량, 최소 컷 | [디닉](../lv3-advanced/03-graph-advanced/dinic/) |
+| 통로마다 반드시 흘려야 하는 최소량과 용량이 있고, 정점마다 수급이 맞도록 각 통로의 유량을 정한다 | [하한과 상한이 있는 순환 유량](../lv4-expert/04-flow-matching/bounded-circulation/) |
 | 비용이 있는 유량 / 비용이 있는 배정 | [최소 비용 최대 유량](../lv4-expert/04-flow-matching/min-cost-max-flow/), [헝가리안](../lv4-expert/04-flow-matching/hungarian-algorithm/) |
 | 이분 그래프의 최대 짝짓기 | [이분 매칭](../lv3-advanced/03-graph-advanced/bipartite-matching/) |
 | 이분이 아닌 그래프의 최대 짝짓기 | [블로섬](../lv5-master/02-matching-matroid/blossom/) |
@@ -71,6 +72,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 문제의 신호 | 후보 |
 |---|---|
 | 구간 합을 여러 번 묻는다 (값이 바뀌지 않는다) | [누적 합](../lv1-elementary/04-range-techniques/prefix-sum/), [2차원 누적 합](../lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/) |
+| 직사각형마다 일정한 값을 더하고, 갱신이 끝난 뒤 각 칸의 값이나 특정 횟수만큼 덮인 넓이를 묻는다 | [2차원 차분 배열](../lv1-elementary/04-range-techniques/two-dimensional-difference-array/) |
 | 구간 합/최솟값을 묻고 값도 계속 바뀐다 | [세그먼트 트리](../lv3-advanced/01-range-query-structures/segment-tree/), [펜윅 트리](../lv3-advanced/01-range-query-structures/fenwick-tree/) |
 | 구간 전체에 같은 값을 더하거나 바꾼다 | [느리게 갱신되는 세그먼트 트리](../lv3-advanced/01-range-query-structures/lazy-propagation/) |
 | 값이 바뀌지 않는 배열의 구간 최솟값 | [희소 배열](../lv3-advanced/01-range-query-structures/sparse-table/) |
@@ -85,6 +87,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 가장 큰/작은 값을 반복해서 꺼낸다 | [우선순위 큐](../lv1-elementary/01-data-structures/priority-queue/) |
 | 존재 여부·개수를 빠르게 확인 | [해시 테이블](../lv1-elementary/01-data-structures/hash-table/) |
 | 연속 부분 배열에 조건이 있다 | [투 포인터](../lv1-elementary/04-range-techniques/two-pointers/), [슬라이딩 윈도우](../lv2-intermediate/08-search-techniques/sliding-window/) |
+| 각 위치의 DP 값이 최근 D개 상태의 최댓값 또는 최솟값으로 정해진다 | [단조 덱 DP](../lv3-advanced/07-dp-advanced/monotone-deque-dp/) |
 | 이벤트를 좌표 순서대로 훑는다 (구간 겹침, 선분) | [스위핑](../lv2-intermediate/08-search-techniques/sweeping/) |
 
 ### 최적화 패러다임 / DP
@@ -94,10 +97,12 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 같은 부분 문제가 반복되고, 최댓값/최솟값/경우의 수를 묻는다 | [다이나믹 프로그래밍](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [배낭 문제](../lv2-intermediate/04-dynamic-programming/knapsack/) |
 | 매 순간 가장 좋아 보이는 선택이 전체 최적이 된다 (증명 필요) | [그리디](../lv1-elementary/07-algorithm-paradigms/greedy/) |
 | 한 작업에 하루가 걸린다. 마감 안에 끝낸 작업의 보상 합을 최대로 만들고 싶다 | [마감시간과 보상 최적화](../lv2-intermediate/09-problem-construction/deadline-scheduling/) |
+| 시작과 끝이 고정된 일정마다 보상이 다르고, 겹치지 않게 골라 보상 합을 최대화한다 | [가중 구간 스케줄링](../lv2-intermediate/09-problem-construction/weighted-interval-scheduling/) |
 | 조건을 만족하는 문자열·순열 중 하나를 출력하고, 불가능하면 그 사실을 판정한다 | [구성 알고리즘](../lv2-intermediate/09-problem-construction/constructive-algorithms/) |
 | 사전순 K번째 답을 묻고, 접두사를 고정했을 때 남은 답의 수를 계산할 수 있다 | [사전순 K번째 답 복원](../lv2-intermediate/04-dynamic-programming/lexicographic-unranking/) |
 | 수열의 증가하는 부분, 두 문자열의 공통 부분 | [LIS](../lv2-intermediate/04-dynamic-programming/lis/), [LCS](../lv2-intermediate/04-dynamic-programming/lcs/) |
 | 구간을 합치며 최적을 구한다 | [구간 DP](../lv2-intermediate/04-dynamic-programming/interval-dp/) |
+| 두 사람이 번갈아 양 끝에서 하나를 가져가고 각자 최선을 다했을 때의 점수를 묻는다 | [게임 DP](../lv2-intermediate/04-dynamic-programming/game-dp/) |
 | 집합의 상태를 외판원처럼 방문 | [비트마스크 DP](../lv2-intermediate/04-dynamic-programming/bitmask-dp/) |
 | 모든 마스크에서 각각 그 부분마스크 또는 상위 마스크 전체의 빈도 합이 필요하다 | [부분집합 제타 변환과 SOS DP](../lv4-expert/06-misc/subset-zeta-transform/) |
 | 좁고 긴 격자를 차례로 채우며, 이미 채운 쪽에서 경계를 넘어온 타일만 기억하면 된다 | [프로필 DP](../lv3-advanced/07-dp-advanced/profile-dp/) |
@@ -153,6 +158,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 평면에서 가장 가까운 두 입력 점 사이의 거리를 구한다 | [최근접 점 쌍](../lv3-advanced/04-geometry/closest-pair/) |
 | 축에 평행한 직사각형이 많이 겹칠 때, 한 번이라도 덮인 부분의 전체 넓이를 구한다 | [직사각형 합집합 스위핑](../lv3-advanced/04-geometry/rectangle-union-sweep/) |
 | 점들을 모두 감싸는 가장 작은 볼록 다각형 | [볼록 껍질](../lv3-advanced/04-geometry/convex-hull/) |
+| 두 볼록 도형에서 점을 하나씩 골라 더했을 때 만들 수 있는 도형의 경계를 구한다 | [볼록 다각형의 민코프스키 합](../lv4-expert/07-geometry/minkowski-sum/) |
 | 반평면들의 공통 영역, 2차원 선형 계획 | [반평면 교집합](../lv4-expert/06-misc/half-plane-intersection/) |
 
 ## 풀리지 않을 때

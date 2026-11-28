@@ -89,6 +89,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [행렬 거듭제곱 (Matrix Exponentiation)](07-dp-advanced/matrix-exponentiation/) | `done` | O(k³ log n) | [fast-exponentiation](../lv2-intermediate/05-divide-and-conquer/fast-exponentiation/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) |
 | [프로필 DP (Profile DP)](07-dp-advanced/profile-dp/) | `done` | O(HW × 2^W), W는 짧은 변 | [bitmask-dp](../lv2-intermediate/04-dynamic-programming/bitmask-dp/) |
 | [크누스 최적화 (Knuth Optimization)](07-dp-advanced/knuth-optimization/) | `done` | O(n²) | [interval-dp](../lv2-intermediate/04-dynamic-programming/interval-dp/), [prefix-sum](../lv1-elementary/04-range-techniques/prefix-sum/) |
+| [단조 덱으로 DP 최적화 (Monotone Deque DP)](07-dp-advanced/monotone-deque-dp/) | `done` | O(N) | [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [sliding-window](../lv2-intermediate/08-search-techniques/sliding-window/) |
 <!-- INDEX:END -->
 
 ## 다음 단계로 가기 전에

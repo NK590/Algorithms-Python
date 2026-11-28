@@ -23,6 +23,8 @@ summary: 트리 분해, 영속·고급 자료구조, FFT, 정수론 심화 등 �
 | 정적 수열의 구간 순위 | [좌표 압축](../lv2-intermediate/08-search-techniques/coordinate-compression/)과 [누적합](../lv1-elementary/04-range-techniques/prefix-sum/) → [웨이블릿 트리](03-advanced-data-structures/wavelet-tree/) | 7469번의 양 끝 포함 구간과 1부터 센 순위를 구현의 반열린 구간·0부터 센 순위로 옮겨 작은 구간을 정렬한 값과 비교한다. [연습문제](03-advanced-data-structures/wavelet-tree/problems.md) |
 | 여러 수의 부분집합 XOR 최댓값 | [비트 연산](../lv1-elementary/09-bit-manipulation/bitwise-operators/) → [XOR 선형 기저](03-advanced-data-structures/xor-basis/) | 13709번은 선택할 원소 수가 자유롭다. 작은 배열의 부분집합 XOR를 모두 구해 가장 높은 비트부터 기저를 조합한 결과와 대조한다. [연습문제](03-advanced-data-structures/xor-basis/problems.md) |
 | 사람과 일의 비용 있는 배정 | [이분 매칭](../lv3-advanced/03-graph-advanced/bipartite-matching/)과 [디닉](../lv3-advanced/03-graph-advanced/dinic/) → [최소 비용 최대 유량](04-flow-matching/min-cost-max-flow/) → [헝가리안](04-flow-matching/hungarian-algorithm/) | 14216번은 비용 행렬의 한 행·한 열을 한 번씩 선택한다. 11408번은 허용된 간선만 남긴 뒤 최대 배정 수와 그때의 최소 비용을 모두 출력한다. [연습문제](04-flow-matching/hungarian-algorithm/problems.md) |
+| 최소·최대 운송량과 공급·수요 맞추기 | [디닉](../lv3-advanced/03-graph-advanced/dinic/) → [하한과 상한이 있는 순환 유량](04-flow-matching/bounded-circulation/) | 20135번은 입력 순서대로 통로별 유량을 복원해야 한다. 작은 예제에서는 각 간선의 범위와 정점별 순유출을 직접 확인한다. [연습문제](04-flow-matching/bounded-circulation/problems.md) |
+| 두 볼록 도형에서 점을 하나씩 골라 더한 도형의 경계 | [외적](../lv3-advanced/04-geometry/ccw/)과 [볼록 껍질](../lv3-advanced/04-geometry/convex-hull/) → [민코프스키 합](07-geometry/minkowski-sum/) | 2244번에서는 반시계 순서로 경계를 출력한다. 두 다각형에 같은 방향의 변이 있으면 두 변을 한꺼번에 처리해 중간점을 제외한다. [연습문제](07-geometry/minkowski-sum/problems.md) |
 | 합성곱과 정수론 | [빠른 거듭제곱](../lv2-intermediate/05-divide-and-conquer/fast-exponentiation/)과 [모듈러 역원](../lv2-intermediate/06-number-theory/modular-inverse/) → [FFT·NTT](01-number-theory/fft-ntt/). 큰 수의 인수분해는 [밀러–라빈](01-number-theory/miller-rabin/) → [폴라드 로](01-number-theory/pollard-rho/) | 1067번에서는 한 수열을 뒤집고 다른 수열을 두 번 이어 순환 이동과 계수 인덱스를 맞춘다. 4149번에서는 인수를 중복도만큼 오름차순으로 출력한다. [합성곱 연습](01-number-theory/fft-ntt/problems.md) · [인수분해 연습](01-number-theory/pollard-rho/problems.md) |
 | 부분 문자열의 수와 빈도 | [트라이](../lv2-intermediate/07-strings/trie/)와 [접미사 배열·LCP](../lv3-advanced/05-strings-advanced/suffix-array-lcp/) → [접미사 자동자](05-strings/suffix-automaton/) | 11479번에서는 각 상태가 새로 대표하는 길이 수를 더한다. 1605번에서는 등장 횟수를 접미 링크를 따라 전파한 뒤 두 번 이상 나타난 상태의 최대 길이를 찾는다. [연습문제](05-strings/suffix-automaton/problems.md) |
 | 모든 마스크의 부분집합 빈도 합 | [비트마스크 DP](../lv2-intermediate/04-dynamic-programming/bitmask-dp/) → [부분집합 제타 변환과 SOS DP](06-misc/subset-zeta-transform/) | 18719번은 이항 계수의 홀짝을 이진수의 포함 관계로 바꾼다. 입력값이 같아도 서로 다른 위치에서 뽑은 순서쌍은 따로 세어야 한다. [연습문제](06-misc/subset-zeta-transform/problems.md) |
@@ -68,6 +70,7 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 
 | 개념 | 상태 | 시간 복잡도 | 선행 개념 |
 |---|---|---|---|
+| [하한·상한과 수급이 있는 순환 유량 (Bounded Circulation)](04-flow-matching/bounded-circulation/) | `done` | O((V+2)²(E+V)) | [dinic](../lv3-advanced/03-graph-advanced/dinic/) |
 | [최소 비용 최대 유량 (Min-Cost Max-Flow, MCMF)](04-flow-matching/min-cost-max-flow/) | `done` | O(F · E log V) (F = 증가 경로 횟수 ≤ 총 유량), SPFA는 O(F · VE) 최악 | [dinic](../lv3-advanced/03-graph-advanced/dinic/), [bellman-ford](../lv2-intermediate/01-shortest-path/bellman-ford/), [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/), [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/) |
 | [헝가리안 알고리즘 (Hungarian Algorithm)](04-flow-matching/hungarian-algorithm/) | `done` | O(n² m) (n ≤ m, 행렬이 꽉 찬 경우), 정사각 O(n³) | [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/), [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/), [min-cost-max-flow](04-flow-matching/min-cost-max-flow/) |
 
@@ -87,6 +90,12 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [에일리언 트릭 (Aliens trick, WQS 이분 탐색)](06-misc/aliens-trick/) | `done` | O(T · log C) (T = 벌점이 있는 완화 문제를 한 번 푸는 시간, C = 벌점의 탐색 범위) | [parametric-search](../lv2-intermediate/08-search-techniques/parametric-search/), [convex-hull-trick](../lv3-advanced/07-dp-advanced/convex-hull-trick/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) |
 | [반평면 교집합 (Half-Plane Intersection)](06-misc/half-plane-intersection/) | `done` | O(n log n) (각도 정렬이 지배), 정렬된 입력이면 O(n) | [ccw](../lv3-advanced/04-geometry/ccw/), [convex-hull](../lv3-advanced/04-geometry/convex-hull/), [segment-intersection](../lv3-advanced/04-geometry/segment-intersection/) |
 | [Subset Zeta Transform (부분집합 제타 변환과 SOS DP)](06-misc/subset-zeta-transform/) | `done` | 변환·비트 합성곱 O(B·2^B), 빈도 집계 O(N) | [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/), [bitmask-dp](../lv2-intermediate/04-dynamic-programming/bitmask-dp/), [lucas-theorem](01-number-theory/lucas-theorem/) |
+
+### [볼록 기하 (Convex Geometry)](07-geometry/)
+
+| 개념 | 상태 | 시간 복잡도 | 선행 개념 |
+|---|---|---|---|
+| [민코프스키 합 (Minkowski Sum)](07-geometry/minkowski-sum/) | `done` | 볼록 경계가 주어졌을 때 O(n+m) | [ccw](../lv3-advanced/04-geometry/ccw/), [convex-hull](../lv3-advanced/04-geometry/convex-hull/) |
 <!-- INDEX:END -->
 
 전체 커리큘럼과 개념 사이의 선행 관계는 [ROADMAP](../ROADMAP.md)에서 볼 수 있습니다.

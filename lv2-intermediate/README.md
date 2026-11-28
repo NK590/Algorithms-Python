@@ -61,6 +61,7 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 | [Interval DP (구간 DP)](04-dynamic-programming/interval-dp/) | `done` | O(n³) | [dp-practice](../lv1-elementary/07-algorithm-paradigms/dp-practice/), [prefix-sum](../lv1-elementary/04-range-techniques/prefix-sum/) |
 | [Bitmask DP (비트마스크 DP)](04-dynamic-programming/bitmask-dp/) | `done` | O(2ⁿ·n²) | [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/), [dp-practice](../lv1-elementary/07-algorithm-paradigms/dp-practice/) |
 | [Lexicographic Unranking (사전순 K번째 답 복원)](04-dynamic-programming/lexicographic-unranking/) | `done` | 두 문자 O((A+1)(Z+1)), 이진수 O((N+1)(L+1)) | [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) |
+| [Game DP (두 사람이 최선으로 플레이하는 게임 DP)](04-dynamic-programming/game-dp/) | `done` | 카드 O(n²), 돌 O(NM) | [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [interval-dp](04-dynamic-programming/interval-dp/) |
 
 ### [분할 정복 (Divide and Conquer)](05-divide-and-conquer/)
 
@@ -104,6 +105,7 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 |---|---|---|---|
 | [구성 알고리즘 (Constructive Algorithms)](09-problem-construction/constructive-algorithms/) | `done` | 길이 n의 문자열 또는 순열 구성 O(n) | [brute-force](../lv0-basics/03-brute-force/brute-force/), [string-basics](../lv0-basics/01-data-structures/string-basics/) |
 | [Deadline Scheduling (마감일과 보상이 있는 작업 배정)](09-problem-construction/deadline-scheduling/) | `done` | 정렬과 힙 연산 O(n log n) | [greedy-patterns](../lv1-elementary/07-algorithm-paradigms/greedy-patterns/), [priority-queue](../lv1-elementary/01-data-structures/priority-queue/) |
+| [Weighted Interval Scheduling (가중 구간 스케줄링)](09-problem-construction/weighted-interval-scheduling/) | `done` | 정렬과 선행 구간 이분 탐색 O(n log n) | [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [lower-upper-bound](../lv1-elementary/03-binary-search/lower-upper-bound/), [greedy](../lv1-elementary/07-algorithm-paradigms/greedy/) |
 <!-- INDEX:END -->
 
 ## 다음 단계로 가기 전에

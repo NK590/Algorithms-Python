@@ -13,6 +13,7 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 | [행렬 거듭제곱](matrix-exponentiation/) | 선형 점화식의 `n`번째 항, `n`이 10¹⁸ | 변환 행렬 + 빠른 거듭제곱 | O(k³ log n) |
 | [프로필 DP](profile-dp/) | 길고 좁은 격자의 배치 수 | 앞으로 점유된 경계의 비트마스크 | O(HW × 2^W), W는 짧은 변 |
 | [크누스 최적화](knuth-optimization/) | 인접한 구간 병합의 세제곱 DP | 양 끝을 하나씩 줄인 두 구간의 최적 분할점 | O(n²) |
+| [단조 덱 DP](monotone-deque-dp/) | 제한 거리 안의 이전 상태를 매번 검사 | 만료된 위치와 더 늦게 생긴 후보에 밀리는 점수를 제거 | O(n) |
 
 ## 문제 신호로 고르기
 
@@ -25,6 +26,7 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 | "`n`번째 항 mod `P`"에서 `n ≤ 10¹⁸`, "길이 `L`의 경로/문자열 수" | [행렬 거듭제곱](matrix-exponentiation/) |
 | 작은 폭을 가진 격자를 인접한 타일로 채운다 | [프로필 DP](profile-dp/) |
 | 인접한 파일 두 묶음을 합치며 마지막 비용이 구간 합이다 | [크누스 최적화](knuth-optimization/) |
+| 최근 D칸의 이전 DP 값만 비교하며 새 상태의 점수가 뒤의 다른 후보를 대체할 수 있다 | [단조 덱 DP](monotone-deque-dp/) |
 | 위 중 둘이 겹침 (예: 층 + 곱 항) | 층마다 CHT, 또는 분할 정복 최적화 |
 
 ## 개념 사이의 관계
@@ -48,5 +50,6 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 5. [행렬 거듭제곱](matrix-exponentiation/): 단계 수가 큰 DP
 6. [프로필 DP](profile-dp/)에서 비트마스크로 격자의 경계를 표현합니다.
 7. [크누스 최적화](knuth-optimization/)에서 구간 DP의 분할점 후보를 좁힙니다.
+8. [단조 덱 DP](monotone-deque-dp/)는 Lv2 슬라이딩 윈도우를 마치면 독립적으로 읽을 수 있습니다. 징검다리 최대 점수와 연속 선택 제한의 최소 손실을 같은 덱 불변식으로 유도합니다.
 
 선행: [DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [비트마스크 DP](../../lv2-intermediate/04-dynamic-programming/bitmask-dp/), [구간 DP](../../lv2-intermediate/04-dynamic-programming/interval-dp/), [분할 정복](../../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/). 다음 레벨에서는 [Aliens 트릭](../../lv4-expert/06-misc/aliens-trick/)과 [키타마사](../../lv4-expert/06-misc/kitamasa/)를 다룹니다.

@@ -159,5 +159,6 @@ def nim_winning_move(piles):                       # XOR != 0 이면 (더미 번
 
 ## 9. 다음 단계
 
+- [게임 DP](../../../lv2-intermediate/04-dynamic-programming/game-dp/)에서 한 더미의 승패를 계산하고 상대를 패배 상태로 보내는 수를 복습할 수 있습니다.
 - 선행: [비트 연산](../../../lv1-elementary/09-bit-manipulation/bitwise-operators/), [DP 기초](../../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/)
 - 이어서: 이 단원의 다른 개념과는 독립입니다. 게임 이론의 심화(미제르 일반, 초현실수)는 다루지 않습니다.

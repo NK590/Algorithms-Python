@@ -59,6 +59,7 @@ summary: 기본 자료구조와 정렬·탐색, DFS/BFS, DP·그리디 입문을
 | [Prefix Sum (누적 합)](04-range-techniques/prefix-sum/) | `done` | 전처리 O(n), 구간 합 쿼리 O(1) | [array](../lv0-basics/01-data-structures/array/) |
 | [Two-dimensional Prefix Sum (2차원 누적 합)](04-range-techniques/two-dimensional-prefix-sum/) | `done` | 전처리 O(R×C), 쿼리 O(1) | [prefix-sum](04-range-techniques/prefix-sum/), [two-dimensional-array](../lv0-basics/01-data-structures/two-dimensional-array/) |
 | [Two Pointers (투 포인터)](04-range-techniques/two-pointers/) | `done` | O(n) | [array](../lv0-basics/01-data-structures/array/) |
+| [2차원 차분 배열 (Two-dimensional Difference Array)](04-range-techniques/two-dimensional-difference-array/) | `done` | 직사각형 Q개의 갱신과 H×W 격자 복원 O(Q+HW) | [prefix-sum](04-range-techniques/prefix-sum/), [two-dimensional-prefix-sum](04-range-techniques/two-dimensional-prefix-sum/) |
 
 ### [그래프 기초 (Graph Basics)](05-graph-basics/)
 

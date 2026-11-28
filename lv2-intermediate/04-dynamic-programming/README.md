@@ -9,6 +9,7 @@
 | [배낭 문제](knapsack/) | `dp[i][무게]` (물건, 한도) | 담는다 / 안 담는다 | O(NK) |
 | [LIS](lis/) | `tails[길이]` (같은 길이의 최소 끝값) | 이분 탐색으로 교체 | O(n log n) |
 | [LCS와 편집 거리](lcs/) | `dp[i][j]` (두 문자열의 접두사) | 마지막 글자가 같은가 | O(nm) |
+| [게임 DP](game-dp/) | 현재 차례가 확보하는 점수 차 | 고른 카드 값에서 상대가 확보할 차이를 뺀다. | O(n²) |
 | [구간 DP](interval-dp/) | `dp[l][r]` (구간) | 분할 위치 `k`, 양 끝 | O(n³) |
 | [비트마스크 DP](bitmask-dp/) | `dp[집합][마지막]` | 집합에 원소 하나 추가 | O(2ⁿ·n²) |
 | [사전순 K번째 답 복원](lexicographic-unranking/) | 남은 개수·예산별 완성 수 | 앞쪽 접두사 블록의 크기로 다음 글자 선택 | 두 문자 O((A+1)(Z+1)) |
@@ -23,6 +24,7 @@
 | 연속 구간을 합치거나 쪼갠다 | `(l, r)` | [구간 DP](interval-dp/) |
 | 모든 원소를 한 번씩 (n ≤ 20) | `(사용한 집합, 마지막 원소)` | [비트마스크 DP](bitmask-dp/) |
 | 제약을 만족하는 문자열 중 K번째 하나를 찾는다 | 남은 문자 수, 남은 1의 예산 | [사전순 K번째 답 복원](lexicographic-unranking/) |
+| 두 사람이 번갈아 양 끝 중 하나를 고른다 | 남은 구간과 현재 차례의 점수 차 | [게임 DP](game-dp/) |
 | 트리 위에서 서브트리를 합친다 | `(정점, 상태)` | [트리 DP](../03-trees/tree-dp/) |
 
 ## DP를 설계하는 순서
@@ -40,6 +42,7 @@
 2. [LIS](lis/) → [LCS](lcs/): 수열과 문자열
 3. [구간 DP](interval-dp/): 2차원 상태, 길이 순서
 4. [비트마스크 DP](bitmask-dp/): 집합이 상태
-5. [사전순 K번째 답 복원](lexicographic-unranking/)에서 각 선택으로 완성할 수 있는 답의 수를 실제 문자열 복원에 사용합니다.
+5. [게임 DP](game-dp/)에서 한 수를 두고 나면 누구 관점으로 남은 구간을 평가하는지 확인합니다.
+6. [사전순 K번째 답 복원](lexicographic-unranking/)에서 각 선택으로 완성할 수 있는 답의 수를 실제 문자열 복원에 사용합니다.
 
 선행: [Lv1 DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [DP 연습](../../lv1-elementary/07-algorithm-paradigms/dp-practice/). 이후 [자릿수 DP, 행렬 거듭제곱 등](../../lv3-advanced/07-dp-advanced/)으로 이어집니다.
