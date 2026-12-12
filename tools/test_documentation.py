@@ -108,3 +108,16 @@ def test_problem_guide_links_to_all_chapters():
               if link.startswith("../lv") }
     missing = [p.parent.name for p in ROOT.glob("lv*/*/*/README.md") if p.parent not in links]
     assert not missing, f"문제 신호 가이드에서 빠진 단원 {missing}"
+
+
+def test_worked_problems_are_runnable_and_listed():
+    folder = ROOT / "docs" / "worked"
+    index = (folder / "README.md").read_text()
+    pages = set(folder.glob("[0-9]*.md"))
+    assert len(pages) >= 50
+    assert pages == {folder / link for link in LINK_RE.findall(index)}
+    for page in pages:
+        body = page.read_text()
+        assert f"https://acmicpc.net/problem/{page.stem})" in body
+        assert EXAMPLE_RE.search(body)
+        assert re.findall(r"^## (\d+)\.", body, re.M) == list(map(str, range(1, 11)))
