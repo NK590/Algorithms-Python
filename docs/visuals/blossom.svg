@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1290">
+<title>블로섬 · 축약과 복원</title>
+<style>text{font:600 17px sans-serif;text-anchor:middle;fill:#163d50}</style>
+<g transform="translate(0 0)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">01</text>
+<text x="300" y="233" style="fill:white;font-size:15px">A에서 B로, 매칭을 따라 C로 간다. A–C가 꽃을 닫는다.</text>
+<line x1="108" y1="105" x2="253.71" y2="49.29" stroke="#7991a3" stroke-width="3"/>
+<line x1="108" y1="105" x2="253.14" y2="149.39" stroke="#7991a3" stroke-width="3"/>
+<line x1="278" y1="40" x2="278.00" y2="131.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="278" y1="157" x2="463.00" y2="157.00" stroke="#7991a3" stroke-width="3"/>
+<circle cx="108" cy="105" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="108" y="111" style="fill:white">A</text>
+<circle cx="278" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="278" y="46" style="fill:#14344b">B</text>
+<circle cx="278" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="278" y="163" style="fill:#14344b">C</text>
+<circle cx="489" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="489" y="163" style="fill:white">D</text>
+</g>
+<g transform="translate(0 258)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">02</text>
+<text x="300" y="233" style="fill:white;font-size:15px">기저 A를 가진 꽃 {A,B,C}를 하나로 묶는다.</text>
+<line x1="108" y1="105" x2="253.71" y2="49.29" stroke="#ea692c" stroke-width="6"/>
+<line x1="108" y1="105" x2="253.14" y2="149.39" stroke="#ea692c" stroke-width="6"/>
+<line x1="278" y1="40" x2="278.00" y2="131.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="278" y1="157" x2="463.00" y2="157.00" stroke="#7991a3" stroke-width="3"/>
+<circle cx="108" cy="105" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="108" y="111" style="fill:white">A</text>
+<circle cx="278" cy="40" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="278" y="46" style="fill:white">B</text>
+<circle cx="278" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="278" y="163" style="fill:white">C</text>
+<circle cx="489" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="489" y="163" style="fill:#14344b">D</text>
+</g>
+<g transform="translate(0 516)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">03</text>
+<text x="300" y="233" style="fill:white;font-size:15px">축약 그래프에서는 꽃과 D가 자유다. 출구는 C다.</text>
+<line x1="278" y1="157" x2="463.00" y2="157.00" stroke="#ea692c" stroke-width="6"/>
+<circle cx="278" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="278" y="163" style="fill:white">꽃</text>
+<circle cx="489" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="489" y="163" style="fill:white">D</text>
+</g>
+<g transform="translate(0 774)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">04</text>
+<text x="300" y="233" style="fill:white;font-size:15px">A–C–D는 미사용 간선이 연속이다. A–B–C–D로 펼친다.</text>
+<line x1="108" y1="105" x2="253.71" y2="49.29" stroke="#ea692c" stroke-width="6"/>
+<line x1="108" y1="105" x2="253.14" y2="149.39" stroke="#7991a3" stroke-width="3"/>
+<line x1="278" y1="40" x2="278.00" y2="131.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="278" y1="157" x2="463.00" y2="157.00" stroke="#ea692c" stroke-width="6"/>
+<circle cx="108" cy="105" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="108" y="111" style="fill:white">A</text>
+<circle cx="278" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="278" y="46" style="fill:#14344b">B</text>
+<circle cx="278" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="278" y="163" style="fill:#14344b">C</text>
+<circle cx="489" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="489" y="163" style="fill:white">D</text>
+</g>
+<g transform="translate(0 1032)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">05</text>
+<text x="300" y="233" style="fill:white;font-size:15px">경로를 뒤집어 A–B와 C–D 두 쌍을 얻는다.</text>
+<line x1="108" y1="105" x2="253.71" y2="49.29" stroke="#ea692c" stroke-width="6"/>
+<line x1="108" y1="105" x2="253.14" y2="149.39" stroke="#7991a3" stroke-width="3"/>
+<line x1="278" y1="40" x2="278.00" y2="131.00" stroke="#7991a3" stroke-width="3"/>
+<line x1="278" y1="157" x2="463.00" y2="157.00" stroke="#ea692c" stroke-width="6"/>
+<circle cx="108" cy="105" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="108" y="111" style="fill:white">A</text>
+<circle cx="278" cy="40" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="278" y="46" style="fill:white">B</text>
+<circle cx="278" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="278" y="163" style="fill:white">C</text>
+<circle cx="489" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="489" y="163" style="fill:white">D</text>
+</g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1032">
+<title>BFS · 너비 우선 탐색</title>
+<style>text{font:600 17px sans-serif;text-anchor:middle;fill:#163d50}</style>
+<g transform="translate(0 0)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">01</text>
+<text x="300" y="233" style="fill:white;font-size:15px">큐 [A]에서 시작한다. A까지 거리는 0이다.</text>
+<line x1="300" y1="43" x2="203.49" y2="88.84" stroke="#7991a3" stroke-width="3"/>
+<line x1="300" y1="43" x2="396.51" y2="88.84" stroke="#7991a3" stroke-width="3"/>
+<line x1="180" y1="100" x2="121.17" y2="141.91" stroke="#7991a3" stroke-width="3"/>
+<line x1="180" y1="100" x2="229.84" y2="140.58" stroke="#7991a3" stroke-width="3"/>
+<circle cx="300" cy="43" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="49" style="fill:white">A</text>
+<circle cx="180" cy="100" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="180" y="106" style="fill:#14344b">B</text>
+<circle cx="420" cy="100" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="420" y="106" style="fill:#14344b">C</text>
+<circle cx="100" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="100" y="163" style="fill:#14344b">D</text>
+<circle cx="250" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="250" y="163" style="fill:#14344b">E</text>
+</g>
+<g transform="translate(0 258)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">02</text>
+<text x="300" y="233" style="fill:white;font-size:15px">A를 꺼내고 거리 1인 B와 C를 넣는다. 큐 [B, C]</text>
+<line x1="300" y1="43" x2="203.49" y2="88.84" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="43" x2="396.51" y2="88.84" stroke="#ea692c" stroke-width="6"/>
+<line x1="180" y1="100" x2="121.17" y2="141.91" stroke="#7991a3" stroke-width="3"/>
+<line x1="180" y1="100" x2="229.84" y2="140.58" stroke="#7991a3" stroke-width="3"/>
+<circle cx="300" cy="43" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="49" style="fill:white">A</text>
+<circle cx="180" cy="100" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="180" y="106" style="fill:white">B</text>
+<circle cx="420" cy="100" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="420" y="106" style="fill:white">C</text>
+<circle cx="100" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="100" y="163" style="fill:#14344b">D</text>
+<circle cx="250" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="250" y="163" style="fill:#14344b">E</text>
+</g>
+<g transform="translate(0 516)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">03</text>
+<text x="300" y="233" style="fill:white;font-size:15px">B를 꺼내 D와 E를 넣는다. 큐 [C, D, E]</text>
+<line x1="300" y1="43" x2="203.49" y2="88.84" stroke="#7991a3" stroke-width="3"/>
+<line x1="300" y1="43" x2="396.51" y2="88.84" stroke="#7991a3" stroke-width="3"/>
+<line x1="180" y1="100" x2="121.17" y2="141.91" stroke="#ea692c" stroke-width="6"/>
+<line x1="180" y1="100" x2="229.84" y2="140.58" stroke="#ea692c" stroke-width="6"/>
+<circle cx="300" cy="43" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="49" style="fill:white">A</text>
+<circle cx="180" cy="100" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="180" y="106" style="fill:white">B</text>
+<circle cx="420" cy="100" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="420" y="106" style="fill:white">C</text>
+<circle cx="100" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="100" y="163" style="fill:white">D</text>
+<circle cx="250" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="250" y="163" style="fill:white">E</text>
+</g>
+<g transform="translate(0 774)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">04</text>
+<text x="300" y="233" style="fill:white;font-size:15px">C, D, E를 차례로 꺼낸다. D와 E의 거리는 2다.</text>
+<line x1="300" y1="43" x2="203.49" y2="88.84" stroke="#7991a3" stroke-width="3"/>
+<line x1="300" y1="43" x2="396.51" y2="88.84" stroke="#7991a3" stroke-width="3"/>
+<line x1="180" y1="100" x2="121.17" y2="141.91" stroke="#7991a3" stroke-width="3"/>
+<line x1="180" y1="100" x2="229.84" y2="140.58" stroke="#7991a3" stroke-width="3"/>
+<circle cx="300" cy="43" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="49" style="fill:white">A</text>
+<circle cx="180" cy="100" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="180" y="106" style="fill:white">B</text>
+<circle cx="420" cy="100" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="420" y="106" style="fill:white">C</text>
+<circle cx="100" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="100" y="163" style="fill:white">D</text>
+<circle cx="250" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="250" y="163" style="fill:white">E</text>
+</g>
+</svg>

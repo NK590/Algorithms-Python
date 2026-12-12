@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1290">
+<title>링크 컷 트리 · access</title>
+<style>text{font:600 17px sans-serif;text-anchor:middle;fill:#163d50}</style>
+<g transform="translate(0 0)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">01</text>
+<text x="300" y="233" style="fill:white;font-size:15px">처음에는 R–P–X가 한 선호 경로다. V는 따로 있다.</text>
+<line x1="300" y1="34" x2="300.00" y2="71.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="183.58" y2="151.05" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="416.42" y2="151.05" stroke="#7991a3" stroke-width="3"/>
+<circle cx="300" cy="34" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="40" style="fill:#14344b">R</text>
+<circle cx="300" cy="97" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="103" style="fill:#14344b">P</text>
+<circle cx="160" cy="162" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="160" y="168" style="fill:white">X</text>
+<circle cx="440" cy="162" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="440" y="168" style="fill:#14344b">V</text>
+</g>
+<g transform="translate(0 258)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">02</text>
+<text x="300" y="233" style="fill:white;font-size:15px">V를 splay하고 위로 올라갈 조각으로 기억한다.</text>
+<line x1="300" y1="34" x2="300.00" y2="71.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="183.58" y2="151.05" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="416.42" y2="151.05" stroke="#7991a3" stroke-width="3"/>
+<circle cx="300" cy="34" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="40" style="fill:#14344b">R</text>
+<circle cx="300" cy="97" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="103" style="fill:#14344b">P</text>
+<circle cx="160" cy="162" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="160" y="168" style="fill:#14344b">X</text>
+<circle cx="440" cy="162" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="440" y="168" style="fill:white">V</text>
+</g>
+<g transform="translate(0 516)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">03</text>
+<text x="300" y="233" style="fill:white;font-size:15px">P를 splay한 뒤 기존 오른쪽 자식 X를 분리한다.</text>
+<line x1="300" y1="34" x2="300.00" y2="71.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="183.58" y2="151.05" stroke="#7991a3" stroke-width="3"/>
+<line x1="300" y1="97" x2="416.42" y2="151.05" stroke="#7991a3" stroke-width="3"/>
+<circle cx="300" cy="34" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="40" style="fill:#14344b">R</text>
+<circle cx="300" cy="97" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="103" style="fill:white">P</text>
+<circle cx="160" cy="162" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="160" y="168" style="fill:#14344b">X</text>
+<circle cx="440" cy="162" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="440" y="168" style="fill:#14344b">V</text>
+</g>
+<g transform="translate(0 774)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">04</text>
+<text x="300" y="233" style="fill:white;font-size:15px">V 조각을 오른쪽에 붙이고 P의 집계를 갱신한다.</text>
+<line x1="300" y1="34" x2="300.00" y2="71.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="183.58" y2="151.05" stroke="#7991a3" stroke-width="3"/>
+<line x1="300" y1="97" x2="416.42" y2="151.05" stroke="#ea692c" stroke-width="6"/>
+<circle cx="300" cy="34" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="40" style="fill:#14344b">R</text>
+<circle cx="300" cy="97" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="103" style="fill:white">P</text>
+<circle cx="160" cy="162" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="160" y="168" style="fill:#14344b">X</text>
+<circle cx="440" cy="162" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="440" y="168" style="fill:white">V</text>
+</g>
+<g transform="translate(0 1032)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">05</text>
+<text x="300" y="233" style="fill:white;font-size:15px">V를 다시 splay한다. 중위 순서는 R, P, V다.</text>
+<line x1="300" y1="34" x2="300.00" y2="71.00" stroke="#ea692c" stroke-width="6"/>
+<line x1="300" y1="97" x2="183.58" y2="151.05" stroke="#7991a3" stroke-width="3"/>
+<line x1="300" y1="97" x2="416.42" y2="151.05" stroke="#ea692c" stroke-width="6"/>
+<circle cx="300" cy="34" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="40" style="fill:white">R</text>
+<circle cx="300" cy="97" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="103" style="fill:white">P</text>
+<circle cx="160" cy="162" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="160" y="168" style="fill:#14344b">X</text>
+<circle cx="440" cy="162" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="440" y="168" style="fill:white">V</text>
+</g>
+</svg>

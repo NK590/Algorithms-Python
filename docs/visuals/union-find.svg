@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1032">
+<title>DSU · 경로 압축</title>
+<style>text{font:600 17px sans-serif;text-anchor:middle;fill:#163d50}</style>
+<g transform="translate(0 0)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">01</text>
+<text x="300" y="233" style="fill:white;font-size:15px">3의 부모 2부터 루트를 찾는다.</text>
+<line x1="510" y1="110" x2="402.89" y2="52.33" stroke="#7991a3" stroke-width="3"/>
+<path d="M402.89,52.33 l8.13,12.33 l6.64,-12.33 Z" fill="#7991a3"/>
+<line x1="380" y1="40" x2="256.00" y2="40.00" stroke="#7991a3" stroke-width="3"/>
+<path d="M256.00,40.00 l13.00,7.00 l-0.00,-14.00 Z" fill="#7991a3"/>
+<line x1="230" y1="40" x2="122.89" y2="97.67" stroke="#7991a3" stroke-width="3"/>
+<path d="M122.89,97.67 l14.76,0.00 l-6.64,-12.33 Z" fill="#7991a3"/>
+<circle cx="100" cy="110" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="100" y="116" style="fill:#14344b">0</text>
+<circle cx="230" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="230" y="46" style="fill:#14344b">1</text>
+<circle cx="380" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="380" y="46" style="fill:#14344b">2</text>
+<circle cx="510" cy="110" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="510" y="116" style="fill:white">3</text>
+</g>
+<g transform="translate(0 258)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">02</text>
+<text x="300" y="233" style="fill:white;font-size:15px">세 간선을 거쳐 대표 0에 도달한다.</text>
+<line x1="510" y1="110" x2="402.89" y2="52.33" stroke="#ea692c" stroke-width="6"/>
+<path d="M402.89,52.33 l8.13,12.33 l6.64,-12.33 Z" fill="#ea692c"/>
+<line x1="380" y1="40" x2="256.00" y2="40.00" stroke="#ea692c" stroke-width="6"/>
+<path d="M256.00,40.00 l13.00,7.00 l-0.00,-14.00 Z" fill="#ea692c"/>
+<line x1="230" y1="40" x2="122.89" y2="97.67" stroke="#ea692c" stroke-width="6"/>
+<path d="M122.89,97.67 l14.76,0.00 l-6.64,-12.33 Z" fill="#ea692c"/>
+<circle cx="100" cy="110" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="100" y="116" style="fill:white">0</text>
+<circle cx="230" cy="40" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="230" y="46" style="fill:white">1</text>
+<circle cx="380" cy="40" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="380" y="46" style="fill:white">2</text>
+<circle cx="510" cy="110" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="510" y="116" style="fill:white">3</text>
+</g>
+<g transform="translate(0 516)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">03</text>
+<text x="300" y="233" style="fill:white;font-size:15px">복귀하며 2가 바로 0을 가리키게 한다.</text>
+<line x1="510" y1="110" x2="402.89" y2="52.33" stroke="#7991a3" stroke-width="3"/>
+<path d="M402.89,52.33 l8.13,12.33 l6.64,-12.33 Z" fill="#7991a3"/>
+<line x1="380" y1="40" x2="125.22" y2="103.69" stroke="#ea692c" stroke-width="6"/>
+<path d="M125.22,103.69 l14.31,3.64 l-3.40,-13.58 Z" fill="#ea692c"/>
+<line x1="230" y1="40" x2="122.89" y2="97.67" stroke="#7991a3" stroke-width="3"/>
+<path d="M122.89,97.67 l14.76,0.00 l-6.64,-12.33 Z" fill="#7991a3"/>
+<circle cx="100" cy="110" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="100" y="116" style="fill:white">0</text>
+<circle cx="230" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="230" y="46" style="fill:#14344b">1</text>
+<circle cx="380" cy="40" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="380" y="46" style="fill:white">2</text>
+<circle cx="510" cy="110" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="510" y="116" style="fill:#14344b">3</text>
+</g>
+<g transform="translate(0 774)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">04</text>
+<text x="300" y="233" style="fill:white;font-size:15px">3도 0을 가리킨다. 다음 호출은 한 간선만 지난다.</text>
+<line x1="510" y1="110" x2="126.00" y2="110.00" stroke="#ea692c" stroke-width="6"/>
+<path d="M126.00,110.00 l13.00,7.00 l-0.00,-14.00 Z" fill="#ea692c"/>
+<line x1="380" y1="40" x2="125.22" y2="103.69" stroke="#7991a3" stroke-width="3"/>
+<path d="M125.22,103.69 l14.31,3.64 l-3.40,-13.58 Z" fill="#7991a3"/>
+<line x1="230" y1="40" x2="122.89" y2="97.67" stroke="#7991a3" stroke-width="3"/>
+<path d="M122.89,97.67 l14.76,0.00 l-6.64,-12.33 Z" fill="#7991a3"/>
+<circle cx="100" cy="110" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="100" y="116" style="fill:white">0</text>
+<circle cx="230" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="230" y="46" style="fill:#14344b">1</text>
+<circle cx="380" cy="40" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="380" y="46" style="fill:#14344b">2</text>
+<circle cx="510" cy="110" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="510" y="116" style="fill:white">3</text>
+</g>
+</svg>

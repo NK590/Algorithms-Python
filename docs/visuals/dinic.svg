@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1032">
+<title>잔여 그래프 · 경로 취소</title>
+<style>text{font:600 17px sans-serif;text-anchor:middle;fill:#163d50}</style>
+<g transform="translate(0 0)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">01</text>
+<text x="300" y="233" style="fill:white;font-size:15px">먼저 S→A→B→T로 1을 보낸다고 하자.</text>
+<line x1="84" y1="96" x2="274.92" y2="43.85" stroke="#ea692c" stroke-width="6"/>
+<path d="M274.92,43.85 l-14.39,-3.33 l3.69,13.51 Z" fill="#ea692c"/>
+<line x1="84" y1="96" x2="274.98" y2="149.93" stroke="#7991a3" stroke-width="3"/>
+<path d="M274.98,149.93 l-10.61,-10.27 l-3.80,13.47 Z" fill="#7991a3"/>
+<line x1="300" y1="37" x2="300.00" y2="131.00" stroke="#ea692c" stroke-width="6"/>
+<path d="M300.00,131.00 l7.00,-13.00 l-14.00,0.00 Z" fill="#ea692c"/>
+<line x1="300" y1="37" x2="490.92" y2="89.15" stroke="#7991a3" stroke-width="3"/>
+<path d="M490.92,89.15 l-10.70,-10.18 l-3.69,13.51 Z" fill="#7991a3"/>
+<line x1="300" y1="157" x2="490.98" y2="103.07" stroke="#ea692c" stroke-width="6"/>
+<path d="M490.98,103.07 l-14.41,-3.20 l3.80,13.47 Z" fill="#ea692c"/>
+<circle cx="84" cy="96" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="84" y="102" style="fill:white">S</text>
+<circle cx="300" cy="37" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="43" style="fill:#14344b">A</text>
+<circle cx="300" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="163" style="fill:#14344b">B</text>
+<circle cx="516" cy="96" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="516" y="102" style="fill:white">T</text>
+</g>
+<g transform="translate(0 258)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">02</text>
+<text x="300" y="233" style="fill:white;font-size:15px">잔여 간선 B→A는 A→B의 흐름을 취소할 권리다.</text>
+<line x1="300" y1="37" x2="109.08" y2="89.15" stroke="#7991a3" stroke-width="3"/>
+<path d="M109.08,89.15 l14.39,3.33 l-3.69,-13.51 Z" fill="#7991a3"/>
+<line x1="84" y1="96" x2="274.98" y2="149.93" stroke="#7991a3" stroke-width="3"/>
+<path d="M274.98,149.93 l-10.61,-10.27 l-3.80,13.47 Z" fill="#7991a3"/>
+<line x1="300" y1="157" x2="300.00" y2="63.00" stroke="#ea692c" stroke-width="6"/>
+<path d="M300.00,63.00 l-7.00,13.00 l14.00,0.00 Z" fill="#ea692c"/>
+<line x1="300" y1="37" x2="490.92" y2="89.15" stroke="#7991a3" stroke-width="3"/>
+<path d="M490.92,89.15 l-10.70,-10.18 l-3.69,13.51 Z" fill="#7991a3"/>
+<line x1="516" y1="96" x2="325.02" y2="149.93" stroke="#7991a3" stroke-width="3"/>
+<path d="M325.02,149.93 l14.41,3.20 l-3.80,-13.47 Z" fill="#7991a3"/>
+<circle cx="84" cy="96" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="84" y="102" style="fill:#14344b">S</text>
+<circle cx="300" cy="37" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="43" style="fill:white">A</text>
+<circle cx="300" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="163" style="fill:white">B</text>
+<circle cx="516" cy="96" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="516" y="102" style="fill:#14344b">T</text>
+</g>
+<g transform="translate(0 516)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">03</text>
+<text x="300" y="233" style="fill:white;font-size:15px">잔여 경로 S→B→A→T에 1을 보낸다.</text>
+<line x1="300" y1="37" x2="109.08" y2="89.15" stroke="#7991a3" stroke-width="3"/>
+<path d="M109.08,89.15 l14.39,3.33 l-3.69,-13.51 Z" fill="#7991a3"/>
+<line x1="84" y1="96" x2="274.98" y2="149.93" stroke="#ea692c" stroke-width="6"/>
+<path d="M274.98,149.93 l-10.61,-10.27 l-3.80,13.47 Z" fill="#ea692c"/>
+<line x1="300" y1="157" x2="300.00" y2="63.00" stroke="#ea692c" stroke-width="6"/>
+<path d="M300.00,63.00 l-7.00,13.00 l14.00,0.00 Z" fill="#ea692c"/>
+<line x1="300" y1="37" x2="490.92" y2="89.15" stroke="#ea692c" stroke-width="6"/>
+<path d="M490.92,89.15 l-10.70,-10.18 l-3.69,13.51 Z" fill="#ea692c"/>
+<line x1="516" y1="96" x2="325.02" y2="149.93" stroke="#7991a3" stroke-width="3"/>
+<path d="M325.02,149.93 l14.41,3.20 l-3.80,-13.47 Z" fill="#7991a3"/>
+<circle cx="84" cy="96" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="84" y="102" style="fill:white">S</text>
+<circle cx="300" cy="37" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="43" style="fill:white">A</text>
+<circle cx="300" cy="157" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="300" y="163" style="fill:white">B</text>
+<circle cx="516" cy="96" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="516" y="102" style="fill:white">T</text>
+</g>
+<g transform="translate(0 774)">
+<rect width="600" height="258" fill="#f3f7fa"/>
+<rect y="196" width="600" height="62" fill="#14344b"/>
+<text x="32" y="33">04</text>
+<text x="300" y="233" style="fill:white;font-size:15px">원래 망의 유량이다. 가운데는 0이고 총량은 2다.</text>
+<line x1="84" y1="96" x2="274.92" y2="43.85" stroke="#ea692c" stroke-width="6"/>
+<path d="M274.92,43.85 l-14.39,-3.33 l3.69,13.51 Z" fill="#ea692c"/>
+<line x1="84" y1="96" x2="274.98" y2="149.93" stroke="#ea692c" stroke-width="6"/>
+<path d="M274.98,149.93 l-10.61,-10.27 l-3.80,13.47 Z" fill="#ea692c"/>
+<line x1="300" y1="37" x2="300.00" y2="131.00" stroke="#7991a3" stroke-width="3"/>
+<path d="M300.00,131.00 l7.00,-13.00 l-14.00,0.00 Z" fill="#7991a3"/>
+<line x1="300" y1="37" x2="490.92" y2="89.15" stroke="#ea692c" stroke-width="6"/>
+<path d="M490.92,89.15 l-10.70,-10.18 l-3.69,13.51 Z" fill="#ea692c"/>
+<line x1="300" y1="157" x2="490.98" y2="103.07" stroke="#ea692c" stroke-width="6"/>
+<path d="M490.98,103.07 l-14.41,-3.20 l3.80,13.47 Z" fill="#ea692c"/>
+<circle cx="84" cy="96" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="84" y="102" style="fill:white">S</text>
+<circle cx="300" cy="37" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="43" style="fill:#14344b">A</text>
+<circle cx="300" cy="157" r="24" stroke="#067770" stroke-width="2" fill="white"/>
+<text x="300" y="163" style="fill:#14344b">B</text>
+<circle cx="516" cy="96" r="24" stroke="#067770" stroke-width="2" fill="#067770"/>
+<text x="516" y="102" style="fill:white">T</text>
+</g>
+</svg>

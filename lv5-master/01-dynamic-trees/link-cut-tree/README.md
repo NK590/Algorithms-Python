@@ -10,6 +10,8 @@ status: done
 
 # 링크-컷 트리 (Link-Cut Tree)
 
+[단계별 그림](../../../docs/visuals/link-cut-tree.svg) · [이전·다음 버튼으로 따라가기](../../../docs/visuals/)
+
 > **한 줄 요약**: **간선이 추가·삭제되는 숲**에서 두 정점의 연결 여부, **경로의 합/최댓값**, 경로 갱신, LCA를 분할 상환 `O(log n)`에 답한다. 트리를 "선호 경로"들로 쪼개 각 경로를 [스플레이 트리](../../../lv4-expert/03-advanced-data-structures/splay-tree/) 하나로 들고, 핵심 연산 `access(x)`가 "루트에서 `x`까지"를 하나의 경로로 만든다. `make_root`로 루트를 마음대로 바꿔서 `link`/`cut`이 쉬워진다.
 
 ## 1. 언제 쓰나 (문제 신호)
