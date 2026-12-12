@@ -74,3 +74,29 @@ def test_every_completed_chapter_has_a_runnable_example():
         if re.search(r"^status: done$", text, re.M) and not EXAMPLE_RE.search(text):
             missing.append(str(path.relative_to(ROOT)))
     assert not missing, f"실행 예제가 없는 단원 {sorted(missing)}"
+
+
+def test_mock_contests_have_separate_problems_and_hidden_solutions():
+    text = (ROOT / "docs/mock-contests.md").read_text(encoding="utf-8")
+    tasks, review = text.split("## 종료 후 힌트와 해설")
+    sections = re.split(r"^## 제\d+회$", tasks, flags=re.M)[1:]
+    assert len(sections) == 5
+    seen = set()
+    for i, section in enumerate(sections, 1):
+        rows = re.findall(r"^\| ([A-E]) \| \[(\d+) [^\]]+\]\(([^)]+)\) \|$", section, re.M)
+        assert [letter for letter, _, _ in rows] == list("ABCDE")
+        for letter, number, link in rows:
+            assert link == f"https://acmicpc.net/problem/{number}"
+            assert number not in seen, f"모의 대회 중복 번호 {number}"
+            seen.add(number)
+            for kind in ("힌트", "해설"):
+                marker = f"<details>\n<summary>{i}{letter} · {number} · {kind}</summary>"
+                assert review.count(marker) == 1, marker
+                body, closing, _ = review.split(marker)[1].partition("</details>")
+                assert closing and "<details>" not in body and body.strip()
+
+    earlier = [ROOT / "docs/reference-guide.md", ROOT / "docs/contest-review.md",
+               *ROOT.glob("lv*/*/*/problems.md")]
+    for path in earlier:
+        ids = set(re.findall(r"acmicpc\.net/problem/(\d+)", path.read_text(encoding="utf-8")))
+        assert not seen & ids, f"{path.relative_to(ROOT)}: 모의 대회 문제 {sorted(seen & ids)}"
