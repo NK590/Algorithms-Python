@@ -111,6 +111,13 @@ assert list(s.read_pairs_until_eof(stream)) == [(1, 2), (3, 4)]
 
 ## 6. 자주 하는 실수
 
+<details>
+<summary>반례 실험 · 입력 끝의 개행이 없는 마지막 줄 "42"에 줄 끝 제거용 슬라이스 [:-1]을 쓰면?</summary>
+
+문자 2까지 사라져 4가 됩니다. 줄바꿈만 지우려면 rstrip에 개행 문자를 지정하고 정수 변환이라면 그대로 읽습니다.
+
+</details>
+
 - **줄바꿈 처리**: `readline()`은 `\n`을 포함합니다. 문자열을 읽을 때는 `.rstrip()`을 하세요. 숫자는 `int()`나 `split()`이 알아서 무시합니다.
 - **`input`과 `sys.stdin.readline` 섞어 쓰기**: 둘이 버퍼를 따로 쓰는 환경이 있어 일부 줄을 놓칠 수 있습니다. 한 가지로 통일하세요.
 - **빈 줄과 EOF**: `readline()`은 EOF에서 빈 문자열 `""`을 돌려줍니다. `int("")`는 에러이므로 EOF 문제는 `for line in sys.stdin`으로 읽으세요.

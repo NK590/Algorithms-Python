@@ -89,6 +89,13 @@ assert s.last_card(6) == 4
 
 ## 6. 자주 하는 실수
 
+<details>
+<summary>반례 실험 · 1, 2를 차례로 넣고 리스트 끝에서 꺼내면 FIFO가 될까?</summary>
+
+2가 먼저 나오므로 순서가 뒤집힙니다. 큐의 앞에서 1을 꺼내야 합니다. 파이썬에서는 deque의 popleft를 씁니다.
+
+</details>
+
 - **리스트의 `pop(0)`**: 느립니다. `deque.popleft()`를 쓰세요.
 - **빈 큐에서 꺼내기**: `IndexError`. BFS 반복문은 `while queue:`로 비었는지 먼저 확인합니다.
 - **원형 큐의 가득 참/빔 구분**: 머리와 꼬리 위치만 보면 구분이 안 됩니다. 크기(size)를 따로 두세요.

@@ -9,6 +9,90 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 3. 느리더라도 맞는 풀이(브루트 포스)를 먼저 떠올립니다. 나중에 최적화한 풀이를 검증하는 기준이 됩니다.
 4. 경계 조건을 확인합니다. N = 1, 빈 입력, 최댓값, 음수, 중복, 이미 정렬된 입력.
 
+## 조건을 바꿔 고르는 여섯 가지 연습
+
+먼저 링크의 문제를 읽고 **입력 조건 하나**, **유지해야 할 정보**, **틀리는 가장 작은 예**를 적습니다. 두 문제에 같은 풀이를 적용해도 되는지 판단한 뒤 각 해설을 여세요. 각 단원의 6절에도 직접 풀 수 있는 반례 실험이 있습니다.
+
+### 1. 가장 적게 이동하기
+
+[2178 미로 탐색](https://acmicpc.net/problem/2178) · [1261 알고스팟](https://acmicpc.net/problem/1261) · [1753 최단경로](https://acmicpc.net/problem/1753)
+
+<details>
+<summary>이동 횟수와 비용 중 무엇을 최소화하는가?</summary>
+
+- 모든 한 걸음의 가격이 같으면 [BFS](../lv1-elementary/05-graph-basics/bfs/)가 거리 순서로 방문합니다. 2178번에서 출발 칸도 센다는 점을 확인하세요.
+- 벽을 부술 때만 1을 지불한다면 무료 세 걸음이 유료 한 걸음보다 쌉니다. [0-1 BFS](../lv2-intermediate/01-shortest-path/zero-one-bfs/)에서 0은 덱 앞, 1은 뒤로 넣고 거리 개선을 허용합니다.
+- 임의의 음이 아닌 비용에서는 [다익스트라](../lv2-intermediate/01-shortest-path/dijkstra/)로 가장 작은 잠정 거리를 꺼냅니다. 음수 간선이 있다면 [벨만–포드](../lv2-intermediate/01-shortest-path/bellman-ford/)의 적용 조건과 비용을 살펴보세요.
+
+</details>
+
+### 2. 겹치지 않는 일정
+
+[1931 회의실 배정](https://acmicpc.net/problem/1931) · [19623 회의실 배정 4](https://acmicpc.net/problem/19623)
+
+<details>
+<summary>가장 먼저 끝나는 회의로 바꿔도 목표값이 유지되는가?</summary>
+
+회의 수만 세면 최적 일정의 첫 회의를 가장 빨리 끝나는 회의로 교환해도 뒤의 회의가 사라지지 않습니다. [그리디](../lv1-elementary/07-algorithm-paradigms/greedy/)의 근거입니다. 길이가 0일 수 있는 경우 종료 시각이 같으면 시작 시각도 오름차순으로 둡니다.
+
+참석자 수가 중요하면 [0,1), [1,2)에 각각 2명, [0,2)에 5명인 예에서 교환이 손해입니다. [가중 구간 선택 DP](../lv2-intermediate/09-problem-construction/weighted-interval-scheduling/)에서 이번 회의를 뺀 값과 마지막 호환 일정까지의 최적값에 이번 가치를 더한 값을 비교합니다.
+
+</details>
+
+### 3. 합이 정확히 K인 연속 구간
+
+[2003 수들의 합 2](https://acmicpc.net/problem/2003) · [2015 수들의 합 4](https://acmicpc.net/problem/2015)
+
+<details>
+<summary>오른쪽을 늘렸을 때 합이 항상 증가하는가?</summary>
+
+양수만 있으면 [투 포인터](../lv1-elementary/04-range-techniques/two-pointers/)에서 한쪽 끝을 되돌릴 필요가 없습니다. [3, −2]에서는 목표가 1이라고 처음부터 3을 버리는 순간 합 1인 전체 구간을 놓칩니다.
+
+[누적 합](../lv1-elementary/04-range-techniques/prefix-sum/) P를 쓸 때는 각 오른쪽 끝 r에서 이전에 나온 P[r]−K의 **빈도**를 더합니다. 시작 전에 빈 누적 합 0을 한 번 등록하고 현재 P[r]은 조회 뒤에 넣습니다. K=0, 수열 [0,0]에서 길이 1 두 개와 길이 2 하나가 나오는지 확인하세요.
+
+</details>
+
+### 4. 점 갱신과 구간 조회
+
+[2042 구간 합 구하기](https://acmicpc.net/problem/2042) · [14438 수열과 쿼리 17](https://acmicpc.net/problem/14438)
+
+<details>
+<summary>접두 결과 두 개로 중간 구간을 복원할 수 있는가?</summary>
+
+합은 두 접두 합의 차이입니다. 대입을 새 값과 이전 값의 차이로 바꾸면 [펜윅 트리](../lv3-advanced/01-range-query-structures/fenwick-tree/)로 충분합니다. 하지만 [1,5]와 [1,9]의 접두 최솟값은 모두 1,1이어도 두 번째 칸의 값이 다릅니다.
+
+점 대입과 임의 구간 최솟값에는 [세그먼트 트리](../lv3-advanced/01-range-query-structures/segment-tree/)의 서로 겹치지 않는 조각을 씁니다. 최소값이 커지는 갱신까지 검산하세요. 두 방식 모두 이 조건에서 해당 연산을 로그 시간에 처리합니다.
+
+</details>
+
+### 5. 직선의 최솟값 또는 최댓값
+
+[13263 나무 자르기](https://acmicpc.net/problem/13263) · [12795 반평면 땅따먹기](https://acmicpc.net/problem/12795)
+
+<details>
+<summary>기울기와 질의 좌표의 순서가 각각 보장되는가?</summary>
+
+[CHT](../lv3-advanced/07-dp-advanced/convex-hull-trick/)에서 기울기가 단조이면 교점 순서를 유지할 수 있습니다. 질의까지 알맞은 방향으로 단조이면 최적 직선의 위치를 한쪽으로만 움직입니다. 질의만 뒤섞이면 껍질을 보존하고 이진 탐색합니다.
+
+최솟값을 구할 때 x와 −x 중 질의 1에서 진 x가 질의 −1에서는 이깁니다. 직선을 영구히 버릴 수 없습니다. 삽입 기울기도 임의 순서라면 [리차오 트리](../lv4-expert/03-advanced-data-structures/li-chao-tree/)의 좌표 구간을 정하고 중앙과 양 끝의 우열을 비교합니다. 12795번에서는 최댓값 방향을 선택합니다.
+
+</details>
+
+### 6. 정적 구간 질의의 순서
+
+[13537 수열과 쿼리 1](https://acmicpc.net/problem/13537) · [8462 배열의 힘](https://acmicpc.net/problem/8462) · [13544 수열과 쿼리 3](https://acmicpc.net/problem/13544)
+
+<details>
+<summary>한 기준으로 원소를 켤 수 있는가? 끝점 이동이 필요한가?</summary>
+
+13537번은 k가 낮아질 때 새로 자격을 얻은 원소만 켭니다. [정렬 쿼리와 펜윅 트리](../lv3-advanced/06-query-techniques/offline-sorting-queries/)에서 위치마다 한 번만 갱신합니다.
+
+8462번은 구간 내 등장 횟수 c에 따라 값 v의 기여가 c²v입니다. 원소 하나를 넣으면 (2c+1)v가 늘고 하나를 빼면 (2c−1)v가 줄어듭니다. [Mo 알고리즘](../lv3-advanced/06-query-techniques/mos-algorithm/)으로 두 끝점 이동량을 줄일 수 있습니다.
+
+13544번은 다음 질의가 이전 답에 의존합니다. 두 오프라인 방식의 전제가 깨지므로 [머지 소트 트리](../lv4-expert/03-advanced-data-structures/merge-sort-tree/)처럼 원래 순서로 답하는 구조를 선택하세요.
+
+</details>
+
 ## 신호별 후보
 
 ### 탐색 / 완전 탐색

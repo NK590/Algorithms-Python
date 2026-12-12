@@ -103,6 +103,13 @@ assert a.to_list() == [3, 2, 1]
 
 ## 6. 자주 하는 실수
 
+<details>
+<summary>반례 실험 · A→C 사이에 B를 넣으며 A의 다음을 먼저 B로 바꾸고 그 값을 B의 다음으로 쓰면?</summary>
+
+B가 자기 자신을 가리킵니다. 옛 후속 노드 C를 먼저 B에 연결한 뒤 A를 바꿉니다.
+
+</details>
+
 - **링크를 바꾸는 순서**: 삽입할 때 `node.next`를 덮어쓰기 전에 원래 다음 노드를 새 노드에 연결하지 않으면 뒤쪽이 사라집니다. 뒤집을 때도 다음 노드를 미리 저장해야 합니다.
 - **`head`를 지우는 경우**: 맨 앞 노드는 앞 노드가 없어서 별도 처리가 필요합니다(`head = node.next`).
 - **`None` 접근**: `fast.next.next`는 `fast`와 `fast.next`가 모두 `None`이 아닐 때만 안전합니다. 반복 조건을 `while fast and fast.next`로 쓰세요.

@@ -119,6 +119,13 @@ assert s.longest_non_decreasing([2, 2, 3]) == 3
 
 ## 6. 자주 하는 실수
 
+<details>
+<summary>반례 실험 · [2, 2]에서 2보다 큰 첫 위치에 두 번째 2를 쓰면 엄격 증가 길이는?</summary>
+
+길이 2가 되어 같은 값을 두 번 셉니다. 엄격 증가에는 2 이상인 첫 위치를 교체해 길이 1을 유지합니다.
+
+</details>
+
 - **`tails`를 LIS로 출력**: 길이만 맞습니다. 수열이 필요하면 `prev`를 따라가야 합니다.
 - **`bisect_left`/`bisect_right` 혼동**: 엄격 증가는 `bisect_left`, 비내림차순은 `bisect_right`.
 - **`tails` 값 교체를 길이 증가와 혼동**: 교체는 길이를 바꾸지 않습니다.
