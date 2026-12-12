@@ -61,3 +61,12 @@ Lv2의 그래프 알고리즘(최단 경로, 유니온 파인드, 위상 정렬,
 10. [작은 집합을 큰 집합에 병합하기](small-to-large/)에서 키를 직접 옮기는 비용을 분석합니다.
 
 선행: [DFS/BFS](../../lv1-elementary/05-graph-basics/dfs/), [트리](../../lv1-elementary/05-graph-basics/tree/), [위상 정렬](../../lv2-intermediate/02-graph-algorithms/topological-sort/), [이분 그래프](../../lv2-intermediate/02-graph-algorithms/bipartite-graph/), [Union-Find](../../lv2-intermediate/02-graph-algorithms/union-find/). 이후: Lv4의 HLD, 센트로이드 분해, 최소 비용 최대 유량.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 같은 정점과 간선을 다시 지나도 되는 경로를 비용 순으로 셉니다. | [K번째 최단 경로](kth-shortest-walk/) | O(k(E+1) log(kE+2)+V) |
+| 도로 하나를 막았을 때 최단 거리의 최대 증가량을 구합니다. | [간선 차단과 대체 경로](replacement-paths/) | O(V(V+E) log(E+2)) |
+| 두 변수의 차이에 대한 상한과 하한이 동시에 주어집니다. | [차분 제약 시스템](difference-constraints/) | O(VE+V) |
+| 시작점에서 각 정점까지 최소 비용과 그 비용을 이루는 경로 수가 필요합니다. | [최단 경로 개수와 DAG 전파](shortest-path-count/) | O((V+E) log(E+2)) |

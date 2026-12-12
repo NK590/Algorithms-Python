@@ -41,6 +41,8 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 | [Bipartite Graph (이분 그래프)](02-graph-algorithms/bipartite-graph/) | `done` | O(V+E) | [bfs](../lv1-elementary/05-graph-basics/bfs/), [connected-components](../lv1-elementary/05-graph-basics/connected-components/) |
 | [Functional Graph (함수 그래프와 반복 합성)](02-graph-algorithms/functional-graph/) | `done` | 순환 판별 O(V), 점프 전처리 O(VL), 질의 O(L) | [topological-sort](02-graph-algorithms/topological-sort/), [bitwise-operators](../lv1-elementary/09-bit-manipulation/bitwise-operators/) |
 | [Eulerian Trail (오일러 경로와 회로)](02-graph-algorithms/eulerian-trail/) | `done` | O(V+E) | [graph](../lv1-elementary/05-graph-basics/graph/), [connected-components](../lv1-elementary/05-graph-basics/connected-components/), [stack](../lv1-elementary/01-data-structures/stack/) |
+| [순열의 사이클 분해](02-graph-algorithms/permutation-cycles/) | `done` | O(n) | [functional-graph](02-graph-algorithms/functional-graph/) |
+| [시뮬레이션 주기 건너뛰기](02-graph-algorithms/cycle-skipping/) | `done` | O(min(T+1,m)) | [functional-graph](02-graph-algorithms/functional-graph/), [simulation](../lv0-basics/05-implementation/simulation/) |
 
 ### [트리 (Trees)](03-trees/)
 
@@ -63,6 +65,7 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 | [Lexicographic Unranking (사전순 K번째 답 복원)](04-dynamic-programming/lexicographic-unranking/) | `done` | 두 문자 O((A+1)(Z+1)), 이진수 O((N+1)(L+1)) | [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) |
 | [Game DP (두 사람이 최선으로 플레이하는 게임 DP)](04-dynamic-programming/game-dp/) | `done` | 카드 O(n²), 돌 O(NM) | [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [interval-dp](04-dynamic-programming/interval-dp/) |
 | [비트셋 DP와 양팔저울](04-dynamic-programming/bitset-dp/) | `done` | O(N⌈(S+1)/B⌉) | [knapsack](04-dynamic-programming/knapsack/), [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/) |
+| [조건부 확률과 기댓값](04-dynamic-programming/basic-probability/) | `done` | 조합 2회 | [stars-and-bars](06-number-theory/stars-and-bars/) |
 
 ### [분할 정복 (Divide and Conquer)](05-divide-and-conquer/)
 
@@ -80,6 +83,7 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 | [Modular Inverse (모듈러 역원)](06-number-theory/modular-inverse/) | `done` | O(log m) | [fermat-little-theorem](06-number-theory/fermat-little-theorem/), [euler-phi](06-number-theory/euler-phi/), [euclidean-algorithm](../lv1-elementary/06-number-theory/euclidean-algorithm/), [modular-arithmetic](../lv0-basics/02-number-theory/modular-arithmetic/) |
 | [nCr mod p (조합 mod 소수)](06-number-theory/ncr-mod/) | `done` | 전처리 O(n), 질의 O(1) | [modular-inverse](06-number-theory/modular-inverse/), [fermat-little-theorem](06-number-theory/fermat-little-theorem/), [fast-exponentiation](05-divide-and-conquer/fast-exponentiation/), [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/) |
 | [포함배제 원리 (Inclusion–Exclusion)](06-number-theory/inclusion-exclusion/) | `done` | 배수 조건 k개의 부분집합 최대 2^k개, 교집합마다 최소공배수 한 번 | [two-dimensional-prefix-sum](../lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/), [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/), [euclidean-algorithm](../lv1-elementary/06-number-theory/euclidean-algorithm/) |
+| [중복순열과 중복조합](06-number-theory/stars-and-bars/) | `done` | 조합 1회와 거듭제곱 1회 | [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/) |
 
 ### [문자열 (Strings)](07-strings/)
 
@@ -99,6 +103,7 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 | [Coordinate Compression (좌표 압축)](08-search-techniques/coordinate-compression/) | `done` | O(n log n) | [sort-with-key](../lv1-elementary/02-sorting/sort-with-key/), [lower-upper-bound](../lv1-elementary/03-binary-search/lower-upper-bound/), [set-and-dict](../lv1-elementary/01-data-structures/set-and-dict/) |
 | [Sweep Line (스위핑)](08-search-techniques/sweeping/) | `done` | O(n log n) | [sort-with-key](../lv1-elementary/02-sorting/sort-with-key/), [priority-queue](../lv1-elementary/01-data-structures/priority-queue/), [coordinate-compression](08-search-techniques/coordinate-compression/) |
 | [Numerical Search (수치 탐색과 오차)](08-search-techniques/numerical-search/) | `done` | 연속 탐색 O(C log(W/ε)), 정수 탐색 O(C log R) | [binary-search](../lv1-elementary/03-binary-search/binary-search/), [parametric-search](08-search-techniques/parametric-search/) |
+| [구간 분할과 좌표 이벤트](08-search-techniques/interval-events/) | `done` | O(n log n) | [sweeping](08-search-techniques/sweeping/) |
 
 ### [답의 구성과 최적화](09-problem-construction/)
 

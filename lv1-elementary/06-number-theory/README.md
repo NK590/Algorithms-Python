@@ -35,3 +35,9 @@
 3. [약수 체](divisor-sieve/): 체의 틀을 약수에 적용
 
 이후: [오일러 피 함수](../../lv2-intermediate/06-number-theory/euler-phi/), [페르마의 소정리](../../lv2-intermediate/06-number-theory/fermat-little-theorem/), [확장 유클리드 호제법](../../lv3-advanced/02-number-theory/extended-euclidean-algorithm/)
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 수열에 합이 길이의 배수인 구간이 반드시 존재하는지 묻습니다. | [비둘기집 원리와 배수 구간](pigeonhole/) | O(n) |

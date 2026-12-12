@@ -36,3 +36,9 @@
 3. [격자 탐색](grid-search/), [연결 요소](connected-components/): 응용
 4. [트리 순회](tree-traversal/): 이진 트리 전용
 5. 격자 탐색을 익혔다면 [격자의 동시 갱신](synchronous-grid/)에서 한 단계의 규칙을 재현한 뒤, [여러 시작점의 BFS](multi-source-bfs/)에서 최초 도달 시각만으로 안전한 경로를 찾아보세요.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 최적값 외에 실제로 거친 위치의 순서가 필요합니다. | [최단 경로와 선택 복원](path-reconstruction/) | O(V+E) |

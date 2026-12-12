@@ -47,3 +47,9 @@
 6. [사전순 K번째 답 복원](lexicographic-unranking/)에서 각 선택으로 완성할 수 있는 답의 수를 실제 문자열 복원에 사용합니다.
 
 선행: [Lv1 DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [DP 연습](../../lv1-elementary/07-algorithm-paradigms/dp-practice/). 이후 [자릿수 DP, 행렬 거듭제곱 등](../../lv3-advanced/07-dp-advanced/)으로 이어집니다.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 복원 없이 여러 번 뽑을 때 성공 확률과 평균 성공 수를 구합니다. | [조건부 확률과 기댓값](basic-probability/) | 조합 2회 |

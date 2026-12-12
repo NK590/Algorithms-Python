@@ -46,3 +46,9 @@
 4. [접미사 배열과 LCP](suffix-array-lcp/): 가장 일반적이고 가장 무거운 도구
 
 선행: [KMP](../../lv2-intermediate/07-strings/kmp/), [트라이](../../lv2-intermediate/07-strings/trie/), [라빈-카프](../../lv2-intermediate/07-strings/rabin-karp/), [희소 배열](../01-range-query-structures/sparse-table/). 이후: 접미사 자동자, 회문 트리, SA-IS (Lv4).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 중복 수의 삽입·삭제 사이에 x와의 최대 XOR을 묻습니다. | [삭제 가능한 이진 트라이](binary-trie/) | 연산당 O(B) |

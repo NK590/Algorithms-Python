@@ -42,3 +42,9 @@
 6. [수치 탐색과 오차](numerical-search/)에서 근과 최솟값의 탐색 조건 비교
 
 선행: [두 포인터](../../lv1-elementary/04-range-techniques/two-pointers/), [이진 탐색](../../lv1-elementary/03-binary-search/binary-search/), [스택](../../lv1-elementary/01-data-structures/stack/), [덱](../../lv1-elementary/01-data-structures/deque/), [우선순위 큐](../../lv1-elementary/01-data-structures/priority-queue/). 이후: [펜윅 트리](../../lv3-advanced/01-range-query-structures/fenwick-tree/), [세그먼트 트리](../../lv3-advanced/01-range-query-structures/segment-tree/), [Mo's 알고리즘](../../lv3-advanced/06-query-techniques/mos-algorithm/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 겹침 횟수별로 실제 덮인 길이를 나누어 알고 싶습니다. | [구간 분할과 좌표 이벤트](interval-events/) | O(n log n) |

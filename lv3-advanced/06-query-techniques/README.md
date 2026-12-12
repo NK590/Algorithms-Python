@@ -40,3 +40,9 @@
 3. [중간에서 만나기](meet-in-the-middle/): 탐색 공간 반으로 나누기
 
 선행: [누적 합](../../lv1-elementary/04-range-techniques/prefix-sum/), [투 포인터](../../lv1-elementary/04-range-techniques/two-pointers/), [이분 탐색](../../lv1-elementary/03-binary-search/binary-search/), [비트마스크](../../lv1-elementary/09-bit-manipulation/bitmask/). 이후: 머지 소트 트리, 웨이블릿 트리, 시간 축 모스 (Lv4).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 정적 배열의 구간마다 서로 다른 값의 수를 구합니다. | [마지막 등장 위치 쿼리](last-occurrence-queries/) | O((n+q) log(n+1)) |

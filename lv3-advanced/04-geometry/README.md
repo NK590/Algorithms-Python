@@ -39,3 +39,9 @@
 5. [직사각형 합집합 넓이](rectangle-union-sweep/)에서 직사각형의 출입에 따라 다음 띠의 높이를 갱신합니다.
 
 선행: [시간 복잡도](../../lv0-basics/04-io-and-complexity/time-complexity/), [키로 정렬하기](../../lv1-elementary/02-sorting/sort-with-key/), [Union-Find](../../lv2-intermediate/02-graph-algorithms/union-find/). 이후에는 [반평면 교집합](../../lv4-expert/06-misc/half-plane-intersection/)에서 여러 직선이 허용하는 영역을 구합니다.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 볼록 다각형을 포함하는 두 평행선의 최소 간격을 구합니다. | [회전하는 캘리퍼스와 최소 폭](calipers-width/) | O(h) |

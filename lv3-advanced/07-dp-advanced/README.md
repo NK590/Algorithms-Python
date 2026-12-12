@@ -53,3 +53,9 @@ Lv2의 DP(배낭, LIS, 구간, 비트마스크)는 "상태를 정의하고 표�
 8. [단조 덱 DP](monotone-deque-dp/)는 Lv2 슬라이딩 윈도우를 마치면 독립적으로 읽을 수 있습니다. 징검다리 최대 점수와 연속 선택 제한의 최소 손실을 같은 덱 불변식으로 유도합니다.
 
 선행: [DP](../../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [비트마스크 DP](../../lv2-intermediate/04-dynamic-programming/bitmask-dp/), [구간 DP](../../lv2-intermediate/04-dynamic-programming/interval-dp/), [분할 정복](../../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/). 다음 레벨에서는 [Aliens 트릭](../../lv4-expert/06-misc/aliens-trick/)과 [키타마사](../../lv4-expert/06-misc/kitamasa/)를 다룹니다.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 한 팀의 비용을 알 때 전체 인원을 겹치지 않는 팀으로 분할합니다. | [부분집합 분할 DP와 3ⁿ 전이](submask-partition/) | O(3ⁿ) |

@@ -74,6 +74,7 @@ summary: 기본 자료구조와 정렬·탐색, DFS/BFS, DP·그리디 입문을
 | [Connected Components (연결 요소)](05-graph-basics/connected-components/) | `done` | O(V+E) | [dfs](05-graph-basics/dfs/), [bfs](05-graph-basics/bfs/) |
 | [격자의 동시 갱신 (Synchronous Grid Update)](05-graph-basics/synchronous-grid/) | `done` | R×C 격자의 T단계 O(TRC), 입력·초기화 O(RC) | [two-dimensional-array](../lv0-basics/01-data-structures/two-dimensional-array/), [simulation](../lv0-basics/05-implementation/simulation/) |
 | [여러 시작점의 BFS와 위험 확산 (Multi-source BFS)](05-graph-basics/multi-source-bfs/) | `done` | R×C 격자에서 O(RC) | [bfs](05-graph-basics/bfs/), [grid-search](05-graph-basics/grid-search/) |
+| [최단 경로와 선택 복원](05-graph-basics/path-reconstruction/) | `done` | O(V+E) | [bfs](05-graph-basics/bfs/) |
 
 ### [정수론 기초 (Number Theory)](06-number-theory/)
 
@@ -84,6 +85,7 @@ summary: 기본 자료구조와 정렬·탐색, DFS/BFS, DP·그리디 입문을
 | [Sieve of Eratosthenes (에라토스테네스의 체)](06-number-theory/sieve-of-eratosthenes/) | `done` | O(n log log n) | [naive-prime-check](../lv0-basics/02-number-theory/naive-prime-check/) |
 | [Prime Factorization (소인수분해)](06-number-theory/prime-factorization/) | `done` | O(√n) | [naive-prime-check](../lv0-basics/02-number-theory/naive-prime-check/), [sieve-of-eratosthenes](06-number-theory/sieve-of-eratosthenes/) |
 | [Divisor Sieve (약수 체)](06-number-theory/divisor-sieve/) | `done` | O(n log n) | [divisors-and-multiples](../lv0-basics/02-number-theory/divisors-and-multiples/), [sieve-of-eratosthenes](06-number-theory/sieve-of-eratosthenes/) |
+| [비둘기집 원리와 배수 구간](06-number-theory/pigeonhole/) | `done` | O(n) | [modular-arithmetic](../lv0-basics/02-number-theory/modular-arithmetic/), [prefix-sum](04-range-techniques/prefix-sum/) |
 
 ### [알고리즘 설계 기법 (Paradigms)](07-algorithm-paradigms/)
 
@@ -94,6 +96,7 @@ summary: 기본 자료구조와 정렬·탐색, DFS/BFS, DP·그리디 입문을
 | [Dynamic Programming (다이나믹 프로그래밍, 동적 계획법)](07-algorithm-paradigms/dynamic-programming/) | `done` | O(상태 수 × 전이 수) | [array](../lv0-basics/01-data-structures/array/), [recursion-basics](../lv0-basics/06-recursion/recursion-basics/), [brute-force](../lv0-basics/03-brute-force/brute-force/) |
 | [Greedy Patterns (대표 그리디 유형)](07-algorithm-paradigms/greedy-patterns/) | `done` | O(n log n) | [greedy](07-algorithm-paradigms/greedy/), [priority-queue](01-data-structures/priority-queue/), [stack](01-data-structures/stack/) |
 | [DP Practice (1차원·2차원 DP 연습)](07-algorithm-paradigms/dp-practice/) | `done` | O(n) ~ O(n²) | [dynamic-programming](07-algorithm-paradigms/dynamic-programming/) |
+| [불변량과 홀짝성](07-algorithm-paradigms/parity-invariant/) | `done` | O(n) | [bitwise-operators](09-bit-manipulation/bitwise-operators/) |
 
 ### [재귀 (Recursion)](08-recursion/)
 

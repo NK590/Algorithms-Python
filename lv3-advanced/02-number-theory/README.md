@@ -33,3 +33,9 @@ Lv2의 모듈러 연산(역원, 오일러 정리, 페르마의 소정리)을 **�
 2. [중국인의 나머지 정리](chinese-remainder-theorem/): 합동식 합치기
 
 선행: [유클리드 호제법](../../lv1-elementary/06-number-theory/euclidean-algorithm/), [모듈러 역원](../../lv2-intermediate/06-number-theory/modular-inverse/), [오일러 피 함수](../../lv2-intermediate/06-number-theory/euler-phi/). 이후: [밀러-라빈](../../lv4-expert/01-number-theory/miller-rabin/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 직사각형 연립방정식에 해가 없는지, 하나인지, 여러 개인지 판정합니다. | [가우스 소거와 랭크](gaussian-elimination/) | m행 n변수 O(mn min(m,n)) 분수 연산 |

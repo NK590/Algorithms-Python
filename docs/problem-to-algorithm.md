@@ -295,3 +295,21 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 온라인으로 숲의 간선을 바꾸며 성분 합을 묻는다 | [Lv5 · 오일러 투어 트리 (Euler Tour Tree)](../lv5-master/01-dynamic-trees/euler-tour-tree/) |
 | 이분 제약이 없는 짝짓기의 가중치 합을 최대화한다 | [Lv5 · 가중 일반 매칭과 원시-쌍대 블로섬](../lv5-master/02-matching-matroid/weighted-blossom/) |
 | 외접원 내부가 비어 있는 평면 삼각형을 찾는다 | [Lv5 · 델로네 삼각분할 (Bowyer–Watson)](../lv5-master/05-geometry/delaunay-triangulation/) |
+| 수열에 합이 길이의 배수인 구간이 반드시 존재하는지 묻습니다. | [Lv1 · 비둘기집 원리와 배수 구간](../lv1-elementary/06-number-theory/pigeonhole/) |
+| 서로 다른 두 스위치를 한 번에 뒤집어 목표 상태를 만들 수 있는지 묻습니다. | [Lv1 · 불변량과 홀짝성](../lv1-elementary/07-algorithm-paradigms/parity-invariant/) |
+| 최적값 외에 실제로 거친 위치의 순서가 필요합니다. | [Lv1 · 최단 경로와 선택 복원](../lv1-elementary/05-graph-basics/path-reconstruction/) |
+| 같은 물건을 구별되는 여러 상자에 배분합니다. | [Lv2 · 중복순열과 중복조합](../lv2-intermediate/06-number-theory/stars-and-bars/) |
+| 복원 없이 여러 번 뽑을 때 성공 확률과 평균 성공 수를 구합니다. | [Lv2 · 조건부 확률과 기댓값](../lv2-intermediate/04-dynamic-programming/basic-probability/) |
+| 아무 두 위치를 바꿀 수 있을 때 정렬에 필요한 최소 교환 수를 구합니다. | [Lv2 · 순열의 사이클 분해](../lv2-intermediate/02-graph-algorithms/permutation-cycles/) |
+| 겹침 횟수별로 실제 덮인 길이를 나누어 알고 싶습니다. | [Lv2 · 구간 분할과 좌표 이벤트](../lv2-intermediate/08-search-techniques/interval-events/) |
+| 같은 상태에서 다음 상태가 항상 같고 반복 횟수가 매우 큽니다. | [Lv2 · 시뮬레이션 주기 건너뛰기](../lv2-intermediate/02-graph-algorithms/cycle-skipping/) |
+| 중복 수의 삽입·삭제 사이에 x와의 최대 XOR을 묻습니다. | [Lv3 · 삭제 가능한 이진 트라이](../lv3-advanced/05-strings-advanced/binary-trie/) |
+| 볼록 다각형을 포함하는 두 평행선의 최소 간격을 구합니다. | [Lv3 · 회전하는 캘리퍼스와 최소 폭](../lv3-advanced/04-geometry/calipers-width/) |
+| 같은 정점과 간선을 다시 지나도 되는 경로를 비용 순으로 셉니다. | [Lv3 · K번째 최단 경로](../lv3-advanced/03-graph-advanced/kth-shortest-walk/) |
+| 도로 하나를 막았을 때 최단 거리의 최대 증가량을 구합니다. | [Lv3 · 간선 차단과 대체 경로](../lv3-advanced/03-graph-advanced/replacement-paths/) |
+| 직사각형 연립방정식에 해가 없는지, 하나인지, 여러 개인지 판정합니다. | [Lv3 · 가우스 소거와 랭크](../lv3-advanced/02-number-theory/gaussian-elimination/) |
+| 두 변수의 차이에 대한 상한과 하한이 동시에 주어집니다. | [Lv3 · 차분 제약 시스템](../lv3-advanced/03-graph-advanced/difference-constraints/) |
+| 정적 배열의 구간마다 서로 다른 값의 수를 구합니다. | [Lv3 · 마지막 등장 위치 쿼리](../lv3-advanced/06-query-techniques/last-occurrence-queries/) |
+| 좌표 범위가 크고 미리 압축할 수 없는 점 갱신이 들어옵니다. | [Lv3 · 희소 세그먼트 트리](../lv3-advanced/01-range-query-structures/sparse-segment-tree/) |
+| 한 팀의 비용을 알 때 전체 인원을 겹치지 않는 팀으로 분할합니다. | [Lv3 · 부분집합 분할 DP와 3ⁿ 전이](../lv3-advanced/07-dp-advanced/submask-partition/) |
+| 시작점에서 각 정점까지 최소 비용과 그 비용을 이루는 경로 수가 필요합니다. | [Lv3 · 최단 경로 개수와 DAG 전파](../lv3-advanced/03-graph-advanced/shortest-path-count/) |

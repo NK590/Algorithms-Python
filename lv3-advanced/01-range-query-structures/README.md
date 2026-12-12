@@ -43,3 +43,9 @@
 4. [희소 배열](sparse-table/): 정적 배열의 `O(1)` 질의
 
 선행: [누적 합](../../lv1-elementary/04-range-techniques/prefix-sum/), [트리](../../lv1-elementary/05-graph-basics/tree/), [분할 정복](../../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/), [좌표 압축](../../lv2-intermediate/08-search-techniques/coordinate-compression/). 이후: [최소 공통 조상](../03-graph-advanced/lca/), [Mo's 알고리즘](../06-query-techniques/mos-algorithm/), [제곱근 분할](../06-query-techniques/sqrt-decomposition/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 좌표 범위가 크고 미리 압축할 수 없는 점 갱신이 들어옵니다. | [희소 세그먼트 트리](sparse-segment-tree/) | 연산당 O(log U) |

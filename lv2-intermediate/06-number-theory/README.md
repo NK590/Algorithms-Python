@@ -41,3 +41,9 @@
 5. [포함배제 원리](inclusion-exclusion/)에서 배수의 합집합을 센 뒤, 교집합 크기가 이항 계수로 주어지는 문제를 풀어 보세요.
 
 선행: [빠른 거듭제곱](../05-divide-and-conquer/fast-exponentiation/), [유클리드 호제법](../../lv1-elementary/06-number-theory/euclidean-algorithm/), [소인수분해](../../lv1-elementary/06-number-theory/prime-factorization/), [나머지 연산](../../lv0-basics/02-number-theory/modular-arithmetic/). 이후: [확장 유클리드 호제법](../../lv3-advanced/02-number-theory/extended-euclidean-algorithm/), [중국인의 나머지 정리](../../lv3-advanced/02-number-theory/chinese-remainder-theorem/), [밀러-라빈](../../lv4-expert/01-number-theory/miller-rabin/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 같은 물건을 구별되는 여러 상자에 배분합니다. | [중복순열과 중복조합](stars-and-bars/) | 조합 1회와 거듭제곱 1회 |

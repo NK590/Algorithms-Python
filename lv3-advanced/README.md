@@ -28,6 +28,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [Segment Tree (세그먼트 트리, 구간 트리)](01-range-query-structures/segment-tree/) | `done` | 구축 O(n), 질의·갱신 O(log n) | [tree](../lv1-elementary/05-graph-basics/tree/), [divide-and-conquer](../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/), [prefix-sum](../lv1-elementary/04-range-techniques/prefix-sum/) |
 | [Lazy Propagation (느리게 갱신되는 세그먼트 트리)](01-range-query-structures/lazy-propagation/) | `done` | 구간 갱신·구간 질의 O(log n) | [segment-tree](01-range-query-structures/segment-tree/), [recursion-basics](../lv0-basics/06-recursion/recursion-basics/) |
 | [Sparse Table (희소 배열)](01-range-query-structures/sparse-table/) | `done` | 구축 O(n log n), 질의 O(1) | [segment-tree](01-range-query-structures/segment-tree/), [bitwise-operators](../lv1-elementary/09-bit-manipulation/bitwise-operators/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) |
+| [희소 세그먼트 트리](01-range-query-structures/sparse-segment-tree/) | `done` | 연산당 O(log U) | [segment-tree](01-range-query-structures/segment-tree/) |
 
 ### [정수론 (Number Theory)](02-number-theory/)
 
@@ -35,6 +36,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 |---|---|---|---|
 | [Extended Euclidean Algorithm (확장 유클리드 호제법)](02-number-theory/extended-euclidean-algorithm/) | `done` | O(log min(a, b)) | [euclidean-algorithm](../lv1-elementary/06-number-theory/euclidean-algorithm/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
 | [Chinese Remainder Theorem (중국인의 나머지 정리)](02-number-theory/chinese-remainder-theorem/) | `done` | 식 하나를 합치는 데 O(log m) | [extended-euclidean-algorithm](02-number-theory/extended-euclidean-algorithm/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
+| [가우스 소거와 랭크](02-number-theory/gaussian-elimination/) | `done` | m행 n변수 O(mn min(m,n)) 분수 연산 | [modular-arithmetic](../lv0-basics/02-number-theory/modular-arithmetic/) |
 
 ### [고급 그래프 (Advanced Graph)](03-graph-advanced/)
 
@@ -52,6 +54,10 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [작은 집합을 큰 집합에 병합하기 (Small-to-Large Merging)](03-graph-advanced/small-to-large/) | `done` | O(n + Q + M log(2+M)) 평균·상각, M은 초기 원소 출현 수 | [set-and-dict](../lv1-elementary/01-data-structures/set-and-dict/), [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
 | [정점 이중 연결 요소 (BCC)](03-graph-advanced/vertex-biconnected-components/) | `done` | O(V+E) | [articulation-and-bridges](03-graph-advanced/articulation-and-bridges/) |
 | [블록-단절점 트리와 정점 삭제 질의](03-graph-advanced/block-cut-tree/) | `done` | 구축 O(V+E+T log T), 질의 O(log T) | [vertex-biconnected-components](03-graph-advanced/vertex-biconnected-components/), [lca](03-graph-advanced/lca/) |
+| [K번째 최단 경로](03-graph-advanced/kth-shortest-walk/) | `done` | O(k(E+1) log(kE+2)+V) | [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/) |
+| [간선 차단과 대체 경로](03-graph-advanced/replacement-paths/) | `done` | O(V(V+E) log(E+2)) | [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/), [path-reconstruction](../lv1-elementary/05-graph-basics/path-reconstruction/) |
+| [차분 제약 시스템](03-graph-advanced/difference-constraints/) | `done` | O(VE+V) | [bellman-ford](../lv2-intermediate/01-shortest-path/bellman-ford/) |
+| [최단 경로 개수와 DAG 전파](03-graph-advanced/shortest-path-count/) | `done` | O((V+E) log(E+2)) | [topological-sort](../lv2-intermediate/02-graph-algorithms/topological-sort/), [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/) |
 
 ### [기하 (Geometry)](04-geometry/)
 
@@ -62,6 +68,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [Convex Hull (볼록 껍질)](04-geometry/convex-hull/) | `done` | O(n log n) | [ccw](04-geometry/ccw/), [sort-with-key](../lv1-elementary/02-sorting/sort-with-key/) |
 | [가장 가까운 두 점 (Closest Pair)](04-geometry/closest-pair/) | `done` | O(n log n) | [divide-and-conquer](../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/), [merge-sort](../lv1-elementary/02-sorting/merge-sort/) |
 | [직사각형 합집합 넓이 (Rectangle Union Area)](04-geometry/rectangle-union-sweep/) | `done` | O(n log n) | [sweeping](../lv2-intermediate/08-search-techniques/sweeping/), [segment-tree](01-range-query-structures/segment-tree/), [coordinate-compression](../lv2-intermediate/08-search-techniques/coordinate-compression/) |
+| [회전하는 캘리퍼스와 최소 폭](04-geometry/calipers-width/) | `done` | O(h) | [convex-hull](04-geometry/convex-hull/) |
 
 ### [고급 문자열 (Advanced Strings)](05-strings-advanced/)
 
@@ -71,6 +78,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [매내처 알고리즘 (Manacher's Algorithm)](05-strings-advanced/manacher/) | `done` | O(n) | [z-algorithm](05-strings-advanced/z-algorithm/), [two-pointers](../lv1-elementary/04-range-techniques/two-pointers/), [time-complexity](../lv0-basics/04-io-and-complexity/time-complexity/) |
 | [아호-코라식 (Aho-Corasick)](05-strings-advanced/aho-corasick/) | `done` | 구축 O(패턴 길이의 합), 탐색 O(본문 + 찾은 개수) | [trie](../lv2-intermediate/07-strings/trie/), [kmp](../lv2-intermediate/07-strings/kmp/) |
 | [접미사 배열과 LCP 배열 (Suffix Array, LCP Array)](05-strings-advanced/suffix-array-lcp/) | `done` | 구축 O(n log² n) (이 구현), LCP O(n) | [z-algorithm](05-strings-advanced/z-algorithm/), [sort-with-key](../lv1-elementary/02-sorting/sort-with-key/), [sparse-table](01-range-query-structures/sparse-table/) |
+| [삭제 가능한 이진 트라이](05-strings-advanced/binary-trie/) | `done` | 연산당 O(B) | [trie](../lv2-intermediate/07-strings/trie/), [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/) |
 
 ### [쿼리 기법 (Query Techniques)](06-query-techniques/)
 
@@ -80,6 +88,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [제곱근 분할 (Sqrt Decomposition)](06-query-techniques/sqrt-decomposition/) | `done` | 질의·갱신 O(√n) | [prefix-sum](../lv1-elementary/04-range-techniques/prefix-sum/), [lower-upper-bound](../lv1-elementary/03-binary-search/lower-upper-bound/), [time-complexity](../lv0-basics/04-io-and-complexity/time-complexity/) |
 | [중간에서 만나기 (Meet in the Middle)](06-query-techniques/meet-in-the-middle/) | `done` | O(2^(n/2) · n) | [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/), [binary-search](../lv1-elementary/03-binary-search/binary-search/), [lower-upper-bound](../lv1-elementary/03-binary-search/lower-upper-bound/) |
 | [오프라인 정렬 쿼리와 펜윅 트리](06-query-techniques/offline-sorting-queries/) | `done` | O(N log N + Q log Q + Q log N) | [fenwick-tree](01-range-query-structures/fenwick-tree/), [sweeping](../lv2-intermediate/08-search-techniques/sweeping/) |
+| [마지막 등장 위치 쿼리](06-query-techniques/last-occurrence-queries/) | `done` | O((n+q) log(n+1)) | [offline-sorting-queries](06-query-techniques/offline-sorting-queries/) |
 
 ### [고급 DP (Advanced DP)](07-dp-advanced/)
 
@@ -93,6 +102,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [프로필 DP (Profile DP)](07-dp-advanced/profile-dp/) | `done` | O(HW × 2^W), W는 짧은 변 | [bitmask-dp](../lv2-intermediate/04-dynamic-programming/bitmask-dp/) |
 | [크누스 최적화 (Knuth Optimization)](07-dp-advanced/knuth-optimization/) | `done` | O(n²) | [interval-dp](../lv2-intermediate/04-dynamic-programming/interval-dp/), [prefix-sum](../lv1-elementary/04-range-techniques/prefix-sum/) |
 | [단조 덱으로 DP 최적화 (Monotone Deque DP)](07-dp-advanced/monotone-deque-dp/) | `done` | O(N) | [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [sliding-window](../lv2-intermediate/08-search-techniques/sliding-window/) |
+| [부분집합 분할 DP와 3ⁿ 전이](07-dp-advanced/submask-partition/) | `done` | O(3ⁿ) | [bitmask-dp](../lv2-intermediate/04-dynamic-programming/bitmask-dp/) |
 <!-- INDEX:END -->
 
 ## 다음 단계로 가기 전에
