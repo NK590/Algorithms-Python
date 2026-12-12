@@ -62,6 +62,7 @@ summary: 최단 경로·위상 정렬 같은 그래프 알고리즘과 DP 심화
 | [Bitmask DP (비트마스크 DP)](04-dynamic-programming/bitmask-dp/) | `done` | O(2ⁿ·n²) | [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/), [dp-practice](../lv1-elementary/07-algorithm-paradigms/dp-practice/) |
 | [Lexicographic Unranking (사전순 K번째 답 복원)](04-dynamic-programming/lexicographic-unranking/) | `done` | 두 문자 O((A+1)(Z+1)), 이진수 O((N+1)(L+1)) | [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/) |
 | [Game DP (두 사람이 최선으로 플레이하는 게임 DP)](04-dynamic-programming/game-dp/) | `done` | 카드 O(n²), 돌 O(NM) | [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [interval-dp](04-dynamic-programming/interval-dp/) |
+| [비트셋 DP와 양팔저울](04-dynamic-programming/bitset-dp/) | `done` | O(N⌈(S+1)/B⌉) | [knapsack](04-dynamic-programming/knapsack/), [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/) |
 
 ### [분할 정복 (Divide and Conquer)](05-divide-and-conquer/)
 

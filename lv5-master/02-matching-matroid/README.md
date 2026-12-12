@@ -8,6 +8,7 @@ Lv3의 [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/)
 |---|---|---|---|---|
 | [블로섬](blossom/) | 일반 그래프의 최대 매칭 | 교대 트리를 BFS로 키우다 홀수 사이클(꽃)을 만나면 한 정점으로 수축 | 투테–버지 공식, 갈라이–에드먼즈 분해 | O(V³) |
 | [매트로이드 교집합](matroid-intersection/) | 두 매트로이드에서 동시에 독립인 최대(최대 가중치) 집합 | 교환 그래프의 *최단* 경로를 뒤집기 (가중치 판은 벨만–포드) | 에드먼즈의 최대-최소 정리 | 증가마다 O(r·n) 오라클 호출 |
+| [가중 블로섬](weighted-blossom/) | 일반 그래프 최대 가중치 합 | 교대 숲과 가격 갱신 | 쌍대 상한 | O(V²(E+V)) |
 
 같은 이분 매칭(`L = R = 200`, 간선 약 2000)을 두 방법으로 풀면 쿤 알고리즘이 0.0024초, 매트로이드 교집합이 11.4초입니다. 범용 도구일수록 전용 알고리즘이 있는 특수 경우에서는 느립니다 (매트로이드 교집합 개념 5절의 측정).
 
@@ -44,4 +45,4 @@ Lv3의 [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/)
 1. [블로섬](blossom/): 증가 경로 + 꽃 수축, 투테–버지 공식
 2. [매트로이드 교집합](matroid-intersection/): 증가 경로를 교환 그래프로 일반화
 
-선행: [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/), [BFS](../../lv1-elementary/05-graph-basics/bfs/), [벨만–포드](../../lv2-intermediate/01-shortest-path/bellman-ford/), [유니온 파인드](../../lv2-intermediate/02-graph-algorithms/union-find/). 이후: 매트로이드 패리티, 가중치 있는 일반 매칭 (이 저장소 범위 밖).
+선행: [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/), [BFS](../../lv1-elementary/05-graph-basics/bfs/), [벨만–포드](../../lv2-intermediate/01-shortest-path/bellman-ford/), [유니온 파인드](../../lv2-intermediate/02-graph-algorithms/union-find/). 가중치 합을 최대화할 때는 [가중 블로섬](weighted-blossom/)으로 이어집니다.

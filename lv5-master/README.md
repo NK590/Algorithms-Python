@@ -7,13 +7,15 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 
 # Lv5 · 마스터 (Ruby)
 
-논문이나 대회 해설 수준의 알고리즘을 다루는 단계입니다. 모든 개념에 파이썬 참고 구현이 있고, 순진한 방법·전수 탐색·최적성 증명서와 비교하는 테스트로 정확성을 확인했습니다. 대회 제한 시간을 맞추기 어려운 주제가 많아서 각 개념의 "복잡도와 입력 크기 가이드"에 이 환경에서 측정한 한계(파이썬으로 현실적인 입력 크기)를 솔직하게 적었습니다. 제한이 빡빡한 대회에서는 같은 알고리즘의 C++ 구현이 필요합니다.
+논문이나 대회 해설 수준의 알고리즘을 다루는 단계입니다. 모든 개념에 파이썬 참고 구현이 있고, 순진한 방법·전수 탐색·최적성 증명서와 비교하는 테스트로 정확성을 확인했습니다. 대회 제한 시간을 맞추기 어려운 주제가 많아서 각 단원에서 사용한 구현의 복잡도와 입력 조건을 확인하세요. 제한이 빡빡한 대회에서는 같은 알고리즘의 C++ 구현이 필요합니다.
 
 - **학습 단계 표기**: Ruby. 특정 사이트의 문제 등급이 아니라 선수 지식과 구현 복잡도를 기준으로 읽습니다.
 - **선수 지식**: Lv4 내용
 - **이 레벨을 마치면**: 최상위 알고리즘의 핵심 아이디어와 적용 조건을 설명하고, 참고 구현을 읽고 검증할 수 있다
 
 ## 분야별로 골라 읽기
+
+숲의 연결 성분을 집계하려면 [오일러 투어 트리](01-dynamic-trees/euler-tour-tree/), 일반 그래프에서 짝의 가치 합을 최대화하려면 [가중 블로섬](02-matching-matroid/weighted-blossom/), 평면의 이웃 관계를 만들려면 [델로네 삼각분할](05-geometry/delaunay-triangulation/)을 읽으세요.
 
 그래프, 수열, 수론, 최적화 중 한 경로를 골라 작은 입력의 정답을 먼저 구해 보세요. 같은 단원 안에서도 BOJ가 요구하는 연산과 참고 프로그램의 출력 형식이 달라집니다.
 
@@ -36,6 +38,7 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 |---|---|---|---|
 | [링크-컷 트리 (Link-Cut Tree)](01-dynamic-trees/link-cut-tree/) | `done` | 분할 상환 O(log n) (access, link, cut, 경로 질의 모두) | [splay-tree](../lv4-expert/03-advanced-data-structures/splay-tree/), [heavy-light-decomposition](../lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [lca](../lv3-advanced/03-graph-advanced/lca/) |
 | [탑 트리 (Top Tree) — 정적 탑 트리](01-dynamic-trees/top-tree/) | `done` | 구성 O(n), 정점 값 갱신 O(log n) (클러스터 트리의 깊이) | [heavy-light-decomposition](../lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [link-cut-tree](01-dynamic-trees/link-cut-tree/), [tree-dp](../lv2-intermediate/03-trees/tree-dp/) |
+| [오일러 투어 트리 (Euler Tour Tree)](01-dynamic-trees/euler-tour-tree/) | `done` | 연산당 기대 O(log N) | [treap](../lv4-expert/03-advanced-data-structures/treap/), [subtree-flattening](../lv3-advanced/03-graph-advanced/subtree-flattening/) |
 
 ### [매칭과 매트로이드 (Matching & Matroids)](02-matching-matroid/)
 
@@ -43,6 +46,7 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 |---|---|---|---|
 | [블로섬 알고리즘 (Blossom Algorithm, Edmonds)](02-matching-matroid/blossom/) | `done` | O(V³) (정점마다 증가 경로 탐색 한 번, 탐색 하나가 O(V² + E)) | [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/), [bfs](../lv1-elementary/05-graph-basics/bfs/) |
 | [매트로이드 교집합 (Matroid Intersection)](02-matching-matroid/matroid-intersection/) | `done` | 증가마다 O(r·n) 번의 독립성 오라클 호출 (r: 답의 크기), 전체 O(r²·n) 호출 | [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/), [bellman-ford](../lv2-intermediate/01-shortest-path/bellman-ford/), [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
+| [가중 일반 매칭과 원시-쌍대 블로섬](02-matching-matroid/weighted-blossom/) | `done` | O(V²(E+V)) | [blossom](02-matching-matroid/blossom/), [hungarian-algorithm](../lv4-expert/04-flow-matching/hungarian-algorithm/) |
 
 ### [대수와 수열 (Algebra & Sequences)](03-algebra/)
 
@@ -58,6 +62,12 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 |---|---|---|---|
 | [오프라인 동적 연결성 (Offline Dynamic Connectivity)](04-offline-dynamic/offline-dynamic-connectivity/) | `done` | O((T + E) log T · log n) (T: 연산 수, E: 간선 구간 수) | [union-find](../lv2-intermediate/02-graph-algorithms/union-find/), [segment-tree](../lv3-advanced/01-range-query-structures/segment-tree/), [divide-and-conquer](../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/) |
 | [기울기 트릭 (Slope Trick)](04-offline-dynamic/slope-trick/) | `done` | 연산마다 O(log n), 함수 평가는 O(n) | [priority-queue](../lv1-elementary/01-data-structures/priority-queue/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [convex-hull-trick](../lv3-advanced/07-dp-advanced/convex-hull-trick/) |
+
+### [평면 분할과 이웃 관계](05-geometry/)
+
+| 개념 | 상태 | 시간 복잡도 | 선행 개념 |
+|---|---|---|---|
+| [델로네 삼각분할 (Bowyer–Watson)](05-geometry/delaunay-triangulation/) | `done` | O(N²) 기하 판정 | [ccw](../lv3-advanced/04-geometry/ccw/), [convex-hull](../lv3-advanced/04-geometry/convex-hull/) |
 <!-- INDEX:END -->
 
 전체 커리큘럼과 개념 사이의 선행 관계는 [ROADMAP](../ROADMAP.md)에서 볼 수 있습니다.

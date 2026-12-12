@@ -45,6 +45,8 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [뫼비우스 반전 (Möbius Inversion)](01-number-theory/mobius-inversion/) | `done` | 체 O(n), 변환 O(n log n), 서로소 쌍 O(√n) (메르텐스 표가 있을 때) | [euler-phi](../lv2-intermediate/06-number-theory/euler-phi/), [sieve-of-eratosthenes](../lv1-elementary/06-number-theory/sieve-of-eratosthenes/), [divisor-sieve](../lv1-elementary/06-number-theory/divisor-sieve/) |
 | [뤼카 정리와 이항 계수의 일반화 (Lucas' Theorem)](01-number-theory/lucas-theorem/) | `done` | 소수 p: O(p + log_p n), 합성수 m: 소인수 p^e 마다 O(p^e + log n) | [ncr-mod](../lv2-intermediate/06-number-theory/ncr-mod/), [chinese-remainder-theorem](../lv3-advanced/02-number-theory/chinese-remainder-theorem/), [fermat-little-theorem](../lv2-intermediate/06-number-theory/fermat-little-theorem/) |
 | [번사이드 보조정리 (Burnside's Lemma)](01-number-theory/burnside-lemma/) | `done` | 군의 원소 수 \|G\| × 자리 수 n (필요하면 약수만 O(d(n))) | [euler-phi](../lv2-intermediate/06-number-theory/euler-phi/), [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
+| [이산 로그 (Baby-step Giant-step)](01-number-theory/discrete-logarithm/) | `done` | 기대 O(√m) 모듈러 연산 | [meet-in-the-middle](../lv3-advanced/06-query-techniques/meet-in-the-middle/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
+| [원시근과 단위근](01-number-theory/primitive-root/) | `done` | 인수분해 및 소수 판정 이후 O(C·ω(p−1)·log p) 모듈러 연산 | [euler-phi](../lv2-intermediate/06-number-theory/euler-phi/), [pollard-rho](01-number-theory/pollard-rho/) |
 
 ### [트리 분해 (Tree Decomposition)](02-tree-decomposition/)
 
@@ -65,6 +67,7 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [스플레이 트리 (Splay Tree)](03-advanced-data-structures/splay-tree/) | `done` | 분할 상환 O(log n) (한 번의 연산은 O(n)일 수 있다) | [binary-search-tree](../lv2-intermediate/03-trees/binary-search-tree/), [lazy-propagation](../lv3-advanced/01-range-query-structures/lazy-propagation/) |
 | [병렬 이분 탐색 (Parallel Binary Search)](03-advanced-data-structures/parallel-binary-search/) | `done` | O(m log m + (n + m + q) α(n) log(w+2)) | [parametric-search](../lv2-intermediate/08-search-techniques/parametric-search/), [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
 | [XOR 선형 기저 (XOR Linear Basis)](03-advanced-data-structures/xor-basis/) | `done` | 삽입·표현 복원·최댓값 질의 각각 O(B)번의 비트 연산 | [bitwise-operators](../lv1-elementary/09-bit-manipulation/bitwise-operators/), [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/) |
+| [2차원 세그먼트 트리](03-advanced-data-structures/segment-tree-2d/) | `done` | 구축 O(HW), 연산 O(log(H+1)·log(W+1)) | [segment-tree](../lv3-advanced/01-range-query-structures/segment-tree/), [two-dimensional-prefix-sum](../lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/) |
 
 ### [흐름과 매칭 심화 (Flow & Matching)](04-flow-matching/)
 
@@ -80,6 +83,7 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 |---|---|---|---|
 | [접미사 자동자 (Suffix Automaton)](05-strings/suffix-automaton/) | `done` | 만들기 O(n) (알파벳 크기 상수), 부분 문자열 포함·횟수 질의 O(\|패턴\|) | [trie](../lv2-intermediate/07-strings/trie/), [kmp](../lv2-intermediate/07-strings/kmp/), [suffix-array-lcp](../lv3-advanced/05-strings-advanced/suffix-array-lcp/) |
 | [회문 트리 (Eertree)](05-strings/palindromic-tree/) | `done` | 문자 n개 구축 기대 O(n), 전체 등장 횟수 집계 O(p) | [manacher](../lv3-advanced/05-strings-advanced/manacher/), [trie](../lv2-intermediate/07-strings/trie/) |
+| [순환 문자열의 최소 표현](05-strings/minimum-rotation/) | `done` | O(n) | [string-basics](../lv0-basics/01-data-structures/string-basics/), [kmp](../lv2-intermediate/07-strings/kmp/) |
 
 ### [기타 고급 기법 (Misc)](06-misc/)
 
@@ -91,11 +95,12 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [반평면 교집합 (Half-Plane Intersection)](06-misc/half-plane-intersection/) | `done` | O(n log n) (각도 정렬이 지배), 정렬된 입력이면 O(n) | [ccw](../lv3-advanced/04-geometry/ccw/), [convex-hull](../lv3-advanced/04-geometry/convex-hull/), [segment-intersection](../lv3-advanced/04-geometry/segment-intersection/) |
 | [Subset Zeta Transform (부분집합 제타 변환과 SOS DP)](06-misc/subset-zeta-transform/) | `done` | 변환·비트 합성곱 O(B·2^B), 빈도 집계 O(N) | [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/), [bitmask-dp](../lv2-intermediate/04-dynamic-programming/bitmask-dp/), [lucas-theorem](01-number-theory/lucas-theorem/) |
 
-### [볼록 기하 (Convex Geometry)](07-geometry/)
+### [볼록 기하와 공간 탐색](07-geometry/)
 
 | 개념 | 상태 | 시간 복잡도 | 선행 개념 |
 |---|---|---|---|
 | [민코프스키 합 (Minkowski Sum)](07-geometry/minkowski-sum/) | `done` | 볼록 경계가 주어졌을 때 O(n+m) | [ccw](../lv3-advanced/04-geometry/ccw/), [convex-hull](../lv3-advanced/04-geometry/convex-hull/) |
+| [KD 트리와 최근접점 탐색](07-geometry/kd-tree/) | `done` | 구축 O(N log² N), 질의 최악 O(N) | [closest-pair](../lv3-advanced/04-geometry/closest-pair/), [binary-search-tree](../lv2-intermediate/03-trees/binary-search-tree/) |
 <!-- INDEX:END -->
 
 전체 커리큘럼과 개념 사이의 선행 관계는 [ROADMAP](../ROADMAP.md)에서 볼 수 있습니다.

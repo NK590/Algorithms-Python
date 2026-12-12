@@ -50,6 +50,8 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [가중 유니온 파인드 (Weighted Union-Find)](03-graph-advanced/weighted-union-find/) | `done` | O(α(n)) 분할 상환, 초기화 O(n) | [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
 | [상태 확장 다익스트라 (State-Space Dijkstra)](03-graph-advanced/state-space-dijkstra/) | `done` | O(V' + E' log(2+E')), 확장 그래프 기준 | [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/), [state-space-bfs](../lv2-intermediate/01-shortest-path/state-space-bfs/) |
 | [작은 집합을 큰 집합에 병합하기 (Small-to-Large Merging)](03-graph-advanced/small-to-large/) | `done` | O(n + Q + M log(2+M)) 평균·상각, M은 초기 원소 출현 수 | [set-and-dict](../lv1-elementary/01-data-structures/set-and-dict/), [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
+| [정점 이중 연결 요소 (BCC)](03-graph-advanced/vertex-biconnected-components/) | `done` | O(V+E) | [articulation-and-bridges](03-graph-advanced/articulation-and-bridges/) |
+| [블록-단절점 트리와 정점 삭제 질의](03-graph-advanced/block-cut-tree/) | `done` | 구축 O(V+E+T log T), 질의 O(log T) | [vertex-biconnected-components](03-graph-advanced/vertex-biconnected-components/), [lca](03-graph-advanced/lca/) |
 
 ### [기하 (Geometry)](04-geometry/)
 
@@ -77,6 +79,7 @@ summary: 구간 질의 자료구조, 고급 그래프(SCC·플로우), 문자열
 | [모스 알고리즘 (Mo's Algorithm)](06-query-techniques/mos-algorithm/) | `done` | O((n + q)√n) | [two-pointers](../lv1-elementary/04-range-techniques/two-pointers/), [sort-with-key](../lv1-elementary/02-sorting/sort-with-key/), [coordinate-compression](../lv2-intermediate/08-search-techniques/coordinate-compression/) |
 | [제곱근 분할 (Sqrt Decomposition)](06-query-techniques/sqrt-decomposition/) | `done` | 질의·갱신 O(√n) | [prefix-sum](../lv1-elementary/04-range-techniques/prefix-sum/), [lower-upper-bound](../lv1-elementary/03-binary-search/lower-upper-bound/), [time-complexity](../lv0-basics/04-io-and-complexity/time-complexity/) |
 | [중간에서 만나기 (Meet in the Middle)](06-query-techniques/meet-in-the-middle/) | `done` | O(2^(n/2) · n) | [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/), [binary-search](../lv1-elementary/03-binary-search/binary-search/), [lower-upper-bound](../lv1-elementary/03-binary-search/lower-upper-bound/) |
+| [오프라인 정렬 쿼리와 펜윅 트리](06-query-techniques/offline-sorting-queries/) | `done` | O(N log N + Q log Q + Q log N) | [fenwick-tree](01-range-query-structures/fenwick-tree/), [sweeping](../lv2-intermediate/08-search-techniques/sweeping/) |
 
 ### [고급 DP (Advanced DP)](07-dp-advanced/)
 

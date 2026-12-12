@@ -168,4 +168,4 @@ assert len(s.matroid_intersection(3, g, s.UniformMatroid(3))) == 2
 
 - 선행: [이분 매칭](../../../lv3-advanced/03-graph-advanced/bipartite-matching/), [벨만–포드](../../../lv2-intermediate/01-shortest-path/bellman-ford/), [유니온 파인드](../../../lv2-intermediate/02-graph-algorithms/union-find/)
 - 함께 보면 좋은 것: [블로섬](../blossom/) (일반 그래프의 매칭 — 이 틀로는 풀 수 없는 문제)
-- 이어서: 매트로이드 패리티와 가중치 있는 일반 매칭 (이 저장소 범위 밖)
+- 이어서: [가중 일반 매칭](../weighted-blossom/)의 최적성 증명과 비교하기
