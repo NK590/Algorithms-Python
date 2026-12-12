@@ -15,7 +15,7 @@ PYTHON_BLOCK_RE = re.compile(r"^```python[^\n]*\n(.*?)^```", flags=re.M | re.S)
 
 
 def documentation_paths():
-    return [ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md")),
+    return [ROOT / "README.md", *sorted(p for p in (ROOT / "docs").rglob("*.md") if "TEMPLATE" not in p.parts),
             *sorted(ROOT.glob("lv*/*/*/README.md"))]
 
 
