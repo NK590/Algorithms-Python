@@ -28,7 +28,7 @@ def pair_with_sum_sorted(arr: list, target):
 def count_subarrays_with_sum(arr: list, target) -> int:
     """합이 정확히 target 인 비어 있지 않은 연속 부분 배열의 개수. arr 의 원소는 모두 양수여야 한다. O(n)
 
-    오른쪽 끝(end)을 하나씩 늘리며 합이 target 을 넘으면 왼쪽 끝(start)을 줄인다.
+    오른쪽 끝(end)을 하나씩 늘리며 합이 target 을 넘으면 왼쪽 끝(start)을 오른쪽으로 옮긴다.
     """
     count = 0
     total = 0

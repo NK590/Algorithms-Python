@@ -1,4 +1,4 @@
-"""소수 p에서 최소 양의 원시근과 2의 거듭제곱 길이 NTT용 근을 찾는다."""
+"""소수 p에서 최소 양의 원시근과 지정한 위수의 단위근을 찾는다."""
 from pathlib import Path
 from runpy import run_path
 

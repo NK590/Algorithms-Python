@@ -90,7 +90,7 @@ def shortest_subarray_at_least(arr, s):            # arr 의 원소는 모두 �
     best = total = start = 0
     for end in range(len(arr)):
         total += arr[end]
-        while start <= end and total >= s:                          # 조건이 성립하는 동안 왼쪽을 줄이며 기록
+        while start <= end and total >= s:         # 조건이 성립하는 동안 왼쪽을 줄이며 기록
             length = end - start + 1
             if best == 0 or length < best:
                 best = length
@@ -130,7 +130,7 @@ assert s.count_subarrays_with_sum([1, 2, 3], 0) == 0
 
 - **음수 원소에 구간 방식 사용**: 단조성이 깨져 틀립니다. 누적 합 + 해시로 바꾸세요.
 - **정렬하지 않고 양 끝 방식**: 정렬된 배열이 전제입니다.
-- **`start`가 `end`를 넘어감**: 합이 `target`보다 크다고 `start`를 줄이다가 빈 구간이 되면(`start > end`) 합이 0이어야 합니다. 빈 구간은 답에 포함하지 않습니다. 목표가 0이면 `[1]`에서 1을 빼고 합이 0이 됩니다. 이때 구간을 세거나 다시 원소를 빼지 않도록 개수 판정과 축소 반복에 모두 `start <= end`를 넣습니다.
+- **`start`가 `end`를 넘어감**: 합이 `target`보다 커서 `start`를 오른쪽으로 옮기다가 빈 구간이 되면(`start > end`) 합이 0이어야 합니다. 빈 구간은 답에 포함하지 않습니다. 목표가 0이면 `[1]`에서 1을 빼고 합이 0이 됩니다. 이때 구간을 세거나 다시 원소를 빼지 않도록 개수 판정과 축소 반복에 모두 `start <= end`를 넣습니다.
 - **구간이 없을 때의 출력**: "조건을 만족하는 구간이 없으면 0"인지 확인하세요. 최소 길이 초깃값을 `n + 1`로 두고 마지막에 바꾸는 방법도 있습니다.
 - **같은 원소를 두 번 사용**: 두 수의 합에서 `left < right`여야 서로 다른 위치입니다.
 

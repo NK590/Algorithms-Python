@@ -59,9 +59,14 @@ status: draft
 
 핵심 코드를 발췌하고 줄마다 의도를 설명합니다. 전체 코드는 [solution.py](solution.py)에 있습니다.
 
+저장소 최상위 폴더에서 실행합니다. 아래 경로를 실제 단원으로 바꾸고, 입력과 기대값은 3절의 예제에 맞춥니다.
+
+<!-- RUNNABLE -->
 ```python
-def solve(...):
-    ...
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/NN-group/concept/solution.py")
+assert s.solve([2, 3, 5]) == 10
 ```
 
 ## 5. 복잡도와 입력 크기 가이드
@@ -71,7 +76,14 @@ def solve(...):
 
 ## 6. 자주 하는 실수
 
-- 이 알고리즘에서 특히 틀리기 쉬운 지점 (경계 조건, 초기화, 오버플로, 재귀 깊이 …)
+<details>
+<summary>반례 실험 · 작은 입력과 그럴듯해 보이는 잘못된 선택을 질문으로 적습니다.</summary>
+
+잘못된 풀이의 결과와 실제 정답을 비교하고, 어느 가정이 깨졌는지와 고치는 방법을 설명합니다.
+
+</details>
+
+경계 조건, 초기화, 오버플로, 재귀 깊이 등 구현에서 주의할 점을 정리합니다.
 
 ## 7. 변형과 응용
 
