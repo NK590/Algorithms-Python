@@ -1,4 +1,6 @@
 """Micali–Vazirani의 최단 증가 경로 단계. 직접 실행은 JSON 인자 배열 한 줄을 읽는다."""
+
+
 def phase(graph, mate):
     """극대인 최단 증가 경로 집합을 구한다. 작은 그래프용 명세 구현."""
     n = len(mate)
@@ -47,4 +49,5 @@ def solve(n, edges):
 
 if __name__ == "__main__":
     import json
+
     print(json.dumps(solve(*json.loads(input())), ensure_ascii=False))

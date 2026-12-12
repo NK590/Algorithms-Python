@@ -29,6 +29,10 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 
 같은 10만 번의 링크-컷 연산도 모양과 질의 종류에 따라 시간이 달라집니다. 단원의 기존 Python 측정에서 사슬의 고정 시작점 경로 합은 5.45초, 깊은 무작위 트리의 경로 합은 10.4초였습니다. 민-25 체의 소수 계수도 10¹⁰에서 2.05초, 10¹¹에서 11.5초였습니다. 입력 한도가 더 크다면 작은 서브태스크에서 모델과 출력을 검산하고 최대 입력에 가까운 시간·메모리를 별도로 재세요. [동적 트리 측정표](01-dynamic-trees/link-cut-tree/) · [소수 계수 측정표](03-algebra/min-25-sieve/) · [Lv5 선택 복습](../docs/reference-guide.md#lv5-선택-복습)
 
+## 구현의 범위
+
+[동적 탑 트리](01-dynamic-trees/dynamic-top-tree/)에서는 경로를 재결합할 때 가지별 지름을 갱신하는 원리를 다룹니다. 균형화가 없어 한 번에 최악 O(n)이 걸립니다. [Micali–Vazirani](02-matching-matroid/micali-vazirani/)는 최단 증가 경로 단계의 결과를 열거로 확인합니다. 큰 입력에서 일반 그래프 최대 매칭을 실험할 때는 [블로섬 구현](02-matching-matroid/blossom/solution.py)을 사용하세요. [매트로이드 패리티](02-matching-matroid/matroid-parity/)는 소수체에서 난수를 쓰므로 시행에 따라 크기를 과소평가할 수 있습니다.
+
 ## 개념 목록
 
 <!-- INDEX:START -->

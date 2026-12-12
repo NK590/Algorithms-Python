@@ -10,12 +10,28 @@ s = load_solution(__file__)
 
 
 def test_example_and_cli():
-    args = [5, [['link', 0, 1], ['link', 1, 2], ['link', 3, 4], ['link', 3, 1], ['diameter', 0], ['cut', 3, 1], ['diameter', 4]]]
+    args = [
+        5,
+        [
+            ["link", 0, 1],
+            ["link", 1, 2],
+            ["link", 3, 4],
+            ["link", 3, 1],
+            ["diameter", 0],
+            ["cut", 3, 1],
+            ["diameter", 4],
+        ],
+    ]
     expected = [3, 1]
     assert s.solve(*args) == expected
-    result = subprocess.run([sys.executable, str(Path(__file__).with_name("solution.py"))],
-                            input=json.dumps(args), capture_output=True, text=True,
-                            timeout=10, check=True)
+    result = subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("solution.py"))],
+        input=json.dumps(args),
+        capture_output=True,
+        text=True,
+        timeout=10,
+        check=True,
+    )
     assert json.loads(result.stdout) == expected
 
 

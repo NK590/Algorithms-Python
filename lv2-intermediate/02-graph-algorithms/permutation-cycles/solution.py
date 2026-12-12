@@ -1,4 +1,6 @@
 """순열의 사이클 분해. 직접 실행은 JSON 인자 배열 한 줄을 읽는다."""
+
+
 def solve(p):
     n = len(p)
     if set(p) != set(range(n)):
@@ -19,4 +21,5 @@ def solve(p):
 
 if __name__ == "__main__":
     import json
+
     print(json.dumps(solve(*json.loads(input())), ensure_ascii=False))

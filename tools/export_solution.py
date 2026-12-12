@@ -1,11 +1,12 @@
 """교재의 참고 구현을 표준 라이브러리만 사용하는 단일 파일로 출력한다."""
+
 import argparse
 import ast
-from pathlib import Path
 import re
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IMPORT_BLOCK = re.compile(r"^# bundle: ([a-z0-9-]+)\n.*?^# end bundle$", re.M | re.S)
+IMPORT_BLOCK = re.compile(r"^# bundle: ([a-z0-9-]+)\n.*?^# end bundle$", re.MULTILINE | re.DOTALL)
 
 
 def export_solution(slug: str) -> str:
@@ -17,9 +18,10 @@ def export_solution(slug: str) -> str:
         name = match[1]
         source = files[name].read_text(encoding="utf-8")
         # 공유 모듈의 실행부는 제외하고 함수, 타입, 상수와 설명은 유지한다.
-        main = next(n for n in ast.parse(source).body
-                    if isinstance(n, ast.FunctionDef) and n.name == "main")
-        lines = source.splitlines()[:main.lineno - 1]
+        main = next(
+            n for n in ast.parse(source).body if isinstance(n, ast.FunctionDef) and n.name == "main"
+        )
+        lines = source.splitlines()[: main.lineno - 1]
         return f"# {name}\n" + "\n".join(lines).rstrip()
 
     code = IMPORT_BLOCK.sub(include, files[slug].read_text(encoding="utf-8"))

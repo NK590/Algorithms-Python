@@ -10,12 +10,17 @@ s = load_solution(__file__)
 
 
 def test_example_and_cli():
-    args = [[['+', 2], ['+', 5], ['?', 1], ['-', 5], ['?', 1]]]
+    args = [[["+", 2], ["+", 5], ["?", 1], ["-", 5], ["?", 1]]]
     expected = [4, 3]
     assert s.solve(*args) == expected
-    result = subprocess.run([sys.executable, str(Path(__file__).with_name("solution.py"))],
-                            input=json.dumps(args), capture_output=True, text=True,
-                            timeout=10, check=True)
+    result = subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("solution.py"))],
+        input=json.dumps(args),
+        capture_output=True,
+        text=True,
+        timeout=10,
+        check=True,
+    )
     assert json.loads(result.stdout) == expected
 
 

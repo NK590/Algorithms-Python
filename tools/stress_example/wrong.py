@@ -1,4 +1,5 @@
 """반례 실습용 오답. 같은 값도 증가로 센다."""
+
 from bisect import bisect_right
 
 input()

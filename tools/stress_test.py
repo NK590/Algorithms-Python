@@ -1,14 +1,15 @@
 """작은 무작위 입력에서 정답 코드와 풀이를 비교하고 최초 반례를 저장한다."""
+
 import argparse
-from dataclasses import dataclass
 import json
-from pathlib import Path
 import random
 import runpy
 import subprocess
 import sys
-from time import perf_counter
+from dataclasses import dataclass
+from pathlib import Path
 from tempfile import mkdtemp
+from time import perf_counter
 
 
 @dataclass
@@ -36,8 +37,15 @@ def execute(script, data, timeout, interpreter=sys.executable, memory_mb=None):
     args.append(str(script))
     start = perf_counter()
     try:
-        proc = subprocess.run(args, input=data, capture_output=True, timeout=timeout,
-                              encoding="utf-8", errors="replace")
+        proc = subprocess.run(
+            args,
+            input=data,
+            capture_output=True,
+            timeout=timeout,
+            check=False,
+            encoding="utf-8",
+            errors="replace",
+        )
     except subprocess.TimeoutExpired:
         return Result("TLE", "", "timeout", perf_counter() - start)
     status = "OK"
@@ -82,13 +90,13 @@ def stress(args):
     module = runpy.run_path(str(args.generator))
     generate = module.get("generate")
     if not callable(generate):
-        raise ValueError("생성기에 generate(rng)가 필요합니다")
+        raise TypeError("생성기에 generate(rng)가 필요합니다")
     rng = random.Random(args.seed)
     peak = 0.0
-    for iteration in range(1, args.cases+1):
+    for iteration in range(1, args.cases + 1):
         data = generate(rng)
         if not isinstance(data, str):
-            raise ValueError("generate(rng)는 표준 입력 문자열을 반환해야 합니다")
+            raise TypeError("generate(rng)는 표준 입력 문자열을 반환해야 합니다")
         ref, got = compare(args, data)
         peak = max(peak, got.seconds)
         if got.status == "OK":
@@ -99,9 +107,14 @@ def stress(args):
         args.out.mkdir(parents=True, exist_ok=True)
         dest = Path(mkdtemp(prefix=f"{args.seed}-{iteration}-", dir=args.out))
         metadata = {**vars(args), "case": iteration, "status": got.status, "seconds": got.seconds}
-        files = {"original.in": original, "case.in": data, "expected.txt": ref.output,
-                 "actual.txt": got.output, "stderr.txt": got.error,
-                 "run.json": json.dumps(metadata, default=str, ensure_ascii=False, indent=2)}
+        files = {
+            "original.in": original,
+            "case.in": data,
+            "expected.txt": ref.output,
+            "actual.txt": got.output,
+            "stderr.txt": got.error,
+            "run.json": json.dumps(metadata, default=str, ensure_ascii=False, indent=2),
+        }
         for name, content in files.items():
             (dest / name).write_text(content, encoding="utf-8")
         print(f"{got.status} seed={args.seed} case={iteration} → {dest}")
@@ -132,7 +145,7 @@ def main(argv=None):
             p.error(f"파일이 없습니다 {script}")
     try:
         return stress(args)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, TypeError) as error:
         p.error(str(error))
 
 

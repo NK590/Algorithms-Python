@@ -70,3 +70,10 @@ python -m pytest
 - 파이썬 특유의 함정(재귀 한도, 느린 연산 등)은 [파이썬으로 PS 하기](docs/python-for-ps.md)를 참고해서 반영합니다.
 - 문서의 코드와 `solution.py`를 함께 검토하고, [알고리즘 설명을 읽는 법](docs/algorithm-reading-guide.md)의 상태·전이·정당성 순서를 사용합니다.
 - 새 문제 링크는 [사이트 이용 안내](docs/reference-guide.md)에 따라 실제 문제 식별자와 구현의 적용 범위를 확인합니다. 입력 형식이 다르면 참고 구현의 `main()`이 그대로 제출 가능하다고 설명하지 않습니다.
+
+## 단원 밖의 학습 자료를 갱신할 때
+
+- [수학 부록](docs/mathematics/)의 번호와 실제 파일을 맞춥니다. [풀이 실습](docs/worked/)에는 문제 링크, 1~10절, 기대 결과가 있는 실행 예제를 둡니다. 모의 대회와 기출 평가의 전용 문제는 제외합니다.
+- [학습 경로](docs/paths/)에는 매주 단원과 그 단원의 백준 문제 두 쌍, 복습, 4주마다 통과 기준을 적습니다. 같은 경로에서는 문제를 중복하지 않습니다.
+- [단계별 그림](docs/visuals/)의 내용은 [단계 데이터](docs/visuals/steps.json)에서 수정하고 저장소 루트에서 `python tools/gen_visuals.py`를 실행합니다. 생성되는 SVG, 목차, HTML 안의 주제 데이터를 함께 커밋합니다.
+- 새로운 구현이 다른 단원의 정의를 가져온다면 [단일 파일 내보내기](tools/export_solution.py)와 [독립 실행 검사](tools/test_export_solution.py)에도 반영합니다. 계산 규칙이 달라졌다면 [작은 입력 대조 검사](docs/debugging.md)에서 발견한 반례를 단원 테스트에 남깁니다.

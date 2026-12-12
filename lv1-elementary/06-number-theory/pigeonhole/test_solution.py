@@ -13,9 +13,14 @@ def test_example_and_cli():
     args = [[2, 4, 5]]
     expected = [0, 2]
     assert s.solve(*args) == expected
-    result = subprocess.run([sys.executable, str(Path(__file__).with_name("solution.py"))],
-                            input=json.dumps(args), capture_output=True, text=True,
-                            timeout=10, check=True)
+    result = subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("solution.py"))],
+        input=json.dumps(args),
+        capture_output=True,
+        text=True,
+        timeout=10,
+        check=True,
+    )
     assert json.loads(result.stdout) == expected
 
 

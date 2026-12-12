@@ -17,6 +17,32 @@
 3. 출력 항목과 예외 값을 맞춥니다. 1753은 도달할 수 없는 정점마다 `INF`를 출력하고, 11779는 최소 비용에 이어 경로의 도시 수와 도시 번호까지 출력합니다.
 4. 예제와 직접 만든 작은 반례로 확인합니다. 답이 여러 개인 최적화 문제에서는 만든 해가 조건을 만족하는지, 그 비용이 최적값과 일치하는지 각각 확인하세요.
 
+### JSON 예제를 백준 입력으로 바꾸기
+
+새 단원에서 입력을 JSON 배열로 적은 예는 함수의 인자를 드러내기 위한 것입니다. [K번째 최단 경로](../lv3-advanced/03-graph-advanced/kth-shortest-walk/)의 `solve(n, edges, k)`는 출발점이 0이고, [백준 1854](https://acmicpc.net/problem/1854)는 1부터 번호를 매깁니다. 내보낸 파일의 마지막 실행부를 아래와 같이 교체합니다.
+
+```python
+if __name__ == "__main__":
+    import sys
+    read = sys.stdin.buffer.readline
+    n, m, k = map(int, read().split())
+    edges = []
+    for _ in range(m):
+        u, v, w = map(int, read().split())
+        edges.append((u-1, v-1, w))
+    print(*solve(n, edges, k), sep="\n")
+```
+
+예를 들어 간선 두 개가 모두 1에서 2로 가고 비용이 각각 3, 5라면 K=2일 때 1번에는 두 번째 경로가 없고 2번의 두 번째 비용은 5입니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/kth-shortest-walk/solution.py")
+assert s.solve(2, [(0, 1, 3), (0, 1, 5)], 2) == [-1, 5]
+```
+
 ## 단원 이름을 가리고 푸는 종합 복습
 
 각 레벨의 두 문제는 서로 다른 능력을 점검합니다. **두 번째 문제는 개념별 추천 목록에 없는 문제**입니다. 먼저 지문만 읽고 어떤 입력까지 처리해야 하는지, 가장 단순한 풀이가 몇 번의 연산을 하는지 적어 보세요. 막히면 해당 문제의 힌트를 하나씩 열고 다시 풀어 봅니다.

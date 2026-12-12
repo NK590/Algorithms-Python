@@ -1,4 +1,5 @@
 """최단 경로와 선택 복원. 직접 실행은 JSON 인자 배열 한 줄을 읽는다."""
+
 from collections import deque
 
 
@@ -23,4 +24,5 @@ def solve(adj, start, end):
 
 if __name__ == "__main__":
     import json
+
     print(json.dumps(solve(*json.loads(input())), ensure_ascii=False))

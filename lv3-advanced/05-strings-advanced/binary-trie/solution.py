@@ -1,4 +1,6 @@
 """삭제 가능한 이진 트라이. 직접 실행은 JSON 인자 배열 한 줄을 읽는다."""
+
+
 def solve(ops):
     bits = max((x.bit_length() for _, x in ops), default=0) or 1
     nodes = [[-1, -1, 0]]
@@ -12,7 +14,7 @@ def solve(ops):
             raise ValueError("빈 집합")
         for i in reversed(range(bits)):
             b = (x >> i) & 1
-            v = nodes[u][1-b]
+            v = nodes[u][1 - b]
             if op == "?" and v >= 0 and nodes[v][2]:
                 b ^= 1
                 score |= 1 << i
@@ -35,4 +37,5 @@ def solve(ops):
 
 if __name__ == "__main__":
     import json
+
     print(json.dumps(solve(*json.loads(input())), ensure_ascii=False))

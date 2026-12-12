@@ -13,7 +13,7 @@ def shrink(data):
     a = list(map(int, data.split()))[1:]
     if len(a) > 1:
         for i in range(len(a)):
-            yield encode(a[:i] + a[i+1:])
+            yield encode(a[:i] + a[i + 1 :])
     for i, x in enumerate(a):
         if x > 1:
-            yield encode([*a[:i], 1, *a[i+1:]])
+            yield encode([*a[:i], 1, *a[i + 1 :]])

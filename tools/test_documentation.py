@@ -34,7 +34,7 @@ def test_blind_review_problems_are_separate_from_practice():
         second = re.search(r"^\*\*2번\*\* (.+)$", section, flags=re.M)
         assert second and problem_ids(second[1]), "각 레벨의 두 번째 복습 문제를 확인하세요"
         held_out.update(problem_ids(second[1]))
-    for path in ROOT.glob("lv*/*/*/problems.md"):
+    for path in [*ROOT.glob("lv*/*/*/problems.md"), *ROOT.glob("docs/worked/*.md"), *ROOT.glob("docs/paths/*.md")]:
         overlap = held_out & problem_ids(path.read_text(encoding="utf-8"))
         assert not overlap, f"{path.relative_to(ROOT)}: 종합 평가에서 처음 풀어야 할 문제 {sorted(overlap)}"
 
@@ -96,7 +96,7 @@ def test_mock_contests_have_separate_problems_and_hidden_solutions():
                 assert closing and "<details>" not in body and body.strip()
 
     earlier = [ROOT / "docs/reference-guide.md", ROOT / "docs/contest-review.md",
-               *ROOT.glob("lv*/*/*/problems.md")]
+               *ROOT.glob("docs/worked/*.md"), *ROOT.glob("docs/paths/*.md"), *ROOT.glob("lv*/*/*/problems.md")]
     for path in earlier:
         ids = set(re.findall(r"acmicpc\.net/problem/(\d+)", path.read_text(encoding="utf-8")))
         assert not seen & ids, f"{path.relative_to(ROOT)}: 모의 대회 문제 {sorted(seen & ids)}"
@@ -142,3 +142,21 @@ def test_weekly_paths(name, weeks):
             assert target not in ids
             ids.add(target)
     assert len(ids) == 2*weeks
+
+
+def test_math_appendix_numbering():
+    folder = ROOT / "docs" / "mathematics"
+    text = (folder / "README.md").read_text()
+    numbers = re.findall(r"^\| \[(\d+)\.", text, re.M)
+    assert list(map(int, numbers)) == list(range(1, 11))
+    assert {folder / link for link in LINK_RE.findall(text)} == set(folder.glob("*.md")) - {folder / "README.md"}
+
+
+def test_boj_practice_labels_are_consistent():
+    names = {}
+    count = 0
+    for page in ROOT.glob("lv*/*/*/problems.md"):
+        for no, title in re.findall(r"\[(?:백준|BOJ) (\d+) (.*?)\]\(", page.read_text()):
+            assert names.setdefault(no, title) == title, (page, no, names[no], title)
+            count += 1
+    assert len(names) >= 800 and count >= 1000
