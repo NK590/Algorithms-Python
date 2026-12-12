@@ -100,3 +100,11 @@ def test_mock_contests_have_separate_problems_and_hidden_solutions():
     for path in earlier:
         ids = set(re.findall(r"acmicpc\.net/problem/(\d+)", path.read_text(encoding="utf-8")))
         assert not seen & ids, f"{path.relative_to(ROOT)}: 모의 대회 문제 {sorted(seen & ids)}"
+
+
+def test_problem_guide_links_to_all_chapters():
+    guide = ROOT / "docs/problem-to-algorithm.md"
+    links = { (guide.parent / link).resolve() for link in LINK_RE.findall(guide.read_text(encoding="utf-8"))
+              if link.startswith("../lv") }
+    missing = [p.parent.name for p in ROOT.glob("lv*/*/*/README.md") if p.parent not in links]
+    assert not missing, f"문제 신호 가이드에서 빠진 단원 {missing}"

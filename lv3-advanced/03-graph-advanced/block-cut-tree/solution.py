@@ -1,10 +1,13 @@
 """모든 원래 정점을 보존하는 확장 블록-단절점 숲과 정점 삭제 질의."""
+import sys
+
+# bundle: vertex-biconnected-components
 from pathlib import Path
 from runpy import run_path
-import sys
 
 _group = Path(__file__).resolve().parents[1]
 blocks = run_path(str(_group / "vertex-biconnected-components/solution.py"))["blocks"]
+# end bundle
 
 
 def block_cut_forest(n, edges):

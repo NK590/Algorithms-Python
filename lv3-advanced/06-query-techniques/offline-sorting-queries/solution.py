@@ -1,10 +1,13 @@
 """정적 수열에서 구간 [l,r)의 k 초과 개수. 직접 실행은 백준 13537."""
+import sys
+
+# bundle: fenwick-tree
 from pathlib import Path
 from runpy import run_path
-import sys
 
 _path = Path(__file__).resolve().parents[2] / "01-range-query-structures/fenwick-tree/solution.py"
 FenwickTree = run_path(str(_path))["FenwickTree"]
+# end bundle
 
 
 def count_greater(values, queries):

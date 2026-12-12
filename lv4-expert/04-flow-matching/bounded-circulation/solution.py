@@ -1,11 +1,14 @@
 """간선 하한·상한과 정점별 순공급을 만족하는 정수 유량을 복원한다. CLI는 백준 20135 형식이다."""
+import sys
+
+# bundle: dinic
 from pathlib import Path
 from runpy import run_path
-import sys
 
 # 교재에서는 Lv3의 잔여 그래프와 간선별 유량 복원 구현을 함께 사용한다.
 _dinic_path = Path(__file__).resolve().parents[3] / "lv3-advanced/03-graph-advanced/dinic/solution.py"
 Dinic = run_path(str(_dinic_path))["Dinic"]
+# end bundle
 
 
 def feasible_flow(supply: list[int], edges: list[tuple[int, int, int, int]]) -> list[int] | None:

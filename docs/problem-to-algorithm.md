@@ -157,7 +157,7 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 |---|---|
 | 구간 합을 여러 번 묻는다 (값이 바뀌지 않는다) | [누적 합](../lv1-elementary/04-range-techniques/prefix-sum/), [2차원 누적 합](../lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/) |
 | 직사각형마다 일정한 값을 더하고, 갱신이 끝난 뒤 각 칸의 값이나 특정 횟수만큼 덮인 넓이를 묻는다 | [2차원 차분 배열](../lv1-elementary/04-range-techniques/two-dimensional-difference-array/) |
-| 구간 합/최솟값을 묻고 값도 계속 바뀐다 | [세그먼트 트리](../lv3-advanced/01-range-query-structures/segment-tree/), [펜윅 트리](../lv3-advanced/01-range-query-structures/fenwick-tree/) |
+| 점 대입과 구간 합을 묻는다. 임의 대입 후 최솟값은 세그먼트 트리를 쓴다 | [세그먼트 트리](../lv3-advanced/01-range-query-structures/segment-tree/), [펜윅 트리](../lv3-advanced/01-range-query-structures/fenwick-tree/) |
 | 구간 전체에 같은 값을 더하거나 바꾼다 | [느리게 갱신되는 세그먼트 트리](../lv3-advanced/01-range-query-structures/lazy-propagation/) |
 | 값이 바뀌지 않는 배열의 구간 최솟값 | [희소 배열](../lv3-advanced/01-range-query-structures/sparse-table/) |
 | 구간의 `k`번째 수 / 구간 안의 값 개수 | [웨이블릿 트리](../lv4-expert/03-advanced-data-structures/wavelet-tree/), [퍼시스턴트 세그먼트 트리](../lv4-expert/03-advanced-data-structures/persistent-segment-tree/), [머지 소트 트리](../lv4-expert/03-advanced-data-structures/merge-sort-tree/) |
@@ -250,3 +250,48 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 - 제한을 다시 읽습니다. 입력 크기가 풀이를 알려 주는 경우가 많습니다.
 - 문제를 **그래프 / DP / 정렬 후 탐색** 중 하나로 바꿔서 볼 수 없는지 생각합니다.
 - 작은 입력에서 브루트 포스 결과와 내 풀이를 비교하는 **스트레스 테스트**를 만들어 반례를 찾습니다. 이 저장소의 `test_solution.py`가 같은 방식입니다.
+
+## 추가 선택 기준
+
+| 조건 | 단원 |
+|---|---|
+| 위치로 직접 읽거나 원소를 끼워 넣는다 | [Lv0 · Array (배열)](../lv0-basics/01-data-structures/array/) |
+| 글자별 개수와 대칭을 확인한다 | [Lv0 · String Basics (문자열 기초)](../lv0-basics/01-data-structures/string-basics/) |
+| 격자를 90도 돌리거나 행과 열을 교환한다 | [Lv0 · Two-dimensional Array (2차원 배열)](../lv0-basics/01-data-structures/two-dimensional-array/) |
+| 진수 표기를 바꾼다 | [Lv0 · Base Conversion (진법 변환)](../lv0-basics/02-number-theory/base-conversion/) |
+| 배수나 약수의 목록이 필요하다 | [Lv0 · Divisors and Multiples (약수와 배수)](../lv0-basics/02-number-theory/divisors-and-multiples/) |
+| 나머지를 유지하며 덧셈·곱셈한다 | [Lv0 · Modular Arithmetic (나머지 연산)](../lv0-basics/02-number-theory/modular-arithmetic/) |
+| 작은 집합에서 순서나 조합을 모두 시도한다 | [Lv0 · Permutations and Combinations (순열과 조합 나열)](../lv0-basics/03-brute-force/permutations-and-combinations/) |
+| 여러 줄을 빠르게 읽고 결과를 모아 출력한다 | [Lv0 · Fast I/O (빠른 입출력)](../lv0-basics/04-io-and-complexity/fast-io/) |
+| 입력 크기로 반복 횟수의 한계를 추정한다 | [Lv0 · Time Complexity (시간 복잡도와 빅오)](../lv0-basics/04-io-and-complexity/time-complexity/) |
+| 규칙에 따라 매 턴의 상태를 그대로 바꾼다 | [Lv0 · Implementation and Simulation (구현·시뮬레이션)](../lv0-basics/05-implementation/simulation/) |
+| 문자열을 나누고 다시 결합한다 | [Lv0 · String Processing (문자열 처리)](../lv0-basics/05-implementation/string-processing/) |
+| 크기가 작은 같은 형태의 문제로 줄인다 | [Lv0 · Recursion Basics (재귀 함수의 구조)](../lv0-basics/06-recursion/recursion-basics/) |
+| 노드 위치를 알고 연결을 바꾼다 | [Lv1 · Linked List (연결 리스트)](../lv1-elementary/01-data-structures/linked-list/) |
+| 중복을 없애거나 출현 빈도를 기록한다 | [Lv1 · Set and Dict (집합과 딕셔너리 활용)](../lv1-elementary/01-data-structures/set-and-dict/) |
+| 이웃한 두 값의 교환 과정을 추적한다 | [Lv1 · Bubble Sort (버블 정렬)](../lv1-elementary/02-sorting/bubble-sort/) |
+| 힙에서 하나씩 꺼내 정렬한다 | [Lv1 · Heap Sort (힙 정렬)](../lv1-elementary/02-sorting/heap-sort/) |
+| 거의 정렬된 앞부분에 새 값을 끼운다 | [Lv1 · Insertion Sort (삽입 정렬)](../lv1-elementary/02-sorting/insertion-sort/) |
+| 두 정렬 구간을 합치거나 역전 수를 센다 | [Lv1 · Merge Sort (병합 정렬)](../lv1-elementary/02-sorting/merge-sort/) |
+| 피벗 양쪽으로 분할한다 | [Lv1 · Quick Sort (퀵 정렬)](../lv1-elementary/02-sorting/quick-sort/) |
+| 남은 최솟값을 찾아 앞으로 보낸다 | [Lv1 · Selection Sort (선택 정렬)](../lv1-elementary/02-sorting/selection-sort/) |
+| 여러 정렬 기준과 동률 순서가 주어진다 | [Lv1 · Sorting in Practice (정렬 활용)](../lv1-elementary/02-sorting/sort-with-key/) |
+| 정점과 간선을 어떤 형식으로 저장할지 정한다 | [Lv1 · Graph (그래프)](../lv1-elementary/05-graph-basics/graph/) |
+| 격자에서 이웃 칸의 연결을 찾는다 | [Lv1 · Grid Search (격자 탐색)](../lv1-elementary/05-graph-basics/grid-search/) |
+| 이전 선택을 이용해 최적 부분 수열을 만든다 | [Lv1 · DP Practice (1차원·2차원 DP 연습)](../lv1-elementary/07-algorithm-paradigms/dp-practice/) |
+| 대기 시간이나 합병 순서를 최적화한다 | [Lv1 · Greedy Patterns (대표 그리디 유형)](../lv1-elementary/07-algorithm-paradigms/greedy-patterns/) |
+| 작은 원판 묶음의 이동을 재사용한다 | [Lv1 · Tower of Hanoi (하노이의 탑)](../lv1-elementary/08-recursion/tower-of-hanoi/) |
+| 키 순서대로 삽입·삭제하고 이웃 키를 찾는다 | [Lv2 · Binary Search Tree (이진 탐색 트리)](../lv2-intermediate/03-trees/binary-search-tree/) |
+| 합의 가능 여부만 필요하고 합 범위가 작다 | [Lv2 · 비트셋 DP와 양팔저울](../lv2-intermediate/04-dynamic-programming/bitset-dp/) |
+| 큰 지수의 거듭제곱을 구한다 | [Lv2 · Fast Exponentiation (빠른 거듭제곱)](../lv2-intermediate/05-divide-and-conquer/fast-exponentiation/) |
+| N과 서로소인 양의 정수를 N까지 센다 | [Lv2 · Euler's Phi Function (오일러 피 함수, Euler's Totient Function)](../lv2-intermediate/06-number-theory/euler-phi/) |
+| 정점 하나를 차단하는 독립 질의를 반복한다 | [Lv3 · 블록-단절점 트리와 정점 삭제 질의](../lv3-advanced/03-graph-advanced/block-cut-tree/) |
+| 무방향 그래프에서 정점을 공유하는 블록을 찾는다 | [Lv3 · 정점 이중 연결 요소 (BCC)](../lv3-advanced/03-graph-advanced/vertex-biconnected-components/) |
+| 법과 서로소인 밑의 거듭제곱에서 지수를 복원한다 | [Lv4 · 이산 로그 (Baby-step Giant-step)](../lv4-expert/01-number-theory/discrete-logarithm/) |
+| 소수 법에서 정해진 위수의 단위근을 구한다 | [Lv4 · 원시근과 단위근](../lv4-expert/01-number-theory/primitive-root/) |
+| 점 대입과 직사각형 합이 섞인다 | [Lv4 · 2차원 세그먼트 트리](../lv4-expert/03-advanced-data-structures/segment-tree-2d/) |
+| 원형 문자열을 대표하는 최소 회전을 구한다 | [Lv4 · 순환 문자열의 최소 표현](../lv4-expert/05-strings/minimum-rotation/) |
+| 고정된 점 집합에 최근접점 질의를 반복한다 | [Lv4 · KD 트리와 최근접점 탐색](../lv4-expert/07-geometry/kd-tree/) |
+| 온라인으로 숲의 간선을 바꾸며 성분 합을 묻는다 | [Lv5 · 오일러 투어 트리 (Euler Tour Tree)](../lv5-master/01-dynamic-trees/euler-tour-tree/) |
+| 이분 제약이 없는 짝짓기의 가중치 합을 최대화한다 | [Lv5 · 가중 일반 매칭과 원시-쌍대 블로섬](../lv5-master/02-matching-matroid/weighted-blossom/) |
+| 외접원 내부가 비어 있는 평면 삼각형을 찾는다 | [Lv5 · 델로네 삼각분할 (Bowyer–Watson)](../lv5-master/05-geometry/delaunay-triangulation/) |

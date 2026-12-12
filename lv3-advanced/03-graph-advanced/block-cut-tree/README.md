@@ -38,6 +38,8 @@ status: done
 
 ## 4. 구현
 
+저장소 루트에서 `python tools/export_solution.py block-cut-tree > submit.py`를 실행하면 필요한 정의까지 한 파일로 묶입니다. 문제별 입출력은 아래 형식을 확인하세요.
+
 `RemovalQueries`는 이진 점프 표를 한 번 만듭니다. 직접 실행은 N M Q, 0 기반 무방향 간선 M쌍, u v x 질의 Q개를 받아 1 또는 0을 출력합니다. 단일 파일에는 [blocks 함수](../vertex-biconnected-components/solution.py)도 포함하세요.
 
 [참고 구현](solution.py) · [비교 테스트](test_solution.py)

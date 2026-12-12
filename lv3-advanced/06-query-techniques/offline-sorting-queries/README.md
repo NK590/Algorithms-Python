@@ -44,6 +44,8 @@ status: done
 
 ## 4. 구현
 
+저장소 루트에서 `python tools/export_solution.py offline-sorting-queries > submit.py`를 실행하면 필요한 정의까지 한 파일로 묶입니다. 문제별 입출력은 아래 형식을 확인하세요.
+
 인덱스는 0부터, 오른쪽 끝은 제외합니다. 직접 실행은 백준 13537 형식입니다. 단일 파일 제출 시 맨 위의 파일 로딩을 [FenwickTree 정의](../../01-range-query-structures/fenwick-tree/solution.py)로 교체하세요.
 
 [참고 구현](solution.py) · [비교 테스트](test_solution.py)
