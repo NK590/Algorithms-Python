@@ -93,15 +93,15 @@ def partition_min_cost(n: int, cost: Callable[[int, int], int], k: int) -> int:
         raise ValueError("1 ≤ k ≤ n 이어야 합니다")
 
     def evaluate(lam: int) -> tuple[int, int]:
-        best: list[tuple[int, int]] = [(0, 0)] + [(10**30, 0)] * n  # (비용 + lam·구간 수, 구간 수)
+        best: list[tuple[int, int]] = [(0, 0)]  # (비용 + lam·구간 수, 구간 수)
         for i in range(1, n + 1):
-            candidate = (10**30, 0)
-            for j in range(i):
+            candidate = (cost(0, i) + lam, 1)  # 첫 구간 하나로 덮는 실제 후보
+            for j in range(1, i):
                 value = best[j][0] + cost(j, i) + lam
                 # 동점이면 구간 수가 많은 쪽: (값, -개수) 가 작은 쪽을 고른다
                 if (value, -(best[j][1] + 1)) < (candidate[0], -candidate[1]):
                     candidate = (value, best[j][1] + 1)
-            best[i] = candidate
+            best.append(candidate)
         return best[n]
 
     bound = max(cost(0, n), sum(cost(i, i + 1) for i in range(n))) + 1

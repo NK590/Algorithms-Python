@@ -26,7 +26,7 @@ def pair_with_sum_sorted(arr: list, target):
 
 
 def count_subarrays_with_sum(arr: list, target) -> int:
-    """합이 정확히 target 인 연속 부분 배열의 개수. arr 의 원소는 모두 양수여야 한다. O(n)
+    """합이 정확히 target 인 비어 있지 않은 연속 부분 배열의 개수. arr 의 원소는 모두 양수여야 한다. O(n)
 
     오른쪽 끝(end)을 하나씩 늘리며 합이 target 을 넘으면 왼쪽 끝(start)을 줄인다.
     """
@@ -38,19 +38,19 @@ def count_subarrays_with_sum(arr: list, target) -> int:
         while total > target and start <= end:
             total -= arr[start]
             start += 1
-        if total == target:
+        if start <= end and total == target:
             count += 1
     return count
 
 
 def shortest_subarray_at_least(arr: list, s) -> int:
-    """합이 s 이상인 연속 부분 배열 중 가장 짧은 것의 길이. 없으면 0. arr 의 원소는 모두 양수여야 한다. O(n)"""
+    """합이 s 이상인 비어 있지 않은 연속 부분 배열 중 가장 짧은 것의 길이. 없으면 0. arr 의 원소는 모두 양수여야 한다. O(n)"""
     best = 0
     total = 0
     start = 0
     for end in range(len(arr)):
         total += arr[end]
-        while total >= s:  # 조건을 만족하는 동안 왼쪽을 줄여 가며 최소 길이를 갱신한다
+        while start <= end and total >= s:  # 조건을 만족하는 동안 왼쪽을 줄여 가며 최소 길이를 갱신한다
             length = end - start + 1
             if best == 0 or length < best:
                 best = length

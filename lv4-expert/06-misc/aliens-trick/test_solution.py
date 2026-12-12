@@ -172,3 +172,12 @@ def test_main_interval_division_format(monkeypatch, capsys):
     monkeypatch.setattr("sys.stdin", io.StringIO("3 2\n2 2 2\n"))  # 인접이 허용되면 6, 허용되지 않으면 2 + 2 = 4: main 은 인접하지 않은 구간
     solution.main()
     assert capsys.readouterr().out == "4\n"
+
+
+def test_partition_cost_has_no_fixed_upper_limit():
+    def cost(left, right):
+        return 10**30 * (right - left) ** 2
+
+    assert solution.partition_min_cost(2, cost, 1) == 4 * 10**30
+    for k in range(1, 6):
+        assert solution.partition_min_cost(5, cost, k) == solution.partition_min_cost_dp(5, cost, k)

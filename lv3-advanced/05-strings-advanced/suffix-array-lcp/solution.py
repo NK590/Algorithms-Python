@@ -90,7 +90,7 @@ def longest_common_substring(a: str, b: str) -> str:
 
 def find_occurrences(s: str, sa: list[int], pattern: str) -> list[int]:
     """pattern 이 s 에서 시작하는 모든 위치(오름차순). 접미사를 pattern 길이로 자른 것은 sa 순서에서도 정렬되어 있으므로,
-    pattern 과 같은 것들의 구간 [low, high) 을 이진 탐색 두 번으로 찾는다. O(m log n)."""
+    pattern 과 같은 것들의 구간 [low, high) 을 이진 탐색 두 번으로 찾는다. 탐색 O(m log n), 일치 위치 k개를 복사하고 정렬하는 데 최악 O(k log(k+1))."""
     if not pattern:
         return []
     m = len(pattern)

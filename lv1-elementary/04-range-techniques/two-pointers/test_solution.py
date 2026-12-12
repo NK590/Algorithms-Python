@@ -30,7 +30,7 @@ def test_count_subarrays_with_sum_matches_brute_force():
     rng = random.Random(1)
     for _ in range(600):
         arr = [rng.randint(1, 5) for _ in range(rng.randint(0, 12))]
-        target = rng.randint(1, 15)
+        target = rng.randint(-2, 15)
         expected = sum(sum(arr[i:j]) == target for i in range(len(arr)) for j in range(i + 1, len(arr) + 1))
         assert solution.count_subarrays_with_sum(arr, target) == expected, (arr, target)
 
@@ -39,7 +39,7 @@ def test_shortest_subarray_at_least_matches_brute_force():
     rng = random.Random(2)
     for _ in range(600):
         arr = [rng.randint(1, 5) for _ in range(rng.randint(0, 12))]
-        s = rng.randint(1, 20)
+        s = rng.randint(-2, 20)
         lengths = [j - i for i in range(len(arr)) for j in range(i + 1, len(arr) + 1) if sum(arr[i:j]) >= s]
         assert solution.shortest_subarray_at_least(arr, s) == (min(lengths) if lengths else 0), (arr, s)
 
@@ -69,3 +69,10 @@ def test_main(monkeypatch, capsys):
     monkeypatch.setattr("sys.stdin", io.StringIO("5 5\n1 2 3 2 3\n"))
     solution.main()
     assert capsys.readouterr().out.strip() == "3"
+
+
+def test_windows_must_be_nonempty():
+    for target in (0, -1):
+        assert solution.count_subarrays_with_sum([1, 2, 3], target) == 0
+        assert solution.shortest_subarray_at_least([1], target) == 1
+        assert solution.shortest_subarray_at_least([], target) == 0
