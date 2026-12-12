@@ -118,6 +118,21 @@ class TwoSat:
 - 편의 메서드: `force(i, value)`, `add_implication(i, a, j, b)`, `add_equal(i, j)`, `add_not_equal(i, j)`.
 - 직접 실행하면 `N M`과 `M`개의 절 `a b`(= `a ∨ b`, 변수는 1부터, 음수는 부정)를 받아 만족 가능하면 `1`과 각 변수의 값(0/1)을, 아니면 `0`을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/two-sat/solution.py")
+f = s.TwoSat(1)
+f.force(0, True)
+f.force(0, False)
+assert f.solve() is None
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 정점 `2N`개, 간선 `2M`개에서 SCC 한 번이라 **시간 O(N + M)**, **공간 O(N + M)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

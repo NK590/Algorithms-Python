@@ -136,6 +136,21 @@ class PersistentSegmentTree:
 - `KthSmallest(values)`: 정적 배열에서 `kth(l, r, k)`(반열린 `[l, r)`, `k`는 1부터), `count_less`, `count_at_most`.
 - 직접 실행하면 구간 k번째 값 예제 형식 — `N M`, 수열, `M`개의 `i j k`(1부터) — 을 받아 `a[i..j]`의 `k`번째로 작은 값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/03-advanced-data-structures/persistent-segment-tree/solution.py")
+a = s.PersistentArray([1, 2])
+base = a.initial_version
+v = a.set(base, 1, 7)
+assert a.get(base, 1) == 2 and a.get(v, 1) == 7
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 갱신·질의 모두 `O(log n)`. 노드는 갱신 한 번에 `⌈log₂ n⌉ + 1`개씩 늘어 `n`번 갱신하면 `O(n log n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

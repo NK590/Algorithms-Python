@@ -91,6 +91,18 @@ def hanoi_moves_detailed(n, source=1, spare=2, target=3):
 - `hanoi_iterative(n)`: 재귀 없이 같은 이동을 만듭니다. 번갈아 ① 가장 작은 원판을 정해진 방향으로 한 칸(n이 홀수면 1→3→2→1, 짝수면 1→2→3→1) ② 작은 원판이 없는 두 기둥 사이에서 가능한 유일한 이동. 테스트가 재귀 결과와 같음을 확인합니다.
 - 직접 실행하면 `N`을 받아 이동 횟수를 출력하고, N ≤ 20이면 이동 순서도 한 줄씩 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/08-recursion/tower-of-hanoi/solution.py")
+assert s.hanoi_count(3) == 7
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(2ⁿ)**: 이동을 모두 출력해야 하므로 이보다 줄일 수 없습니다. **공간은 O(n)**(재귀 깊이)입니다. 이동 목록을 저장하면 O(2ⁿ).

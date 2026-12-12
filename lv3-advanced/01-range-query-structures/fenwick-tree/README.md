@@ -135,6 +135,18 @@ class FenwickTree:
 - `count_inversions(numbers)`, `count_smaller_after(numbers)`: 좌표 압축 + 개수 세기.
 - 직접 실행하면 `N M K`, `N`개의 수, `M + K`개의 질의(`1 b c`: `b`번째 수를 `c`로, `2 b c`: `b`부터 `c`번째까지의 합)를 받아 합 질의의 결과를 출력합니다 (1부터).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/01-range-query-structures/fenwick-tree/solution.py")
+assert s.count_inversions([3, 1, 2]) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 점 갱신·접두사 합·구간 합·`find_kth` 모두 **O(log n)**, 구축은 `O(n)`(`from_list`). 2차원은 **O(log R · log C)**. **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

@@ -123,6 +123,18 @@ def extend(self, ch):
 - 간선은 상태마다 딕셔너리라 알파벳이 커도 되고 정수 리스트도 됩니다. 출현 횟수와 `len` 순서 같은 계산 결과는 캐시하고 `extend` 때 무효화합니다.
 - 직접 실행하면 서로 다른 부분 문자열 개수 예제 형식 — 문자열 하나 — 를 받아 서로 다른 (비어 있지 않은) 부분 문자열의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/05-strings/suffix-automaton/solution.py")
+assert s.count_distinct_substrings("aba") == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 만들기 `O(n)` (알파벳 크기가 상수일 때, 딕셔너리 간선이면 기대 `O(n)`). 상태 `≤ 2n − 1`, 간선 `≤ 3n − 4`. 패턴 질의 `O(|패턴|)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

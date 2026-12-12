@@ -139,6 +139,21 @@ class Dinic:
 - 경로를 하나 찾아 흘린 뒤 `s`에서 다시 시작해도 포인터가 남아 있어 낭비가 없다. 재귀를 쓰지 않아 정점이 많은 긴 경로에서도 안전하다.
 - 직접 실행하면 `N`과 `N`개의 파이프 `u v c`(정점은 알파벳 대소문자, 양방향)를 받아 `A`에서 `Z`까지의 최대 유량을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/dinic/solution.py")
+g = s.Dinic(3)
+g.add_edge(0, 1, 5)
+g.add_edge(1, 2, 3)
+assert g.max_flow(0, 2) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V²E)** (일반), 용량이 정수이고 모두 1이면 훨씬 빠르다. **공간 O(V + E)**. 실제로는 이 한계보다 훨씬 빠르게 끝나는 입력이 대부분이다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

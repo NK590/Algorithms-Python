@@ -158,6 +158,18 @@ def split_array_min_largest_sum(numbers, parts):    # 최댓값의 최소화
 - 두 템플릿(`first_true`, `last_true`)만 외우면 됩니다. **닫힌 구간 `[lo, hi]`와 `lo <= hi` 반복**으로 통일하면 경계 실수가 줄어듭니다.
 - `max_cutter_height`(나무 자르기), `max_min_distance`(공유기 설치), `min_time_to_finish`(입국 심사)도 같은 틀입니다. 직접 실행하면 `K N`과 `K`개의 랜선 길이를 받아 `N`개 이상 만들 수 있는 최대 길이를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/08-search-techniques/parametric-search/solution.py")
+assert s.max_cable_length([8, 7], 3) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(C · log R)**: `C`는 판정 한 번의 비용(보통 `O(n)`), `R`은 답의 범위 크기. **공간 O(1)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

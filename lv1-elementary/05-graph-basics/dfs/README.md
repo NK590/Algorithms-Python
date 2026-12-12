@@ -105,6 +105,19 @@ def dfs_iterative(adj, start):
 
 `dfs_times`(발견·종료 시각), `reachable`, `has_path`도 있습니다. 직접 실행하면 `V E S`와 간선을 받아 S에서 시작한 DFS 순서를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/05-graph-basics/dfs/solution.py")
+g = [[1, 2], [2, 3], [], []]
+assert s.dfs_iterative(g, 0) == s.dfs_recursive(g, 0) == [0, 1, 2, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V + E)**: 정점은 한 번씩, 간선은 (무방향이면 양쪽에서) 훑습니다.

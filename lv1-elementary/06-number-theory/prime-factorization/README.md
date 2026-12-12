@@ -96,6 +96,18 @@ def factorize(n):
 
 `d`를 2, 3, 5, 7, 9, …처럼 홀수만 돌려도 되지만(2를 먼저 처리), 성능은 두 배쯤만 달라져서 이 폴더는 단순한 형태를 택했습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/06-number-theory/prime-factorization/solution.py")
+assert s.factorize(60) == [2, 2, 3, 5]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(√n)**, 공간 O(1) (소인수 목록 제외). 시도 횟수는 최악에 `√n`이고, 마지막에 남는 큰 소수가 최악의 입력입니다.

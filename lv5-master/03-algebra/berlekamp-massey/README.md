@@ -99,6 +99,18 @@ def berlekamp_massey(seq, mod):
 - `extend(seq, count, mod)`: 점화식을 찾아 항을 `count`개 더 이어 쓴다.
 - 직접 실행하면 점화식 복원 예제 형식 — `N`, 이어서 `a₀ … a_{N−1}` — 을 받아 `L`과 `c₁ … c_L`을 출력합니다 (`mod = 998244353`).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/03-algebra/berlekamp-massey/solution.py")
+assert s.berlekamp_massey([0, 1, 1, 2, 3, 5, 8, 13], 101) == [1, 1]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 항 하나에 `O(L)`번의 곱셈 → 전체 `O(n·L) ⊆ O(n²)`. 메모리 `O(n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

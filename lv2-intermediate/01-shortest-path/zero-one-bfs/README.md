@@ -101,6 +101,18 @@ def zero_one_bfs(graph, start):
 - 직접 실행하면 알고스팟 형식(`M N`, 이어서 N줄의 0/1 문자열)을 받아 최소로 부숴야 하는 벽의 수를 출력합니다.
 - 덱에서 꺼낼 때 낡은 항목을 따로 걸러 내지 않아도 됩니다. 이미 줄일 것이 없어 갱신이 일어나지 않을 뿐입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/01-shortest-path/zero-one-bfs/solution.py")
+assert s.zero_one_bfs([[(1, 1), (2, 0)], [], [(1, 0)]], 0) == [0, 0, 0]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V+E)**, **공간 O(V)**. 힙이 없으니 다익스트라의 `log V`가 사라집니다.

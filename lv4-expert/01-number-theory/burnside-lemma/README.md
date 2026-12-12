@@ -132,6 +132,18 @@ def necklaces(n, k):
 - `count_unlabeled_graphs(n)`: `n!`개의 정점 순열이 쌍에 작용. `brute_force_orbits(group, n, colors)`: 모든 색칠의 대표를 직접 세는 기준 구현.
 - 직접 실행하면 `n k`를 받아 구슬 `n`개를 `k`색으로 꿴 목걸이의 수(회전만)와 팔찌의 수(회전 + 뒤집기)를 두 줄로 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/01-number-theory/burnside-lemma/solution.py")
+assert s.necklaces(3, 2) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 일반 군: 시간 `O(|G| · n)` (각 원소의 순환 수 세기), 공간 `O(|G| · n)`. 목걸이·팔찌: 약수의 개수 `d(n)`번의 거듭제곱 (`n`을 소인수분해한 뒤). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

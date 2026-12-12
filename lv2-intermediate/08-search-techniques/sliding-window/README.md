@@ -158,6 +158,18 @@ def longest_unique_substring(s):              # 가변 길이
 - `window_max`/`window_min`은 `i < k − 1`인 앞부분에서는 더 짧은 창의 값을 돌려줍니다. 완전한 창만 보려면 `result[k-1:]`.
 - 직접 실행하면 `N L`과 수열을 받아 각 `i`에 대해 최근 `L`개(앞부분은 더 적게)의 최솟값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/08-search-techniques/sliding-window/solution.py")
+assert s.window_max([4, 1, 3, 2], 2) == [4, 4, 3, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n)**: 각 원소가 창에 한 번 들어가고 한 번 나갑니다. **공간 O(k)**(덱·딕셔너리 크기). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

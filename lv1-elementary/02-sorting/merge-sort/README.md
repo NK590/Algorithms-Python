@@ -113,6 +113,18 @@ def merge_sort(arr):
 - `count_inversions(arr)`는 합치는 단계에 `count += len(left) - i` 한 줄을 더한 같은 구조입니다.
 - 직접 실행하면 `N`과 N개의 정수(한 줄에 하나)를 입력받아 정렬한 결과를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/02-sorting/merge-sort/solution.py")
+assert s.merge_sort([3, 1, 2, 1]) == [1, 1, 2, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 배열을 절반씩 나누므로 깊이가 log n이고, 각 깊이에서 합치는 비용의 합이 n입니다. 점화식으로는 T(n) = 2T(n/2) + O(n) = **O(n log n)** 이며, 입력 모양과 상관없이 최악·평균·최선이 같습니다.

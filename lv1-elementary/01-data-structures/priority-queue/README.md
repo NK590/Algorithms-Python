@@ -85,6 +85,18 @@ heapq.heappush(heap, (cost, node))     # (우선순위, 값)
 cost, node = heapq.heappop(heap)       # 가장 작은 우선순위
 ```
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/priority-queue/solution.py")
+assert s.kth_largest([5, 5, 1], 2) == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `push`, `pop` **O(log n)**, `peek` O(1), 리스트에서 힙 만들기 O(n), 공간 O(n)입니다.

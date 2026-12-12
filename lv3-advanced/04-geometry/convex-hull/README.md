@@ -127,6 +127,18 @@ def convex_hull(points, keep_collinear=False):
 - `rotating_calipers_diameter(points)`: `(거리의 제곱, 점 p, 점 q)`.
 - 직접 실행하면 `N`과 `N`개의 점 `x y`를 받아 볼록 껍질을 이루는 점의 수(변 위의 점 제외)를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/04-geometry/convex-hull/solution.py")
+assert len(s.convex_hull([(0, 0), (1, 0), (2, 0), (0, 2)])) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n log n)** (정렬이 지배적), **공간 O(n)**. 회전하는 캘리퍼스는 껍질이 이미 있으면 **O(h)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

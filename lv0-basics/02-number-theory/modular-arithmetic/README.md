@@ -92,6 +92,18 @@ def fibonacci_mod(n, m):
 
 `pow(a, b, m)`은 `a^b % m`을 빠르게 구하는 내장 함수입니다. 이 문서의 `power_mod_slow`는 b번 곱하는 O(b) 방식이라 b가 크면 쓸 수 없고, 빠른 방법은 [빠른 거듭제곱](../../../lv2-intermediate/05-divide-and-conquer/fast-exponentiation/)입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/02-number-theory/modular-arithmetic/solution.py")
+assert s.sub_mod(2, 5, 7) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 나머지를 취하면 값이 항상 `m` 미만이라 연산 하나가 O(1)입니다. (취하지 않으면 값의 자릿수만큼 느려집니다)

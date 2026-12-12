@@ -125,6 +125,18 @@ def kuhn_matching(left_n, right_n, adjacency):
 - `minimum_vertex_cover(...)`, `maximum_independent_set(...)`: 쾨니그의 정리. `min_path_cover(n, edges)`: DAG의 정점 서로소 경로 덮개의 최소 경로 수.
 - 직접 실행하면 `N M`과 `N`개의 줄(각 줄은 `k`와 `k`개의 오른쪽 정점 번호, 1부터)을 받아 최대 매칭의 크기를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/bipartite-matching/solution.py")
+assert s.hopcroft_karp(2, 2, [[0, 1], [0]])[0] == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **쿠온 O(VE)**, **호프크로프트-카프 O(E√V)**, 공간 `O(V + E)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

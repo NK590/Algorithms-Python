@@ -69,6 +69,18 @@ front = queue.popleft()  # dequeue: 앞에서 꺼내기, O(1)
 
 `Queue`, `TwoStackQueue`, `CircularQueue` 세 가지 직접 구현과, 카드 문제(`last_card`)와 그 공식 풀이(`last_card_formula`: n이 2의 거듭제곱이면 n, 아니면 `2 × (n − 가장 큰 2의 거듭제곱)`)가 있습니다. 직접 실행하면 N을 받아 마지막 카드를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/queue/solution.py")
+assert s.last_card(6) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `enqueue`, `dequeue`는 모두 **O(1)** 입니다. (`TwoStackQueue`는 분할 상환 O(1))

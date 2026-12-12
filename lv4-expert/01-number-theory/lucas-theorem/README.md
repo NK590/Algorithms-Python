@@ -169,6 +169,18 @@ def binomial_prime_power(n, k, p, e):
 - `_small_binomial`: `p ≤ 2·10⁶`이면 팩토리얼 표(호출 사이에 캐시), 더 크면 `min(kᵢ, nᵢ − kᵢ)`번의 곱으로 계산해서 큰 소수에서도 `n`이 작으면 동작합니다.
 - 직접 실행하면 이항계수 예제 형식 — `N K M`(`M`은 소수) — 을 받아 `C(N, K) mod M`을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/01-number-theory/lucas-theorem/solution.py")
+assert s.lucas(8, 3, 5) == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **소수 `p`**: 전처리 `O(p)`, 질의 `O(logₚ n)`. **`p^e`**: `O(p^e)`(곱 표) + `O(log n)`번의 거듭제곱. **일반 `m`**: 소인수 `p^e`마다 위 비용. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

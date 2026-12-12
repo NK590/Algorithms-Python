@@ -56,7 +56,7 @@ python -m pytest
 
 - `gen_index.py`는 front matter, 선행 개념과 사이클, 필수 설명과 실제 테스트 함수, 문제 링크, 상대 경로와 문서 앵커를 검사합니다. 같은 검사를 CI에서도 실행합니다.
 - 테스트는 같은 폴더의 `solution.py`를 `tools.loader.load_solution(__file__)`로 불러옵니다. (개념 폴더마다 같은 파일 이름을 쓰기 때문에 `import solution`을 쓰면 충돌합니다)
-- `python`으로 표시한 문서 코드 블록은 모두 구문 검사합니다. 실행 가능한 블록 바로 앞에 `<!-- RUNNABLE -->`을 붙이고 기대 결과를 `assert`로 검사하면 `tools/test_documentation.py`가 별도 프로세스에서 실행합니다. 코드는 저장소 루트를 작업 디렉터리로 사용합니다. 축약 코드는 생략한 부분을 설명하고, Python 문법을 따르지 않는 의사 코드는 `text` 블록으로 표시합니다.
+- `python`으로 표시한 문서 코드 블록은 모두 구문 검사합니다. 완료한 단원마다 실행 예제를 하나 이상 넣으세요. 실행 가능한 블록 바로 앞에 `<!-- RUNNABLE -->`을 붙이고 기대 결과를 `assert`로 검사하면 `tools/test_documentation.py`가 별도 프로세스에서 실행합니다. 코드는 저장소 루트를 작업 디렉터리로 사용합니다. 축약 코드는 생략한 부분을 설명하고, Python 문법을 따르지 않는 의사 코드는 `text` 블록으로 표시합니다.
 - 외부 페이지는 `python tools/check_external_links.py`로 선택적으로 점검합니다. 접근 제한 응답만으로 문제를 삭제됐다고 판단하지 않습니다.
 
 ## 5. 문서 쓰기 원칙

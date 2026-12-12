@@ -106,6 +106,19 @@ def matroid_intersection(n, m1, m2, initial=()):
 - `matroid_intersection(n, m1, m2, initial=())` → 최대 크기 공통 독립 집합. `weighted_matroid_intersection(n, m1, m2, weight)` → 크기 `k`마다 `(최대 가중치, 집합)`.
 - 직접 실행하면 무지개 신장 포레스트 형식 — `N M`, 이어서 `M`줄의 `a b color` — 을 받아 서로 다른 색의 간선만 쓰는 가장 큰 포레스트의 크기와 간선 번호를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/02-matching-matroid/matroid-intersection/solution.py")
+g = s.GraphicMatroid(3, [(0, 1), (1, 2), (2, 0)])
+assert len(s.matroid_intersection(3, g, s.UniformMatroid(3))) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 교환 그래프 하나를 만드는 데 오라클 호출이 `O(r·n)`번(`r = |I|`, 빠른 `exchangeable`을 쓰면 원소마다 한 번), BFS는 간선 수 `O(r·n)`. 크기를 하나 늘릴 때마다 반복하므로 전체 `O(r²·n)` (오라클 호출 기준). 가중치 판은 벨만–포드로 `O(n · r·n)`이 더 든다.

@@ -117,6 +117,19 @@ def visit(node, lo, hi):                                 # 시간 구간 트리 
 - `RollbackDSU`는 따로 쓸 수 있다: `union`, `find`, `snapshot`, `rollback`, 그리고 `components`, `odd_cycles`.
 - 직접 실행하면 백준 16911번 형식 — `N M`, 이어서 `M`줄의 `1 u v`(추가) / `2 u v`(삭제) / `3 u v`(연결 질의) — 을 받아 질의마다 `0` 또는 `1`을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/04-offline-dynamic/offline-dynamic-connectivity/solution.py")
+ops = [("add", 0, 1), ("connected", 0, 1), ("remove", 0, 1), ("connected", 0, 1)]
+assert s.offline_dynamic_graph(2, ops) == [True, False]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 간선 구간 하나는 구간 트리의 노드 `O(log T)`개에 저장되고, 노드에 들어갈 때 간선마다 `union`이 한 번(`O(log n)`) 일어나므로 전체 `O((T + E) log T log n)`. 구간 트리와 저장된 간선은 `O(E log T)` 메모리.

@@ -120,6 +120,18 @@ def dijkstra(graph, start):
   printf '5 4\n1\n1 2 5\n1 3 2\n3 2 1\n2 4 1\n' | python solution.py   # 0 3 2 4 INF (한 줄씩)
   ```
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/01-shortest-path/dijkstra/solution.py")
+assert s.dijkstra([[(1, 5), (2, 1)], [], [(1, 2)]], 0) == [0, 3, 1]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O((V+E) log V).** 거리가 줄어들 때만 힙에 넣으므로 push는 많아야 E+1번(시작 항목 포함)입니다. push와 pop은 각각 O(log E) = O(log V)이고, 낡지 않은 항목은 정점마다 한 번만 나와서 간선 검사는 전체 O(E)입니다.

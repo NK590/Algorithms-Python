@@ -75,6 +75,19 @@ def is_palindrome(s):
 | 대소문자 | `s.lower()`, `s.upper()` |
 | 글자 ↔ 번호 | `ord(ch)`, `chr(n)` |
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/01-data-structures/string-basics/solution.py")
+assert s.is_palindrome("level")
+assert not s.is_palindrome("left")
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 한 글자 읽기 O(1), 자르기·복사·비교·`in` 검사는 O(n)입니다.

@@ -85,6 +85,19 @@ def binary_search(arr, target):
 
 실전에서는 표준 라이브러리의 `bisect`를 쓰기도 합니다. ([lower/upper bound](../lower-upper-bound/))
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/03-binary-search/binary-search/solution.py")
+assert s.binary_search([2, 4, 6], 4) == 1
+assert s.binary_search([2, 4, 6], 3) == -1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(log n)**, 공간 O(1). 질문이 Q개라면 O(Q log n)입니다.

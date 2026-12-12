@@ -84,6 +84,18 @@ def build_adjacency_list(n, edges, directed=False):
 
 가중치가 있으면 `adj[u].append((v, w))`로 쌍을 넣습니다. (`build_weighted_adjacency_list`) 정점 번호가 1부터 주어지면 배열을 `n + 1` 크기로 만들거나 입력을 읽을 때 1을 빼서 0부터 씁니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/05-graph-basics/graph/solution.py")
+assert s.build_adjacency_list(3, [(0, 1)]) == [[1], [0], []]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 인접 리스트를 만드는 데 O(V + E), 메모리도 O(V + E)입니다.

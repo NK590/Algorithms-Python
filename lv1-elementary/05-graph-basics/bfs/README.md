@@ -92,6 +92,18 @@ def bfs_distances(adj, start):
 
 `bfs_order`(방문 순서), `bfs_shortest_path`(경로 복원), `bfs_levels`(거리별 묶음)도 있습니다. 직접 실행하면 `V E S`와 간선을 받아 S에서 각 정점까지의 거리를 출력합니다. (도달 불가는 `-1`)
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/05-graph-basics/bfs/solution.py")
+assert s.bfs_distances([[1, 2], [3], [3], []], 0) == [0, 1, 1, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V + E)**, 공간 O(V). 정점과 간선을 한 번씩만 봅니다.

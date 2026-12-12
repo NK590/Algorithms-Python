@@ -140,6 +140,18 @@ def closest_subset_sum(values, target):
 - 모든 함수가 음수 원소도 다룹니다. 빈 집합(합 0)을 포함해서 셉니다.
 - 직접 실행하면 부분집합 무게 예제 형식 — `N C`와 `N`개의 무게 — 을 받아 무게의 합이 `C` 이하인 부분집합(빈 집합 포함)의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/06-query-techniques/meet-in-the-middle/solution.py")
+assert s.count_subsets_with_sum([1, 2, 3], 3) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 `O(2^(n/2) · n)`**, **공간 `O(2^(n/2))`**. `n = 40`이면 한쪽이 약 10⁶개. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

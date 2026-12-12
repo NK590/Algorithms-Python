@@ -128,6 +128,18 @@ def ntt(a, invert=False, mod=998244353, root=3):
 - `max_cyclic_dot_product(a, b)`, `count_pair_sums(a, b)`: 합성곱 응용.
 - 직접 실행하면 한 줄의 두 자연수를 받아 곱을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/01-number-theory/fft-ntt/solution.py")
+assert s.convolution_exact([1, 2], [1, -2]) == [1, 0, -4]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 `O(N log N)`** (`N`은 결과 길이를 덮는 2의 거듭제곱, 변환 3번), **공간 `O(N)`**. 정확한 정수나 임의 mod는 NTT 소수 3개로 3배. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

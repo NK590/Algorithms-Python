@@ -117,6 +117,18 @@ def intersection(a, b, c, d):
 - `segments_properly_intersect(a, b, c, d)`: 엄격한 교차. `segment_groups(segments)`: `(그룹 수, 가장 큰 그룹 크기)`.
 - 직접 실행하면 두 줄(선분 `x1 y1 x2 y2`)을 받아 교차하면 `1`, 아니면 `0`을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/04-geometry/segment-intersection/solution.py")
+assert s.segments_intersect((0, 0), (3, 0), (2, 0), (4, 0))
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 선분 한 쌍은 **O(1)**, 모든 쌍의 그룹 묶기는 **O(n²)**, 공간 `O(n)`(유니온 파인드). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

@@ -83,6 +83,19 @@ def is_balanced(text):
 
 `Stack` 클래스(`push`, `pop`, `peek`, `is_empty`)와 `evaluate_postfix`, `reverse_with_stack`도 있습니다. 직접 실행하면 `T`와 괄호 문자열 T줄을 받아 `YES`/`NO`를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/stack/solution.py")
+assert s.is_balanced("([])")
+assert not s.is_balanced("([)]")
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `push`, `pop`, `peek`는 모두 **O(1)**, 공간은 쌓인 원소 수 O(n)입니다.

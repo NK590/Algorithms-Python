@@ -100,6 +100,19 @@ from bisect import bisect_left, bisect_right
 count = bisect_right(arr, x) - bisect_left(arr, x)
 ```
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/03-binary-search/lower-upper-bound/solution.py")
+a = [1, 2, 2, 5]
+assert (s.lower_bound(a, 2), s.upper_bound(a, 2)) == (1, 3)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 한 번에 **O(log n)**, 공간 O(1). 질문이 Q개면 O(Q log n)입니다. n, Q = 10^5~10^6도 안전합니다.

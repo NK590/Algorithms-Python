@@ -122,6 +122,18 @@ def bellman_ford(n, edges, start):
 - `spfa`: 큐를 이용해 거리가 줄어든 정점만 다시 보는 개선판입니다. 평균은 빠르지만 최악은 같습니다.
 - 직접 실행하면 `N M`과 `A B C`(M줄)를 받아 1번 정점에서 2~N번 정점까지의 거리를 출력합니다. (음수 사이클이면 `-1`, 닿지 않으면 `-1`)
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/01-shortest-path/bellman-ford/solution.py")
+assert s.bellman_ford(3, [(0, 1, 3), (1, 2, -4)], 0) == ([0, 3, -1], False)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(VE)**, 공간 O(V) (거리 배열. 간선 목록은 입력). 조기 종료로 평균은 훨씬 빠릅니다.

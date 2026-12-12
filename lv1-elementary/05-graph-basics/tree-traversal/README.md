@@ -95,6 +95,19 @@ def inorder_iterative(tree, root):            # 재귀 없이 스택으로
 
 `postorder`, `level_order`, `build_from_preorder_inorder`, `build_from_postorder_inorder`도 있습니다. 직접 실행하면 `N`과 `노드 왼쪽 오른쪽` 줄(없으면 `.`)을 받아 세 가지 순회 결과를 출력합니다. 루트는 `A`입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/05-graph-basics/tree-traversal/solution.py")
+tree = {"A": ("B", "C"), "B": (None, None), "C": (None, None)}
+assert s.inorder(tree, "A") == ["B", "A", "C"]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 순회는 모든 노드를 한 번씩 보므로 **O(n)**, 추가 공간은 트리의 높이 **O(h)** (재귀 깊이 또는 스택)입니다.

@@ -111,6 +111,18 @@ def _solve(cost):                                         # n ≤ m
 - `bottleneck_assignment(cost)` → `(배정된 칸의 최댓값의 최솟값, 배정)`: 값의 이분 탐색 + 쿤 매칭.
 - 직접 실행하면 정사각 비용 행렬 배정 예제 형식 — `N`, 이어서 `N`줄의 `N`개 정수 — 를 받아 최소 비용과 행마다 배정된 열(0부터)을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/04-flow-matching/hungarian-algorithm/solution.py")
+assert s.hungarian([[4, 1], [2, 5]])[0] == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 행 하나가 `O(nm)`이므로 전체 `O(n²m)` (정사각이면 `O(n³)`). 메모리는 입력 행렬 `O(nm)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

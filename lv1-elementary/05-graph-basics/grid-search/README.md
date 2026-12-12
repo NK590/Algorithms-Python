@@ -87,6 +87,18 @@ def distances_from(grid, start):
 
 `flood_fill`(DFS로 칠하기), `region_sizes`/`count_regions`(덩어리), `shortest_path_length`도 있습니다. 직접 실행하면 `N M`과 0/1 격자를 받아 (1,1)에서 (N,M)까지 지나는 칸의 수(이동 횟수 + 1)를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/05-graph-basics/grid-search/solution.py")
+assert s.count_regions([[1, 0], [0, 1]]) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 각 칸을 한 번씩, 칸마다 4방향만 보므로 **O(행 × 열)** 입니다.

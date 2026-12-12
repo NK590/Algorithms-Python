@@ -83,6 +83,18 @@ def prime_table(n):
 
 **파이썬에서 빠르게**: 안쪽 `for`를 슬라이스 대입 `is_prime[i*i::i] = [False] * len(range(i*i, n+1, i))`로 바꾸면 더 빨라집니다. 원리를 보이려고 이 폴더는 반복문으로 썼습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/06-number-theory/sieve-of-eratosthenes/solution.py")
+assert s.sieve(11) == [2, 3, 5, 7, 11]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n log log n)**, **공간 O(n)**. 모든 수의 소수 여부를 표로 갖습니다.

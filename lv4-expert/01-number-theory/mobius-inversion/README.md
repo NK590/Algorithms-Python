@@ -164,6 +164,18 @@ def count_coprime_pairs_fast(n, mu_prefix=None):
 - `count_squarefree(n)`, `sum_of_gcds(n)`, `sum_gcd_all_pairs(n)`.
 - 직접 실행하면 `n`을 받아 `1 ≤ a, b ≤ n`, `gcd(a, b) = 1`인 순서쌍의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/01-number-theory/mobius-inversion/solution.py")
+assert s.mobius(6) == 1 and s.mobius(12) == 0
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **선형 체 `O(n)`**, 약수 합 변환·반전 `O(n log n)`, 서로소 쌍 `O(n)` 또는 (메르텐스 표가 있으면) `O(√n)`, 제곱 없는 수 `O(√N)`(`d ≤ √N`까지의 체). 공간 `O(n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

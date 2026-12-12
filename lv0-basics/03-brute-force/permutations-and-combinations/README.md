@@ -98,6 +98,19 @@ def permutations(items, r=None):
 
 실전에서는 `itertools.permutations`, `itertools.combinations`, `itertools.product`를 씁니다. 이 구현은 같은 순서로 결과를 내도록 맞췄고, 직접 짤 수 있어야 하는 이유는 [백트래킹](../../../lv1-elementary/07-algorithm-paradigms/backtracking/)으로 가지치기를 붙이기 위해서입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/03-brute-force/permutations-and-combinations/solution.py")
+assert len(list(s.permutations([1, 2, 3], 2))) == 6
+assert len(list(s.combinations([1, 2, 3], 2))) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 이 절의 비용은 `solution.py`처럼 각 결과를 튜플로 복사해 리스트에 보관할 때의 값입니다. 예를 들어 원소 세 개의 전체 순열은 6개지만, 길이 3의 튜플을 6개 만들려면 원소 참조를 18번 복사해야 합니다.

@@ -90,6 +90,20 @@ EOF까지 읽는 문제는 `for line in sys.stdin:`으로 읽고 빈 줄을 건�
 
 **출력** (정수 30만 개): `print`를 30만 번 호출하면 0.33초, `join`으로 합쳐 한 번 출력하면 0.05초였습니다. 환경에 따라 달라지지만 **상대적인 차이**는 일정합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from io import StringIO
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/04-io-and-complexity/fast-io/solution.py")
+stream = StringIO("1 2\n3 4")
+assert list(s.read_pairs_until_eof(stream)) == [(1, 2), (3, 4)]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 입력 크기 N에 비례하는 O(N)이지만, **상수**가 다릅니다. 입력이 10^5줄 안팎이면 `input()`도 대개 통과하고, 10^6줄에서는 차이가 갈립니다.

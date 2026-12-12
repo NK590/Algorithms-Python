@@ -153,6 +153,19 @@ class AhoCorasick:
 - 직접 실행하면 다중 패턴 검색 예제 형식 — `N`, `N`개의 패턴, `Q`, `Q`개의 질의 — 을 받아 각 질의가 패턴을 하나라도 포함하면 `YES`, 아니면 `NO`를 출력합니다.
 - 노드마다 딕셔너리를 둔 구현이라 알파벳 크기에 상관없이 쓸 수 있습니다. 노드가 수십만 개를 넘으면 메모리가 커지므로 영소문자 전용이라면 길이 26 배열이나 `array`로 바꿀 수 있습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/05-strings-advanced/aho-corasick/solution.py")
+t = s.AhoCorasick(["he", "she"])
+assert t.count_occurrences("she") == [1, 1]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **구축 O(S)**, 탐색 **O(|T| + 찾은 개수)** (`S`는 패턴 길이의 합), **공간 O(S)** (딕셔너리 간선 포함). 개수만 세면 탐색은 `O(|T| + 노드 수)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

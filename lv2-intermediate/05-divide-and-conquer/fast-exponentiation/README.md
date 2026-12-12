@@ -113,6 +113,18 @@ def power(a, b):                        # 재귀 버전 (나머지 없음)
 - 직접 실행하면 `A B C`를 받아 `A^B mod C`를 출력합니다.
 - 파이썬에는 내장 `pow(a, b, m)`이 있습니다. 같은 알고리즘이라 실전에서는 이것을 쓰면 됩니다. ([테스트](test_solution.py)가 내장 함수와 비교합니다)
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/05-divide-and-conquer/fast-exponentiation/solution.py")
+assert s.power_mod(3, 10, 7) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(log b)** 번의 곱셈, **공간 O(1)** (반복) 또는 O(log b) (재귀). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

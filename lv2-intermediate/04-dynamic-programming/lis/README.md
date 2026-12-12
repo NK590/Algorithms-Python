@@ -91,6 +91,19 @@ def lis_length(numbers):
 - `min_removals_to_sort`: 엄격 오름차순으로 만들기 위해 지울 최소 원소 수 = `n − LIS`.
 - 직접 실행하면 `N`과 수열을 받아 LIS의 길이를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/04-dynamic-programming/lis/solution.py")
+assert s.lis_length([2, 2, 3]) == 2
+assert s.longest_non_decreasing([2, 2, 3]) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n log n)** (각 원소마다 이분 탐색 한 번), **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

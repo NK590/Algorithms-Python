@@ -76,6 +76,20 @@ def insertion_sort(arr):
 - 입력 리스트를 **제자리에서** 정렬하고 반환값은 없습니다.
 - 직접 실행하면 `N`과 N개의 정수(한 줄에 하나)를 입력받아 정렬한 결과를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/02-sorting/insertion-sort/solution.py")
+a = [1, 3, 2]
+s.insertion_sort(a)
+assert a == [1, 2, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 최악은 역순 입력으로, 모든 원소가 앞의 전부를 밀어서 n(n−1)/2번 이동하므로 O(n²)입니다. 이미 정렬되어 있으면 이동 없이 비교만 n−1번이라 O(n)입니다. 일반적으로 O(n + 역전 수)입니다.

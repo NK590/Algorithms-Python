@@ -115,6 +115,18 @@ def biggest_after_removing(digits, k):
 - 구간은 `[시작, 끝)`로 취급해, 끝나는 시각과 시작 시각이 같으면 같은 방을 씁니다.
 - 직접 실행하면 `N`과 N개의 처리 시간을 받아 ①의 값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/07-algorithm-paradigms/greedy-patterns/solution.py")
+assert s.merge_cost([10, 20, 40]) == 100
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 | 틀 | 시간 | 공간 |

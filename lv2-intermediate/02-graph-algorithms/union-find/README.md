@@ -104,6 +104,20 @@ class UnionFind:
 - `first_cycle_edge(n, edges)`: 간선을 순서대로 추가할 때 **처음으로 사이클을 만드는 간선**의 번호(1부터). 없으면 0. `union`이 `False`인 첫 순간입니다.
 - 직접 실행하면 `n m`과 `0 a b`(합치기), `1 a b`(같은 집합인가)를 받아 `YES/NO`를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/02-graph-algorithms/union-find/solution.py")
+uf = s.UnionFind(3)
+uf.union(0, 1)
+assert uf.connected(0, 1) and not uf.connected(1, 2)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **연산당 분할 상환 O(α(n))**, **공간 O(n)**. 둘 중 하나만 쓰면 O(log n)입니다.

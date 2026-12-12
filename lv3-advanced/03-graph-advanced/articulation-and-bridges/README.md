@@ -133,6 +133,18 @@ def find_cut_vertices_and_bridges(n, edges):
 - `two_edge_connected_components(n, edges)`: 단절선을 지운 뒤의 연결 요소 번호. `bridge_tree(n, edges)`: (요소 번호, 요소 사이의 단절선).
 - 직접 실행하면 `V E`와 `E`개의 간선(1부터)을 받아 단절선의 수와 단절선(작은 번호가 앞, 전체는 사전순)을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/articulation-and-bridges/solution.py")
+assert s.bridge_pairs(3, [(0, 1), (0, 1), (1, 2)]) == [(1, 2)]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - DFS 한 번이라 **시간 O(V + E)**, **공간 O(V + E)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

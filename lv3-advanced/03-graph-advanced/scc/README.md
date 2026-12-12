@@ -145,6 +145,18 @@ def tarjan_scc(n, edges):
 - `component_ids(n, components)`, `condensation(n, edges)`(정점별 SCC 번호, 축약 DAG), `min_edges_to_make_strongly_connected(n, edges)`.
 - 직접 실행하면 `V E`와 `E`개의 간선(1부터)을 받아 SCC의 수와, 각 SCC의 정점(오름차순)을 한 줄에 하나씩 `-1`로 끝내서 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/scc/solution.py")
+assert len(s.tarjan_scc(3, [(0, 1), (1, 0), (1, 2)])) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 두 방법 모두 정점과 간선을 한 번씩 보므로 **시간 O(V + E)**, **공간 O(V + E)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

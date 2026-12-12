@@ -149,6 +149,19 @@ class BinaryLiftingLCA:
 - 모든 탐색이 반복문이라 정점이 `10⁵`개인 사슬에서도 재귀 깊이 문제가 없습니다.
 - 직접 실행하면 `N`, `N − 1`개의 간선(1부터), `M`, `M`개의 질의 `a b`를 받아 각 질의의 LCA를 출력합니다 (루트는 1).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/03-graph-advanced/lca/solution.py")
+t = s.BinaryLiftingLCA(4, [(0, 1), (1, 2), (1, 3)])
+assert t.lca(2, 3) == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **이진 리프팅**: 구축 **O(n log n)** 시간·공간, 질의 **O(log n)**. **오일러 투어 + 희소 배열**: 구축 **O(n log n)**, 질의 **O(1)**. 순진한 방법은 질의당 **O(깊이)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

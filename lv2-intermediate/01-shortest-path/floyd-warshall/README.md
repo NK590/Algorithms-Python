@@ -119,6 +119,18 @@ def floyd_warshall(n, edges):
 - `shortest_cycle(n, edges)`: 자기 자신으로의 거리를 0이 아니라 **INF에서 시작**해 돌리면 `dist[i][i]`가 `i`를 지나는 가장 짧은 사이클의 길이가 됩니다.
 - 직접 실행하면 `N`, `M`, `a b c`(M줄)를 받아 모든 쌍의 최단 거리 표를 출력합니다. (닿지 않으면 0)
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/01-shortest-path/floyd-warshall/solution.py")
+assert s.floyd_warshall(3, [(0, 1, 2), (1, 2, 4), (0, 2, 8)])[0][2] == 6
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V³)**, **공간 O(V²)**.

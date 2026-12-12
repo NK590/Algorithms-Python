@@ -160,6 +160,19 @@ def lcp_array(s, sa):
 - 직접 실행하면 문자열 하나를 받아 접미사 배열(1부터)과, 첫 칸이 `x`인 LCP 배열을 출력합니다 (접미사 배열 출력 예제 형식).
 - 정수 키 하나로 쌍을 합친 것(`rank·(n+1) + 뒤 순위`)이 속도에 중요합니다. 튜플 리스트로 정렬하면 몇 배 느립니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/05-strings-advanced/suffix-array-lcp/solution.py")
+text = "banana"
+assert s.find_occurrences(text, s.suffix_array(text), "ana") == [1, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **접미사 배열 O(n log² n)** (이 구현: 라운드 `O(log n)`번 × 정렬 `O(n log n)`), 기수 정렬로 라운드를 `O(n)`으로 줄이면 `O(n log n)`, SA-IS는 `O(n)`. **카사이 LCP: O(n)**. **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

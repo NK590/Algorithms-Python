@@ -97,6 +97,19 @@ def subtree_sizes(parent, order):
 
 그 밖에 `is_tree`(간선이 n−1개이고 연결됐는지), `depths`, `leaves`, `path_to_root`가 있습니다. 직접 실행하면 `N`과 간선을 받아 1번을 루트로 한 부모를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/05-graph-basics/tree/solution.py")
+assert s.is_tree(3, [(0, 1), (1, 2)])
+assert not s.is_tree(3, [(0, 1), (1, 2), (2, 0)])
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 루트 정하기, 깊이, 서브트리 크기 모두 **O(V)** 입니다. 간선이 n−1개뿐이라 O(V + E) = O(V).

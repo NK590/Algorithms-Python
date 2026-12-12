@@ -81,6 +81,20 @@ def reverse(head):
 
 `LinkedList` 클래스는 `prepend`, `append`, `find`, `insert_after`, `remove`, `reverse`, `middle`, `to_list`를 제공하고, 별도로 `has_cycle`(토끼와 거북이)과 `merge_sorted`(정렬된 두 리스트 합치기)가 있습니다. 직접 실행하면 N개의 정수를 받아 뒤집어 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/linked-list/solution.py")
+a = s.LinkedList([1, 2, 3])
+a.reverse()
+assert a.to_list() == [3, 2, 1]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 앞쪽 삽입·삭제는 O(1), 탐색·뒤쪽 삽입은 O(n)입니다. 같은 연산이 `list`에서는 앞쪽 삽입이 O(n), 인덱스 접근은 O(1)로 반대입니다.

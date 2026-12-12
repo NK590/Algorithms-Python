@@ -148,6 +148,19 @@ class HLD:
 - `PathAddSubtreeSum(hld, values)`: 경로 더하기·경로 합·서브트리 더하기·서브트리 합.
 - 직접 실행하면 트리 경로 최댓값 예제 형식 — 정점 `N`, 간선 `u v w`, 질의 `1 i c`(`i`번째 간선의 가중치를 `c`로 변경), `2 u v`(경로의 간선 가중치 최댓값) — 을 처리합니다. 간선이 어느 방향으로 주어져도 "아래쪽 정점" 을 `parent`로 판별해 값을 둡니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/02-tree-decomposition/heavy-light-decomposition/solution.py")
+t = s.HLD(4, [(0, 1), (0, 2), (2, 3)])
+assert t.distance(1, 3) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 전처리 `O(n)`. 사슬 구간 수는 질의당 `O(log n)`, 구간 하나를 구간 트리나 펜윅 트리로 처리하면 `O(log n)` → 경로 질의 `O(log² n)`. 서브트리 질의는 구간 하나라 `O(log n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

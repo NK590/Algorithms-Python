@@ -143,6 +143,18 @@ def partition_cost(n, k, cost):
 - 직접 실행하면 구역 분할 예제 형식 — `L G`와 `L`개의 위험도 — 을 받아, 감옥을 `G`개의 연속한 구역으로 나눌 때 (구역 크기 × 구역 위험도 합)의 합의 최솟값을 출력합니다 (`G > L`이면 `L`).
 - 재귀 대신 스택을 쓰므로 재귀 깊이 걱정이 없습니다(깊이는 어차피 `log n`).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/07-dp-advanced/divide-and-conquer-optimization/solution.py")
+assert s.partition_cost(3, 2, s.cost_square_of_sum([1, 2, 3])) == 18
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 `O(k n log n)`**, **공간 `O(n)`**(층 두 개). 비용 함수가 `O(1)`일 때. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

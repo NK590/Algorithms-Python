@@ -128,6 +128,18 @@ def factorize(n, rng=None):
 - `prime_factors(n)`(중복 포함 오름차순), `divisors(n)`, `count_divisors(n)`, `sum_divisors(n)`, `euler_phi(n)`: 소인수분해로부터 계산.
 - 직접 실행하면 소인수분해 예제 형식 — 큰 수 하나(`< 2⁶²`) — 를 받아 소인수를 오름차순으로 한 줄에 하나씩(중복 포함) 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/01-number-theory/pollard-rho/solution.py")
+assert s.factorize(101 * 103) == {101: 1, 103: 1}
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **기대 `O(n^(1/4))`** (정확히는 `O(√p)`, `p`는 가장 작은 소인수), 공간 `O(1)`. 소인수분해 전체는 소인수 개수 × 위 비용 + 소수 판정. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

@@ -146,6 +146,18 @@ def largest_rectangle_in_histogram(heights):
 - 스택에는 **값이 아니라 위치**를 넣습니다. 거리(폭)를 계산하거나 값을 다시 꺼낼 수 있어서 항상 더 쓸모 있습니다.
 - 직접 실행하면 `N`과 수열을 받아 오큰수를 출력합니다 (없으면 `-1`).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/08-search-techniques/monotonic-stack/solution.py")
+assert s.largest_rectangle_in_histogram([2, 1, 2]) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n)**, **공간 O(n)** (스택). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

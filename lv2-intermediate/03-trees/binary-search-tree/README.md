@@ -126,6 +126,23 @@ class BST:
 - `postorder_from_preorder(preorder)`: BST의 전위 순회에서 후위 순회를 O(n)에 구합니다. 스택에 "오른쪽 자식이 아직 정해지지 않을 수 있는 노드"를 쌓고, 새 키가 스택 맨 위보다 크면 위에서부터 pop하며 마지막으로 pop한 노드의 오른쪽 자식으로 붙입니다.
 - 직접 실행하면 한 줄에 키 하나씩(전위 순회)을 입력 끝까지 받아 후위 순회를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/03-trees/binary-search-tree/solution.py")
+t = s.BST()
+t.insert(2)
+t.insert(1)
+t.insert(3)
+t.delete(2)
+assert t.inorder() == [1, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 검색·삽입·삭제·순서 질의 모두 **O(높이)**. 키가 무작위 순서면 평균 O(log n), 정렬된 순서면 최악 O(n). **공간 O(n)**.

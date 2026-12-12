@@ -77,6 +77,19 @@ def is_prime(n):
 
 `isqrt`는 정수 제곱근(내림)입니다. 실수 `sqrt`는 아주 큰 수에서 오차가 생길 수 있어 정수 연산이 안전합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/02-number-theory/naive-prime-check/solution.py")
+assert not s.is_prime(1)
+assert s.is_prime(47) and not s.is_prime(49)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 시간 **O(√n)**, 공간 O(1)입니다.

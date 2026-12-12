@@ -132,6 +132,21 @@ class MonotoneCHT:
 - `min_cost_batches(values, c)`: 값을 연속한 묶음으로 나눠 묶음마다 (합)² + `c`를 최소화. `dp[i] = S_i² + c + min_j ( −2·S_j·S_i + dp[j] + S_j² )`로 CHT `O(n)`.
 - 직접 실행하면 직사각형 묶음 구매 예제 형식 — `N`과 `N`개의 `w h` — 을 받아 땅을 사는 최소 비용을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/07-dp-advanced/convex-hull-trick/solution.py")
+h = s.MonotoneCHT()
+h.add(2, 0)
+h.add(1, 3)
+assert h.query(1) == 2 and h.query(5) == 8
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **정렬된 기울기 + 단조 질의: 상각 `O(n)`**, 이진 탐색 질의 `O(n log n)`, **리차오 트리 `O(n log C)`**(`C`는 정의역 크기), **공간 `O(n)`**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

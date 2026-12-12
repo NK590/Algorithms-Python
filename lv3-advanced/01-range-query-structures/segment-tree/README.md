@@ -159,6 +159,20 @@ class SegmentTree:
 - `max_subarray_tree(numbers)`: 최대 연속 부분 합 (`query(l, r)[3]`), `range_gcd_tree(numbers)`.
 - 직접 실행하면 `N M`, `N`개의 수, 구간 질의 `M`개(`a b`, 1부터)를 받아 각 구간의 최솟값과 최댓값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/01-range-query-structures/segment-tree/solution.py")
+t = s.SegmentTree([1, 3, 2], max, float("-inf"))
+t.update(1, -1)
+assert t.query(0, 3) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 구축 **O(n)**, 점 갱신·구간 질의 **O(log n)**, `max_right` **O(log n)**. **공간 O(n)**(리프 `size`개 + 내부 노드 `size`개). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

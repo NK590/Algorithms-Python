@@ -155,6 +155,18 @@ def merge_intervals(intervals):                  # 닫힌 구간 [l, r]
 - `rectangle_union_area(rects)`: 위의 띠 방법. `O(n² log n)`이라 직사각형이 수천 개까지, 큰 입력은 [세그먼트 트리로 덮인 높이를 갱신하는 구현](../../../lv3-advanced/04-geometry/rectangle-union-sweep/)으로 다룹니다.
 - 직접 실행하면 `N`과 `N`개의 선분 `x y`를 받아 선분들이 덮은 전체 길이를 출력합니다(끝점 순서가 뒤바뀐 입력도 처리).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/08-search-techniques/sweeping/solution.py")
+assert s.covered_length([(0, 3), (2, 5)]) == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n log n)**(정렬), **공간 O(n)**. 스카이라인은 힙 연산까지 `O(n log n)`. 직사각형의 합집합은 띠마다 구간을 합치므로 `O(n² log n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

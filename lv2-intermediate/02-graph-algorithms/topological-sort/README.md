@@ -106,6 +106,18 @@ def topological_sort(n, edges):               # 칸 알고리즘
 - `earliest_finish_times(durations, edges)`: 작업별 최단 완료 시각 (DAG DP).
 - 직접 실행하면 `N M`과 `A B`(A가 B보다 앞) M줄을 받아 가능한 순서를 한 줄에 출력합니다. (사이클이면 `-1`)
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/02-graph-algorithms/topological-sort/solution.py")
+assert s.topological_sort(3, [(0, 1), (1, 2)]) == [0, 1, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V+E)**, **공간 O(V+E)**. 사전순 최소는 힙 때문에 O((V+E) log V).

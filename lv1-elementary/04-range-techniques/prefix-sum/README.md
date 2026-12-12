@@ -95,6 +95,18 @@ def count_subarrays_with_sum(arr, k):
 
 `apply_range_adds`(차이 배열)도 있습니다. 파이썬에는 `itertools.accumulate`로 누적 합을 만들 수 있습니다. 직접 실행하면 `N M`, N개의 수, M개의 `i j`(1부터)를 받아 구간 합을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/04-range-techniques/prefix-sum/solution.py")
+assert s.build_prefix([2, -1, 4]) == [0, 2, 1, 5]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 전처리 **O(n)**, 질문 하나 **O(1)**, 공간 O(n)입니다. n, Q가 10^6이어도 가능합니다.

@@ -95,6 +95,18 @@ def quick_sort(arr):
 
 직접 실행하면 `N`과 N개의 정수(한 줄에 하나)를 입력받아 제자리 버전으로 정렬한 결과를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/02-sorting/quick-sort/solution.py")
+assert s.quick_sort([2, 2, 1]) == [1, 2, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 기준값이 매번 구간을 비슷하게 반으로 나누면 깊이가 log n이고 각 깊이의 분할 비용이 n이라 **O(n log n)** 입니다. 무작위 기준값이면 이것이 **평균(기대)** 입니다. 최악은 분할이 계속 한쪽으로 쏠리는 O(n²)이지만, 무작위로 고르면 그런 일은 사실상 일어나지 않습니다.

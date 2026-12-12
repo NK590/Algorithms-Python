@@ -151,6 +151,18 @@ def kmp_search(text, pattern):
 - `shortest_prefix_covering(s)`: `n − failure[n−1]`.
 - 직접 실행하면 두 줄(본문, 패턴)을 받아 **등장 횟수**와 **시작 위치(1부터)**를 출력합니다. 공백이 들어 있어도 줄 단위로 읽습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/07-strings/kmp/solution.py")
+assert s.kmp_search("aaaa", "aa") == [0, 1, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n + m)**: 실패 함수 `O(m)` + 검색 `O(n)`. **공간 O(m)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

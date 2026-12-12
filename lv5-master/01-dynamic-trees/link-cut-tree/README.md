@@ -97,6 +97,23 @@ def cut(self, u, v):
 - `LinkCutTree(values)`: `link`, `cut`, `connected`, `find_root`, `make_root`, `path_sum`, `path_max`, `path_length`, `path_add(u, v, delta)`, `set_value`, `add_value`, `get_value`, `lca(root, u, v)`. 정점은 0부터. 모든 연산이 반복문이라 사슬 모양에서도 재귀 깊이 문제가 없습니다.
 - 직접 실행하면 동적 트리의 경로 합 예제 형식 — `N Q`, 정점 값, 간선 `N − 1`개, 질의 `0 u v w x`(간선 `(u,v)`를 끊고 `(w,x)`를 잇는다) / `1 p x`(`a_p += x`) / `2 u v`(경로 합) — 을 처리합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/01-dynamic-trees/link-cut-tree/solution.py")
+t = s.LinkCutTree([1, 2, 3])
+t.link(0, 1)
+t.link(1, 2)
+assert t.path_sum(0, 2) == 6
+t.cut(0, 1)
+assert not t.connected(0, 2)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `access`/`link`/`cut`/경로 질의 모두 분할 상환 `O(log n)`, 메모리 `O(n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

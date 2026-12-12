@@ -93,6 +93,18 @@ class SlopeTrick:
 - 응용: `min_cost_non_decreasing`, `min_cost_strictly_increasing`, `min_cost_bounded_difference(values, d)`, `narrow_rectangles(segments)`(층마다 구간이 이웃과 겹쳐야 할 때 총 이동 거리), `max_profit_buy_sell(prices)`.
 - 직접 실행하면 백준 13323번 형식 — `n`, 이어서 `n`개의 정수 — 를 받아 수열을 순증가하게 만드는 최소 ±1 횟수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/04-offline-dynamic/slope-trick/solution.py")
+assert s.min_cost_non_decreasing([3, 1, 2]) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 연산 하나가 힙 연산 `O(log n)`이므로 `n`개의 원소는 `O(n log n)`. 구간 최솟값과 평행 이동은 `O(1)`. `evaluate(x)`만 변화점을 모두 보는 `O(n)`.

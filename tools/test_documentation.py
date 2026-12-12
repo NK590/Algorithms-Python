@@ -65,3 +65,12 @@ def test_documented_example_runs_with_its_assertions(code):
     completed = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True,
                                text=True, timeout=30)
     assert completed.returncode == 0, completed.stdout + completed.stderr
+
+
+def test_every_completed_chapter_has_a_runnable_example():
+    missing = []
+    for path in ROOT.glob("lv*/*/*/README.md"):
+        text = path.read_text(encoding="utf-8")
+        if re.search(r"^status: done$", text, re.M) and not EXAMPLE_RE.search(text):
+            missing.append(str(path.relative_to(ROOT)))
+    assert not missing, f"실행 예제가 없는 단원 {sorted(missing)}"

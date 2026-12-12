@@ -91,6 +91,19 @@ def from_base(text, base):
 
 파이썬 내장으로는 `bin(n)`, `oct(n)`, `hex(n)`, `format(n, "b")`, `int("ZZ", 36)`이 있습니다. 36진법까지는 `int(text, base)`로 읽을 수 있지만 **쓰는** 내장은 2·8·16진법뿐이라, 임의의 진법으로 출력할 때는 직접 만듭니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/02-number-theory/base-conversion/solution.py")
+assert s.to_base(31, 16) == "1F"
+assert s.from_base("1F", 16) == 31
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 자릿수가 `log_b(n)`개이므로 시간 O(log n)입니다. n이 10^18이어도 2진법으로 60자리 남짓입니다.

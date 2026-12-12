@@ -103,6 +103,18 @@ def two_color(graph):
 - `is_bipartite_dsu(n, edges)`: 유니온 파인드로 판별하는 방식 (정점당 노드 두 개).
 - 직접 실행하면 테스트 케이스 수 `K`, 각 케이스의 `V E`와 간선 `u v`를 받아 `YES/NO`를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/02-graph-algorithms/bipartite-graph/solution.py")
+assert not s.is_bipartite([[1, 2], [0, 2], [0, 1]])
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(V+E)**, **공간 O(V+E)**. BFS(또는 DFS) 한 번과 같습니다.

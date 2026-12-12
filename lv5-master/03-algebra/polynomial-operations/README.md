@@ -115,6 +115,18 @@ def poly_exp(f, n, mod):                                 # g <- g (1 - ln g + f)
 - 모든 함수는 `mod`(소수, 기본 998244353)를 받는다. 다항식은 낮은 차수부터의 계수 리스트, `n`은 구할 항의 개수.
 - 직접 실행하면 지수 급수 예제 형식 — `N`, 이어서 `a₀ … a_{N−1}` (`a₀ = 0`) — 를 받아 `exp(f)`의 처음 `N`개 계수를 `mod 998244353`으로 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/03-algebra/polynomial-operations/solution.py")
+assert s.poly_inverse([1, -1], 4) == [1, 1, 1, 1]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 곱셈 `M(n)`: 파이썬의 큰 정수 곱은 카라츠바이므로 이 구현은 이론상 `O(n^{1.58})`이지만 작은 `n`에서는 상수가 작다. 나머지 연산은 `M(n)`의 몇 배 (`n = 2¹⁴`에서 아래 표로 계산): 역수 약 1.6배, 로그 약 2.8배, 지수 약 3.9배, 거듭제곱(`log` + `exp`) 약 6.5배.

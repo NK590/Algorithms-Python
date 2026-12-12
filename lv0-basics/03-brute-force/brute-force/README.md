@@ -74,6 +74,19 @@ def max_subarray_sum(arr):
 
 함께 있는 예: 합이 `target`인 쌍 찾기(`has_pair_with_sum`, O(n²)), 카드 3장의 합이 한도를 넘지 않는 최댓값(`closest_triple_sum`, O(n³)), 분해합의 가장 작은 생성자(`smallest_generator`, O(n)).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/03-brute-force/brute-force/solution.py")
+assert not s.has_pair_with_sum([4], 8)
+assert s.has_pair_with_sum([4, 4], 8)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 | 경우의 수 | 대략 허용되는 N |

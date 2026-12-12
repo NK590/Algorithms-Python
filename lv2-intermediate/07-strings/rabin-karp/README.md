@@ -151,6 +151,18 @@ class PrefixHash:
 - `longest_repeated_substring_length(s)`는 반복 가능한 최대 길이를 이분 탐색합니다. 최대 `O(log n)`번의 판정에서 해시 계산과 위치 순회에 합계 `O(n log n)`이 들고, 같은 해시를 가진 후보의 원문 대조 시간이 추가됩니다.
 - 직접 실행하면 두 줄(본문, 패턴)을 받아 패턴이 나오는 횟수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/07-strings/rabin-karp/solution.py")
+assert s.rabin_karp("ababa", "aba") == [0, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **롤링 해시 검색**에서 본문 길이를 `n`, 패턴 길이를 `m`, 패턴 해시와 일치한 창의 수를 `h`라 합시다. 처음 해시를 계산하고 창을 옮기는 데 `O(n+m)`, 파이썬 문자열 슬라이스로 `h`개의 후보를 복사하고 대조하는 데 `O(h·m)`이 듭니다. 모두 같은 글자이고 `m`이 `n`의 절반이면 거의 모든 창이 진짜 일치하여 최악 `Θ(nm)`입니다. 임시 슬라이스에 `O(m)`, 실제 등장 위치 `k`개를 반환하는 리스트에 `O(k)` 공간이 필요합니다.

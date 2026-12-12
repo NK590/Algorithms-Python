@@ -93,6 +93,18 @@ def reduce_fraction(numerator, denominator):
 - `add_fractions`: 두 분수의 합을 기약분수로 돌려줍니다. 직접 실행하면 두 분수를 받아 분자와 분모를 출력합니다.
 - 실전에서는 `math.gcd`나 `fractions.Fraction`(자동 약분)을 쓸 수 있습니다. [테스트](test_solution.py)가 `Fraction`과 비교해 검증합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/06-number-theory/relatively-prime/solution.py")
+assert s.is_coprime(8, 9) and not s.is_coprime(8, 10)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 서로소 판정은 **O(log min(a, b))**, 공간 O(1)입니다.

@@ -134,6 +134,18 @@ def manacher(s):
 - 입력은 문자열이어도 리스트여도 됩니다. 직접 실행하면 문자열 하나를 받아 가장 긴 회문 부분 문자열의 **길이**를 출력합니다.
 - 글자 사이에 구분자를 끼워 홀수·짝수를 하나로 합치는 구현도 흔하지만(`#a#b#a#`), 이 파일은 두 배열을 따로 둡니다. 인덱스 변환 실수가 줄어듭니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/05-strings-advanced/manacher/solution.py")
+assert s.count_palindromic_substrings("aaa") == 6
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n)**, **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

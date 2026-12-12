@@ -127,6 +127,18 @@ def divide_mod(a, b, p):                # (a / b) mod p
 - 직접 실행하면 `a m`을 받아 `a`의 역원을 출력합니다. 없으면 `-1`.
 - 파이썬 3.8 이상에서는 `pow(a, -1, m)`이 가장 간단합니다. 역원이 없으면 `ValueError`입니다. 확장 유클리드로 계산해서 `m`이 소수가 아니어도 동작합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/06-number-theory/modular-inverse/solution.py")
+assert s.has_inverse(3, 8) and not s.has_inverse(4, 8)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 한 개의 역원: **O(log m)** (소수일 때). 합성수에서 `φ(m)`을 소인수분해로 구하면 `O(√m)`이 추가됩니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

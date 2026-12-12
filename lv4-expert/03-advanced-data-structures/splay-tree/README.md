@@ -124,6 +124,20 @@ def _splay(self, x, goal=0):               # x 를 goal 의 자식(0 이면 루�
 - `SplaySequence`: 암시적 키. `insert`, `append`, `erase`, `get`/`[]`, `set`, `reverse(l, r)`, `range_sum(l, r)`, `to_list`(양 끝 보초 포함). 지운 노드는 `free` 목록에서 재사용합니다.
 - 직접 실행하면 구간 뒤집기 예제 형식 — `n m`, 이어서 `m`줄의 `l r`(1부터, 양끝 포함 뒤집기) — 을 처리해 `1..n`의 최종 배열을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/03-advanced-data-structures/splay-tree/solution.py")
+t = s.SplaySet([1, 4, 7])
+t.remove(4)
+assert t.successor(1) == 7
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 분할 상환 `O(log n)`, 한 번의 연산은 `O(n)`까지 가능 (사슬의 가장 깊은 노드를 처음 접근할 때). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

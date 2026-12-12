@@ -96,6 +96,18 @@ def prim(graph, start=0):
 - `prim_dense(matrix)`: 인접 행렬 `matrix[i][j]`(간선이 없으면 `inf`)로 힙 없이 O(V²)에 구합니다. 매번 "트리 밖에서 트리에 가장 가까운 정점"을 배열에서 선형으로 찾습니다.
 - 직접 실행하면 `V E`와 `A B C`(E줄)를 받아 MST의 가중치 합을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/02-graph-algorithms/prim/solution.py")
+assert s.prim([[(1, 4)], [(0, 4), (2, 1)], [(1, 1)]])[0] == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **힙 버전 O(E log V)**, **행렬 버전 O(V²)**. 공간은 O(V+E) 또는 O(V²).

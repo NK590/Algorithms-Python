@@ -90,6 +90,18 @@ def divisor_sums(n):
 - `sum_of_divisor_sums(n)`: `Σ d × ⌊n/d⌋` 공식
 - 직접 실행하면 `T`와 `T`개의 `N`을 받아, 각 `N`에 대해 `σ(1) + … + σ(N)`을 출력합니다. 질의의 최댓값까지 표를 **한 번만** 만들고 누적 합을 구해 두므로 질의마다 O(1)입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/06-number-theory/divisor-sieve/solution.py")
+assert s.divisor_counts(6)[1:] == [1, 2, 2, 3, 2, 4]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n log n)**, **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

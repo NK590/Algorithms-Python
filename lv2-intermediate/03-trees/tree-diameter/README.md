@@ -93,6 +93,18 @@ def tree_diameter(n, edges):
 - `eccentricities`, `tree_centers`: 모든 정점의 이심률과 중심.
 - 직접 실행하면 `N`과 N−1개의 간선 `A B C`를 받아 지름을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/03-trees/tree-diameter/solution.py")
+assert s.tree_diameter(3, [(0, 1, 4), (0, 2, 5)])[0] == 9
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n)** (BFS 두 번), **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

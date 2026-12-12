@@ -88,6 +88,18 @@ def longest_consecutive(values):
 
 그 밖에 `count_distinct`, `common_elements`, `symmetric_difference_size`, `group_by_length`(`defaultdict`), `top_k_frequent`(`Counter`)가 있습니다. 직접 실행하면 두 집합을 받아 한쪽에만 있는 원소의 개수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/set-and-dict/solution.py")
+assert s.symmetric_difference_size([1, 2], [2, 3]) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 존재 확인·추가·삭제가 평균 **O(1)** 이므로, 길이 n의 입력을 한 번 훑는 풀이는 **O(n)** 입니다. N = 10^6도 가능합니다.

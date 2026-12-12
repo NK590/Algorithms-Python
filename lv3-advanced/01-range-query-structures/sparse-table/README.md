@@ -129,6 +129,19 @@ class SparseTable:
 - `DisjointSparseTable(values, op)`: 결합 법칙만 성립하면 되는 연산(합, 곱 mod, 문자열 이어 붙이기)의 구간 질의를 `O(1)`로.
 - 직접 실행하면 `N M`, `N`개의 수, 질의 `M`개(`a b`, 1부터)를 받아 각 구간의 최솟값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/01-range-query-structures/sparse-table/solution.py")
+t = s.SparseTable([5, 1, 4, 0], min)
+assert t.query(0, 3) == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 구축 **O(n log n)**, 질의 **O(1)**. **공간 O(n log n)** (2·10⁵개에서 18층, 총 3,337,875칸). 갱신은 지원하지 않습니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

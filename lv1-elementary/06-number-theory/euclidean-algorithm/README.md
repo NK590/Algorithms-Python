@@ -97,6 +97,18 @@ def lcm(a, b):
 
 실전에서는 `math.gcd(a, b)`, `math.lcm(a, b)`(파이썬 3.9+, 여러 인자도 가능)를 쓰면 됩니다. 이 폴더의 구현은 원리를 이해하기 위한 것입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/06-number-theory/euclidean-algorithm/solution.py")
+assert s.gcd(48, 18) == 6 and s.lcm(48, 18) == 144
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(log min(a, b))**, 공간 O(1).

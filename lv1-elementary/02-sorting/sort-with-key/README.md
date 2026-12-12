@@ -81,6 +81,18 @@ def counting_sort(values, max_value):
 
 `sort_points`, `sort_by_age`(안정 정렬), `sort_digits_descending`도 있습니다. 직접 실행하면 N개의 단어를 받아 정렬·중복 제거한 결과를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/02-sorting/sort-with-key/solution.py")
+assert s.sort_words(["baa", "a", "ab", "aa", "a"]) == ["a", "aa", "ab", "baa"]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `sorted`는 **O(n log n)**, 안정 정렬입니다. n = 10^6도 문제없습니다. (key 함수 호출이 n번 더 있으니 가벼워야 합니다)

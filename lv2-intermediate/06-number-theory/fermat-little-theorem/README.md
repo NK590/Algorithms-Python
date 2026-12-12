@@ -136,6 +136,18 @@ def fermat_test(n, bases=(2, 3, 5, 7)): # False: 확실히 합성수, True: 소�
 - 직접 실행하면 `a p`를 받아 `a`의 모듈러 역원을 출력합니다(`p`는 소수, `a`는 `p`의 배수가 아님).
 - 파이썬의 내장 `pow(a, p - 2, p)`와 `pow(a, -1, p)`(3.8 이상)도 같은 값을 줍니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/06-number-theory/fermat-little-theorem/solution.py")
+assert s.inverse_mod_prime(3, 7) == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `power_mod`가 **O(log p)**번의 곱셈이고 공간은 **O(1)**. 페르마 검사는 밑 `k`개에 **O(k log n)**입니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

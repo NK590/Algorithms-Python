@@ -113,6 +113,18 @@ def _penalized_subarrays(a, lam, allow_adjacent):      # max over c ( 합 - lam�
 - `convexity_violations(values)`: `F`가 볼록이 아닌 위치 목록 (비어 있어야 에일리언 트릭을 쓸 수 있다).
 - 직접 실행하면 서로 떨어진 구간 선택 예제 형식 — `N M`, 이어서 `N`개의 정수 — 를 받아 서로 인접하지 않는 `M`개의 구간의 합의 최댓값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/06-misc/aliens-trick/solution.py")
+assert s.partition_sum_of_squares([1, 2, 3], 2) == 18
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 완화 문제를 푸는 시간 `T`에 이분 탐색 횟수 `log₂(탐색 범위)`를 곱한 `O(T log C)`. 탐색 범위가 `10⁹`~`10¹⁸`이어도 30~60번. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

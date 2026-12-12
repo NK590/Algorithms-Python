@@ -118,6 +118,19 @@ def xor_upto(n):                 # 0 ^ 1 ^ … ^ n
 - **연산자 우선순위**: 파이썬에서 `x & 1 == 0`은 `(x & 1) == 0`입니다. (C/C++에서는 `x & (1 == 0)`로 읽히므로 괄호가 필수입니다.) 시프트는 덧셈보다 낮으니 `1 << n + 1`은 `1 << (n + 1)`입니다. 헷갈리면 괄호를 쓰세요.
 - 파이썬 3.10부터 `int.bit_count()`, 그 전부터 `int.bit_length()`가 있어서 켜진 비트 수는 `bin(x).count("1")`이나 `x.bit_count()`로도 구할 수 있습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/09-bit-manipulation/bitwise-operators/solution.py")
+assert s.toggle_bit(0b101, 1) == 0b111
+assert s.popcount(0b101) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 한 번의 비트 연산은 **O(1)** (정수 크기가 고정이라고 볼 때). `popcount`는 켜진 비트 수만큼, `reverse_bits`는 폭만큼 반복합니다.

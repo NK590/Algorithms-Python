@@ -111,6 +111,18 @@ def reduce(poly, coeffs):                                # x^k ≡ c_1 x^{k-1} +
 - `fibonacci(n, mod)`.
 - 직접 실행하면 폭 3 타일링 예제 형식 — 정수 `N`(`≤ 10¹⁸`) — 을 받아 `3 × N` 판을 `2 × 1` 타일로 채우는 방법의 수를 `10⁹ + 7`로 나눈 나머지로 출력합니다 (`N`이 홀수면 0, 짝수면 `f_k = 4f_{k−1} − f_{k−2}`, `k = N/2`).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/06-misc/kitamasa/solution.py")
+assert s.kitamasa([1, 1], [0, 1], 10, 1000) == 55
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 다항식 곱+나머지가 `O(k²)`, `log₂ n`번 → `O(k² log n)`. 행렬 거듭제곱은 `O(k³ log n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

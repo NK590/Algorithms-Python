@@ -135,6 +135,21 @@ class LiChaoTree:
 - 직접 실행하면 선분 추가와 최솟값 예제 형식 — `N Q`, 선분 `N`개 `l r a b`(직선 `y = a·x + b`, 반열린 `[l, r)`), 질의 `0 l r a b`(선분 추가) 또는 `1 p`(`x = p`에서 최솟값, 없으면 `INFINITY`) — 를 처리합니다. 정의역은 `[−10⁹, 10⁹]`.
 - 노드는 딕셔너리(힙 번호 → 직선)에 필요한 것만 만듭니다. 정의역이 `±10⁹`이어도 좌표 압축이 필요 없습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/03-advanced-data-structures/li-chao-tree/solution.py")
+h = s.LiChaoTree(-5, 5)
+h.add_line(2, 0)
+h.add_line(-1, 3)
+assert h.query(-1) == -2 and h.query(2) == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 직선 추가·질의 `O(log C)`, 선분 추가 `O(log² C)`, 롤백은 기록한 만큼. `C = 2·10⁹`이면 `log C ≈ 31`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

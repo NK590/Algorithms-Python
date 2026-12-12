@@ -137,6 +137,18 @@ def crt(remainders, moduli):
 - `calendar_year(m, n, x, y)`: 카잉 달력. 직접 실행하면 `T`와 `T`개의 `M N x y`를 받아 `<x:y>`가 몇 번째 해인지(없으면 -1) 출력합니다.
 - 반환하는 `x`는 `0 ≤ x < lcm`이고 모든 해는 `x + lcm·k`입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/02-number-theory/chinese-remainder-theorem/solution.py")
+assert s.crt([2, 3], [3, 5]) == (8, 15)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 식 하나를 합치는 데 **O(log m)**(확장 유클리드), `k`개 식은 **O(k log m)**. 공간 `O(1)`. `crt_coprime`은 `M = Πmᵢ`의 역원을 `k`번 구해 `O(k log m)`. `garner`는 **O(k²)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

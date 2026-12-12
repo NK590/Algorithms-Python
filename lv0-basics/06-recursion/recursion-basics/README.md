@@ -87,6 +87,19 @@ def fibonacci_memo(n, memo=None):
 
 그 밖에 `sum_of_digits`, `reverse_string`, 칸토어 집합 문자열(`cantor_string`), 재귀 깊이 제한을 보여 주는 `sum_to_recursive`(깊이 5만에서 `RecursionError`)와 반복문 버전 `sum_to_iterative`가 있습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/06-recursion/recursion-basics/solution.py")
+assert s.factorial(0) == 1
+assert s.factorial(5) == 120
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 시간은 **호출 횟수 × 호출 하나의 비용**입니다. 호출이 한 갈래로 이어지면(팩토리얼) O(n), 두 갈래로 갈라지고 겹치면(순진한 피보나치) 지수적입니다.

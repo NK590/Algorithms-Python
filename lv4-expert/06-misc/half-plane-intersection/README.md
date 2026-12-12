@@ -116,6 +116,20 @@ def half_plane_intersection(planes, bound=10**9):
 - `polygon_area`, `point_in_all`, `polygon_kernel(vertices)`, `convex_polygon_intersection(first, second)`, `linear_program_2d(planes, objective)`(최적 꼭짓점이 모두 상자 위이면 `ValueError`).
 - 직접 실행하면 `N`과 `N`개의 선분(`x1 y1 x2 y2`)을 받아, 각 선분의 **왼쪽**을 허용하는 반평면 `N`개의 교집합 넓이를 출력합니다 (정수가 아니면 `분자/분모`).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/06-misc/half-plane-intersection/solution.py")
+a = [(0, 0), (2, 0), (2, 2), (0, 2)]
+b = [(1, 1), (3, 1), (3, 3), (1, 3)]
+assert abs(s.polygon_area(s.convex_polygon_intersection(a, b)) - 1) < 1e-8
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 각도 정렬이 `O(n log n)`, 덱 처리는 각 직선이 한 번 들어가고 한 번 빠지므로 `O(n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

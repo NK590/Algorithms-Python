@@ -122,6 +122,18 @@ def min_path_sum(grid):                     # 격자 최소 경로
 - `triangle_max_path`, `count_paths`, `min_path_sum`: 격자·삼각형 DP.
 - 직접 실행하면 `N`과 N개의 수를 받아 연속합의 최댓값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/07-algorithm-paradigms/dp-practice/solution.py")
+assert s.max_subarray_sum([-3, -1, -2]) == -1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 | 문제 | 시간 | 공간 |

@@ -116,6 +116,18 @@ def nim_winning_move(piles):                       # XOR != 0 이면 (더미 번
 - `winning_move_in_sum(components, grundy, next_positions)`: 합 게임에서 이기는 수 (성분 번호, 새 위치). 그런디 수가 `(전체 XOR) ⊕ (그 성분의 그런디 수)`인 이웃 위치를 찾는다.
 - 직접 실행하면 여러 판의 님 게임 예제 형식 — 테스트 수 T, 각 테스트의 더미 수 N과 N개의 크기 — 을 받아 선공이 이기면 `first`, 지면 `second`를 한 줄씩 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/06-misc/sprague-grundy/solution.py")
+assert s.nim_sum([1, 2, 3]) == 0
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 뺄셈 게임의 표는 `O(n · |moves|)`, 8진 게임은 갈라지는 경우 때문에 `O(n²)`, 합의 승패 판정은 그런디 수를 알면 `O(성분 수)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

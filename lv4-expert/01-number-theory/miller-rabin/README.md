@@ -151,6 +151,18 @@ def is_prime(n, rounds=40, rng=None):
 - `next_prime(n)`: `n`보다 큰 가장 작은 소수. 소수 밀도가 `1/ln n`이라 평균 `ln n / 2`개의 홀수만 검사하면 된다.
 - 직접 실행하면 소수 판별 응용 예제 형식 — `N`과 `N`개의 넓이 `S` — 을 받아, `2S + 1`이 소수인 `S`의 개수를 출력합니다 (`S = 2xy + x + y`로 쓸 수 없는 넓이는 `2S + 1 = (2x + 1)(2y + 1)`이 합성수가 아닌 경우).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/01-number-theory/miller-rabin/solution.py")
+assert not s.is_prime(561) and s.is_prime(563)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 `O(k log³ n)`** (밑 `k`개, 모듈러 거듭제곱 `O(log n)`번의 곱셈, 큰 정수의 곱셈 `O(log² n)`), **공간 `O(1)`**. 64비트 범위에서는 `k = 12~13`이면 충분합니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

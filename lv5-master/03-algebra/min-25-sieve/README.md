@@ -118,6 +118,18 @@ def recurse(x, j):                                       # S(x, j)
 - `sum_totient(n)`, `sum_sigma(n)`, `sum_mobius(n)`: `φ`, `σ`, `μ`의 누적합.
 - 직접 실행하면 `n` 하나를 받아 소수의 개수, 소수의 합, `Σφ(m)`을 한 줄에 하나씩 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/03-algebra/min-25-sieve/solution.py")
+assert s.prime_count(100) == 25 and s.prime_sum(10) == 17
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 1단계 `O(n^{3/4})`, 메모리 `O(√n)` (`2√n`개의 값 × 차수 + 1개 표). 2단계의 재귀 호출 수는 경험적으로 `n^{3/4}/log n`과 비슷하다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

@@ -115,6 +115,18 @@ def tsp(dist):
 - 길이 없는 곳(`dist[i][j] = INF`)이 있으면 그 경로는 자연스럽게 제외됩니다.
 - 직접 실행하면 `N`과 N×N 비용 행렬(0은 길이 없음)을 받아 최소 순회 비용을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/04-dynamic-programming/bitmask-dp/solution.py")
+assert s.assignment_min_cost([[4, 1], [2, 5]]) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 상태 `2ⁿ·n`개, 전이 `n`개 → **시간 O(2ⁿ·n²)**, **공간 O(2ⁿ·n)**. 할당 문제는 상태 `2ⁿ`, 전이 `n`개라서 O(2ⁿ·n).

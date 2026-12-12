@@ -121,6 +121,18 @@ def ordinal_ranks(values):                              # 같은 값도 서로 �
 - `max_overlap_count(intervals)`: 닫힌 구간들의 최대 겹침. 끝 좌표는 `r + 1`에서 `−1`.
 - 직접 실행하면 `N`과 수열을 받아 압축한 좌표를 공백으로 구분해 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/08-search-techniques/coordinate-compression/solution.py")
+assert s.compress([100, -3, 100, 7]) == [2, 0, 2, 1]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n log n)**(정렬이 지배적, 각 값의 순위 찾기는 `bisect`로 `O(log n)`), **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

@@ -124,6 +124,19 @@ def n_queens_count(n):
 - 표준 스도쿠 퍼즐은 이 환경에서 약 0.001초에 풀렸습니다.
 - 직접 실행하면 `N`을 받아 N-Queen의 경우의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/07-algorithm-paradigms/backtracking/solution.py")
+assert s.n_queens_count(3) == 0
+assert s.n_queens_count(4) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 최악의 경우 시간은 **경우의 수 전체**(순열 O(n!), 부분집합 O(2ⁿ))이고, 가지치기로 얼마나 줄어드는지는 문제마다 다릅니다. 공간은 재귀 깊이 O(n)입니다.

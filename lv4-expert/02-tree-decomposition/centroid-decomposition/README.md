@@ -151,6 +151,19 @@ def build(n, adj):
 - `NearestMarked(decomposition)`: `mark(v)`, `nearest(v)` (칠한 정점이 없으면 무한대).
 - 직접 실행하면 거리 질의 예제 형식 — 정점 `N`, 질의 `M`, 간선, 질의 `1 v`(빨강으로 칠하기), `2 v`(가장 가까운 빨간 정점까지 거리), 정점 1은 처음부터 빨강 — 을 처리합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/02-tree-decomposition/centroid-decomposition/solution.py")
+t = s.CentroidDecomposition(4, [(0, 1), (1, 2), (1, 3)])
+assert t.count_paths_with_length(2) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 분해 `O(n log n)` (각 정점이 `O(log n)`개 조각에 들어가고 조각마다 BFS 한 번). 공간 `O(n log n)` (정점당 `dist` 목록). 쌍 세기는 정렬이 들어가면 `O(n log² n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

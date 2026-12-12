@@ -134,6 +134,18 @@ def z_search(text, pattern):
 - 구분자로 `None`을 쓰면 문자열이든 숫자 리스트든 같은 코드로 됩니다. 문자열만 다룬다면 `pattern + "\0" + text`처럼 입력에 나올 수 없는 글자를 써도 됩니다.
 - 직접 실행하면 두 줄(본문 `T`, 패턴 `P`)을 받아 `P`가 `T`에 나오는 횟수와 시작 위치(1부터)를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/05-strings-advanced/z-algorithm/solution.py")
+assert s.z_search("ababa", "aba") == [0, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **Z 배열**: 시간 **O(n)**, 공간 **O(n)**. 비교는 합쳐서 많아야 `2n`번입니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

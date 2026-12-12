@@ -123,6 +123,18 @@ def mo(n, queries, add, remove, answer):
 - `pointer_moves(order, queries)`: 어떤 순서로 처리할 때 끝점이 움직이는 총 칸 수. 순서를 비교해 볼 때 씁니다.
 - 직접 실행하면 구간 종류 수 예제 형식 — `N`, 수열, `M`, `M`개의 질의(1부터, 양 끝 포함) — 을 받아 각 구간의 서로 다른 값의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/06-query-techniques/mos-algorithm/solution.py")
+assert s.distinct_counts([1, 1, 2], [(0, 2), (1, 3)]) == [1, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n√q + q log q)**(정렬 포함, `add`/`remove`가 `O(1)`일 때), **공간 O(n + q)**. 이 문서에서는 `n ≈ q`로 보고 `O(n√n)`이라고도 부릅니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

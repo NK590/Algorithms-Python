@@ -143,6 +143,21 @@ class Trie:
 - `longest_common_prefix(words)`, `max_xor_pair(numbers, bits=31)`(이진 트라이, 음수가 없는 수).
 - 직접 실행하면 `N M`, 집합 `S`의 `N`개 문자열, 질의 `M`개 문자열을 받아 질의 중 `S`에 있는 것의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/07-strings/trie/solution.py")
+t = s.Trie()
+t.insert("to")
+t.insert("top")
+assert t.count("to") == 1 and t.count_prefix("to") == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 삽입·검색·접두사 질의 모두 **O(L)** (`L`은 그 문자열 길이, 저장된 단어 수와 무관). 공간은 **O(전체 글자 수)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

@@ -77,6 +77,19 @@ def count_triangle_loops(n):          # 안쪽 반복이 i 번인 이중 반복�
 
 `max_n`은 연산 횟수가 n에 대해 증가하는 함수라는 점을 이용한 이분 탐색입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/04-io-and-complexity/time-complexity/solution.py")
+assert s.count_nested_loops(5) == 25
+assert s.count_nested_loops(10) == 100
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 어림값 "1초 ≈ 10^8 연산"은 C++ 기준입니다. **파이썬(CPython)은 수십 배 느리므로** 위 표에서 n을 한두 단계 낮춰 생각하세요. (O(n²)이면 n ≤ 3000 ~ 5000 정도)

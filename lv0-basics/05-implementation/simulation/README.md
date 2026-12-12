@@ -97,6 +97,18 @@ def simulate_robot(commands, rows, cols):
 
 요세푸스는 `deque.rotate(-(k - 1))`로 앞의 k−1명을 뒤로 보내 시뮬레이션하고(`josephus_order`), 점화식 `J(n) = (J(n−1) + k) mod n`으로 마지막 생존자만 O(n)에 구합니다(`josephus_last`). 두 방법이 같은 답을 내는 것을 테스트가 확인합니다. 시계 계산(`add_minutes`)은 하루 1440분으로 나눈 나머지를 씁니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/05-implementation/simulation/solution.py")
+assert s.josephus_order(5, 2) == [2, 4, 1, 5, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 시간은 **단계 수 × 단계당 비용**입니다. 로봇은 명령 수에 비례하고, 요세푸스(덱)는 O(n·k) 또는 O(n)입니다.

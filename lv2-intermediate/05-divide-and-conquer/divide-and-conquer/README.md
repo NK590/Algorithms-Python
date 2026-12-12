@@ -123,6 +123,18 @@ def max_subarray_dc(numbers):
 - `z_order_index(n, r, c)`: Z 순서에서의 번호. 직접 실행하면 `N r c`를 받아 출력합니다.
 - `quad_tree(grid)`, `count_uniform_regions(grid)`: 쿼드 트리 압축, 9등분 후 같은 값 영역 세기.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/05-divide-and-conquer/divide-and-conquer/solution.py")
+assert s.max_subarray_dc([-1, 2, 3, -2]) == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 대부분 **시간 O(n log n)**, **공간 O(log n) ~ O(n)** (재귀 깊이와 합치기 버퍼). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

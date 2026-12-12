@@ -130,6 +130,19 @@ def mod_inverse(a, m):
 - 직접 실행하면 `A B C`를 받아 `A·x + B·y = C`의 정수 해(`x`가 0 이상으로 가장 작은 것)를 출력합니다. 해가 없으면 `-1`.
 - 파이썬 3.8 이상에서는 역원만 필요하면 `pow(a, -1, m)`이 간단하고 더 빠릅니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/02-number-theory/extended-euclidean-algorithm/solution.py")
+d, x, y = s.extended_gcd(18, 30)
+assert d == 18 * x + 30 * y == 6
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(log min(a, b))**: 유클리드 호제법과 같은 횟수의 나눗셈. 최악은 인접한 피보나치 수입니다 (`354224848179261931`과 `218922995834555169`는 58단계). **공간 O(1)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

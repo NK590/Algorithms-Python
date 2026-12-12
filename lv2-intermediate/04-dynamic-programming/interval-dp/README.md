@@ -113,6 +113,18 @@ def min_merge_cost(sizes):
 - `burst_balloons(nums)`: 풍선 터뜨리기.
 - 직접 실행하면 테스트 케이스 수 `T`와 케이스마다 `K`, K개의 파일 크기를 받아 최소 합치는 비용을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/04-dynamic-programming/interval-dp/solution.py")
+assert s.min_merge_cost([10, 30, 20]) == 100
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 상태 `O(n²)`개, 상태당 분할 위치 `O(n)`개 → **시간 O(n³)**, **공간 O(n²)**. 양 끝만 보는 경우는 상태당 O(1)이라 O(n²).

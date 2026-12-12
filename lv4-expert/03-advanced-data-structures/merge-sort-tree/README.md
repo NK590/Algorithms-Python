@@ -109,6 +109,19 @@ class MergeSortTree:
 - 정렬은 파이썬의 `sorted`가 합니다. 이미 정렬된 두 구간의 이어 붙임은 Timsort가 선형 시간에 병합하므로 직접 병합을 짜지 않아도 됩니다.
 - 직접 실행하면 이전 답 XOR 질의 예제 형식 — `N`, 수열, `M`, 질의 `a b c`(직전 답 `last`로 `i = a xor last`, `j = b xor last`, `k = c xor last`를 복원, 1부터) — 를 받아 `a[i..j]`에서 `k`보다 큰 원소의 수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/03-advanced-data-structures/merge-sort-tree/solution.py")
+t = s.MergeSortTree([4, 1, 2, 5])
+assert t.count_less(0, 3, 4) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 준비 `O(n log n)`, `count_*`/`predecessor`/`successor`/`sum_less` `O(log² n)`, `kth_smallest` `O(log³ n)`, `update` 최악 `O(n)`. 메모리 `O(n log n)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

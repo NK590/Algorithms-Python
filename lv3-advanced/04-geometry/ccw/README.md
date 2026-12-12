@@ -122,6 +122,18 @@ def point_in_polygon(p, polygon):      # "inside" | "boundary" | "outside"
 - `triangle_area2`, `is_convex_polygon(points, allow_collinear=False)`, `on_segment(p, a, b)`, `point_in_triangle(p, a, b, c)`, `sort_by_angle(points, origin=(0, 0))`.
 - 직접 실행하면 세 점을 받아 반시계면 `1`, 시계면 `-1`, 일직선이면 `0`을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/04-geometry/ccw/solution.py")
+assert s.ccw((0, 0), (2, 0), (1, 1)) == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `cross`, `ccw`, `on_segment`, `point_in_triangle`: **O(1)**. 다각형 넓이·볼록 판정·점의 위치: **O(n)**. 각도순 정렬: **O(n log n)**. 공간 `O(1)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

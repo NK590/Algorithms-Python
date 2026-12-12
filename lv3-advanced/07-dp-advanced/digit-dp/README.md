@@ -112,6 +112,18 @@ def digit_dp(upper, init, step, base=10):
 - 조건을 직접 만들 때는 `step`만 바꿉니다. 예: `lambda total, d: (total + d, 0)`은 자릿수 합을 상태로, `None`을 돌려주면 그 수는 세지 않습니다.
 - 직접 실행하면 `N`을 받아 `1..N`에서 `0`부터 `9`까지 각각 몇 번 나오는지 한 줄에 출력합니다 (자릿수 출현 집계 예제 형식).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/07-dp-advanced/digit-dp/solution.py")
+assert s.count_digit_occurrences(11, 1) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 `O(L · S · b)`**, **공간 `O(S)`**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

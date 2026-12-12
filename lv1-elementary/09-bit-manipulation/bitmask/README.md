@@ -115,6 +115,19 @@ def count_subsets_with_sum(numbers, target):     # 비어 있지 않은 부분�
 - `min_team_difference(synergy)`: n명을 n/2명씩 두 팀으로 나눠 능력치 차이를 최소화. 0번 사람이 속한 팀을 고정해 대칭인 절반을 건너뜁니다.
 - `process_commands(commands)`: `add/remove/check/toggle/all/empty` 명령을 원소 1~20의 집합에 적용. 직접 실행하면 `M`과 M개의 명령을 받아 `check`의 결과를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/09-bit-manipulation/bitmask/solution.py")
+mask = s.from_elements([0, 3])
+assert mask == 0b1001 and s.contains(mask, 3)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 집합 연산 하나는 **O(1)**(정수 하나의 비트 연산)입니다.

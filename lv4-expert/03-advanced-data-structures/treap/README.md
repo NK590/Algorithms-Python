@@ -123,6 +123,20 @@ def _merge(self, a, b):                         # a 의 모든 원소가 b 의 �
 - 우선순위는 시드가 있는 난수라 같은 입력이면 같은 모양입니다. 분할·병합이 재귀지만 기대 깊이가 `O(log n)`이라 재귀 한도 문제가 없습니다 (아래 표 참고).
 - 직접 실행하면 구간 뒤집기와 구간 합 예제 형식 — `N Q`, 수열, 질의 `0 l r`(반열린 `[l, r)` 뒤집기) 또는 `1 l r`(합 출력) — 을 처리합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/03-advanced-data-structures/treap/solution.py")
+a = s.ImplicitTreap([1, 2, 3, 4])
+a.reverse(1, 4)
+assert a.to_list() == [1, 4, 3, 2]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `split`, `merge`, 삽입, 삭제, 구간 연산 모두 기대 `O(log n)` (우선순위가 무작위일 때, 입력과 무관하게). 최악은 `O(n)`이지만 확률이 극히 낮습니다. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

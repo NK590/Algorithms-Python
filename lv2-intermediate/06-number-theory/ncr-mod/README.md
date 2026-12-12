@@ -137,6 +137,18 @@ def binomial_pascal(n, r, mod):                  # mod 가 합성수여도 됨, 
 - 직접 실행하면 `N K`를 받아 `C(N, K) mod 1,000,000,007`을 출력합니다 (`binomial_once`).
 - `binomial_once(100, 50)`은 `538992043`, `binomial_once(10**9, 3)`은 `999999923`입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/06-number-theory/ncr-mod/solution.py")
+assert s.binomial_once(5, 2, 7) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 | 방법 | 전처리 | 질의 | 쓸 곳 |

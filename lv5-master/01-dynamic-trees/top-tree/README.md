@@ -114,6 +114,21 @@ class StaticTopTree:
 - `LinearTreeDP(n, edges, a, b, mod)`: `set_values(v, a=…, b=…)`, `root_val()`.
 - 직접 실행하면 정적 탑 트리의 정점 가중치 갱신 예제 형식 — `n m`, 정점 가중치, 간선 `n − 1`개, 질의 `x y`(`a_x = y`로 바꾸고) — 마다 최대 가중치 독립 집합의 값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/01-dynamic-trees/top-tree/solution.py")
+t = s.TreeMaxIndependentSet(3, [(0, 1), (1, 2)], [2, 3, 2])
+assert t.best() == 4
+t.set_weight(1, 5)
+assert t.best() == 5
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 구성 `O(n)`(가중치 균형 분할이 선형), 갱신 `O(log n)`(클러스터 트리의 깊이). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

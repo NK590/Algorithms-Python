@@ -132,6 +132,18 @@ def search(self, roots):                                   # 증가 경로의 �
 - `gallai_edmonds(n, edges)` → `{"size", "mate", "D", "A", "C"}`: 최대 매칭과 분해. 짝 없는 정점 전부를 한 번에 뿌리로 하는 탐색은 *현재 매칭이 최대일 때만* 안전하다 (서로 다른 트리의 짝수 정점이 간선으로 이어지지 않기 때문).
 - 직접 실행하면 0번부터 번호를 매긴 그래프 형식 — `N M`, 이어서 `M`줄의 `a b` — 를 받아 매칭 크기와 짝 지은 간선을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv5-master/02-matching-matroid/blossom/solution.py")
+assert s.max_matching(3, [(0, 1), (1, 2), (2, 0)])[0] == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 시간 `O(V³)` (탐색 하나 `O(V² + E)`, 정점마다 한 번). 메모리 `O(V + E)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

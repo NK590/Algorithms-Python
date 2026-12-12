@@ -83,6 +83,20 @@ def insert_at(arr, index, value):
 | 최댓값·합 | `max(arr)`, `sum(arr)` | O(n) |
 | 구간 복사 | `arr[a:b]` | O(b − a) |
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/01-data-structures/array/solution.py")
+a = [1, 3]
+s.insert_at(a, 1, 2)
+assert a == [1, 2, 3]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 읽기·쓰기 O(1), 끝에 추가·제거 O(1), 중간 삽입·삭제 O(n), 전체 훑기 O(n)입니다.

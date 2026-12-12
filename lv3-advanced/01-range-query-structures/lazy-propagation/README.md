@@ -128,6 +128,20 @@ class LazySegmentTree:
 - 편의 생성 함수: `range_add_range_sum(values)`, `range_add_range_min(values)`, `range_assign_range_sum(values)`. 모두 `update(left, right, f)`, `query(left, right)`, `get(index)`.
 - 직접 실행하면 `N M K`, `N`개의 수, `M + K`개의 질의(`1 b c d`: `b`..`c`번째에 `d` 더하기, `2 b c`: 합)를 받아 합 질의의 결과를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/01-range-query-structures/lazy-propagation/solution.py")
+t = s.range_add_range_sum([1, 2, 3])
+t.update(0, 2, 5)
+assert t.query(1, 3) == 10
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간**: 구간 갱신·구간 질의 각각 **O(log n)**, 구축 `O(n)`. 한 번의 연산에서 방문하는 노드가 `O(log n)`개이고 `push`는 방문한 노드마다 상수 시간. **공간 O(n)**(`tree`, `lazy` 각 `2 · size`). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

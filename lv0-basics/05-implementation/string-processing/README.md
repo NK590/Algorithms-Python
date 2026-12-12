@@ -69,6 +69,18 @@ def count_words(s):
 
 함께 있는 함수: `run_length_encode` / `run_length_decode`, `longest_common_prefix`, `split_by`(내장 `split`을 직접 구현), `count_croatian`.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/05-implementation/string-processing/solution.py")
+assert s.longest_common_prefix(["flow", "flower", "flight"]) == "fl"
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 대부분 문자열을 한 번 훑는 **O(n)** 입니다. 길이 10^6도 문제없습니다.

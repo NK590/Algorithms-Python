@@ -104,6 +104,18 @@ def knapsack_01(items, capacity):          # items = [(무게, 가치), ...]
 - `subset_sum`, `can_partition_equal`: 합이 정확히 S인 부분집합, 같은 합으로 둘로 나누기.
 - 직접 실행하면 `N K`와 N개의 `W V`를 받아 가치의 최댓값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/04-dynamic-programming/knapsack/solution.py")
+assert s.knapsack_01([(2, 5), (3, 6)], 4) == 6
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(NK)**, **공간 O(K)** (1차원 표) 또는 O(NK) (복원이 필요한 2차원 표). K가 N에 대해 지수적으로 커질 수 있어 이 시간은 **의사 다항 시간**입니다(입력 크기에 대해서는 NP-완전).

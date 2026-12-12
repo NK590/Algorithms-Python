@@ -114,6 +114,18 @@ def lcs_table(a, b):
 - `shortest_common_supersequence`: 두 문자열을 모두 부분 수열로 포함하는 가장 짧은 문자열.
 - 직접 실행하면 두 줄의 문자열을 받아 LCS의 길이를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/04-dynamic-programming/lcs/solution.py")
+assert s.lcs_length("ABC", "AC") == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(nm)**, **공간 O(nm)** (복원 시) 또는 O(min(n, m)) (길이만). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

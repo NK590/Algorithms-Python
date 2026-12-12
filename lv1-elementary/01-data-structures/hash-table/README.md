@@ -84,6 +84,18 @@ class HashMap:
 
 `get`, `remove`, `in`, `items`와, 활용 예인 `two_sum`, `group_anagrams`가 있습니다. 직접 실행하면 카드 N장과 질문 M개를 받아 각 질문의 수를 가지고 있으면 1, 아니면 0을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/hash-table/solution.py")
+assert s.two_sum([3, 3], 6) == (0, 1)
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 넣기·찾기·지우기가 **평균 O(1)** 입니다. 적재율을 낮게 유지하는 재배치 덕분이고, 재배치는 가끔만 일어나므로 분할 상환으로도 O(1)입니다.

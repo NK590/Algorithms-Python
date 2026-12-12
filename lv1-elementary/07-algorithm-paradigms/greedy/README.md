@@ -101,6 +101,18 @@ def greedy_coin_change(coins, amount):
 - `fractional_knapsack`: 물건을 **쪼갤 수 있으면** 무게당 가치가 큰 것부터 담는 그리디가 맞습니다. (쪼갤 수 없는 0/1 배낭은 그리디가 틀리고 [배낭 문제](../../../lv2-intermediate/04-dynamic-programming/knapsack/)의 DP가 필요합니다.)
 - `max_camping_days`: P일 중 L일만 쓸 수 있는 캠핑장을 V일 동안 쓰는 최대 일수. 직접 실행하면 `L P V`를 받아 이 값을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/07-algorithm-paradigms/greedy/solution.py")
+assert s.min_coins_dp([1, 3, 4], 6) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 대부분 **정렬이 지배**해서 **O(n log n)**, 고르는 부분은 O(n)입니다. 공간은 O(n). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

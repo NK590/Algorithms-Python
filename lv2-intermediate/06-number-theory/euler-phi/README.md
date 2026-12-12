@@ -141,6 +141,18 @@ def phi_table(limit):
 - `count_proper_reduced_fractions(n)`: `0 < p < q ≤ n`이고 `gcd(p, q) = 1`인 분수 `p/q`의 개수. 분모가 `q`인 기약분수는 `φ(q)`개라서 `Σ_{q=2..n} φ(q)`입니다. `n = 5`이면 `1+2+2+4 = 9`(`1/2, 1/3, 2/3, 1/4, 3/4, 1/5, 2/5, 3/5, 4/5`), `n = 100`이면 `3043`.
 - 직접 실행하면 `N`을 받아 `φ(N)`을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/06-number-theory/euler-phi/solution.py")
+assert s.phi(12) == 4
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - `phi(n)`: **시간 O(√n)**(소인수분해와 같다), **공간 O(1)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

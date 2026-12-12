@@ -101,6 +101,19 @@ def shortest_subarray_at_least(arr, s):            # arr 의 원소는 모두 �
 
 `count_subarrays_with_sum`(합이 정확히 target인 구간 수), `merge_sorted`도 있습니다. 직접 실행하면 `N M`과 N개의 양의 정수를 받아 합이 M인 연속 구간의 개수를 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/04-range-techniques/two-pointers/solution.py")
+assert s.count_subarrays_with_sum([1, 2, 3], 3) == 2
+assert s.count_subarrays_with_sum([1, 2, 3], 0) == 0
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 두 포인터가 각각 최대 n번씩만 움직이므로 **O(n)** 입니다. n = 10^6도 가능합니다. (정렬이 필요하면 O(n log n))

@@ -79,6 +79,18 @@ def neighbors(r, c, rows, cols):
 
 `make_grid`, `transpose`, `rotate_clockwise`, `spiral_grid`, `row_and_column_sums`도 있고, 흔한 실수를 보여 주는 `make_grid_wrong`을 함께 두었습니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/01-data-structures/two-dimensional-array/solution.py")
+assert s.rotate_clockwise([[1, 2, 3], [4, 5, 6]]) == [[4, 1], [5, 2], [6, 3]]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 한 칸 접근은 O(1)이고, 모든 칸을 한 번 훑는 데 O(행 × 열)입니다.

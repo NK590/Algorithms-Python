@@ -121,6 +121,18 @@ def max_weight_independent_set(n, weights, edges):
 - 가중치가 음수인 정점은 고르지 않는 것이 이득입니다(`[-5, 4, -1]` 사슬 → 4만 선택).
 - 직접 실행하면 `N`, 가중치, N−1개의 간선을 받아 최댓값과 고른 정점들을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/03-trees/tree-dp/solution.py")
+assert s.min_vertex_cover(4, [(0, 1), (0, 2), (0, 3)]) == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(n)**: 정점마다 자식을 한 번씩 봅니다. **공간 O(n)**. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

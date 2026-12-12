@@ -69,6 +69,18 @@ def divisors(n):
 
 `is_perfect_number`(자기 자신을 뺀 약수의 합이 자기와 같은 수), `kth_divisor`, `multiples`도 있습니다. 10^4 이하의 완전수는 6, 28, 496, 8128입니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv0-basics/02-number-theory/divisors-and-multiples/solution.py")
+assert s.divisors(16) == [1, 2, 4, 8, 16]
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 약수 하나 구하기가 아니라 **전부 구하는** 데 O(√n)입니다. n = 10^12이면 10^6번 반복으로 충분합니다.

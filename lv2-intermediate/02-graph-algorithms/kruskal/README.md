@@ -111,6 +111,18 @@ def kruskal(n, edges, maximize=False):
 - `kruskal_until_components(n, edges, k)`: 연결 요소가 `k`개가 될 때까지만 합치고 그 비용을 돌려줍니다. 처음부터 `k`개보다 많으면 `None`.
 - 직접 실행하면 `V E`와 `A B C`(E줄)를 받아 MST의 가중치 합을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv2-intermediate/02-graph-algorithms/kruskal/solution.py")
+assert s.kruskal(3, [(0, 1, 5), (0, 2, 1), (1, 2, 2)])[0] == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 O(E log E)**: 정렬이 지배합니다. 유니온 파인드는 간선당 거의 상수입니다. **공간 O(V+E)**.

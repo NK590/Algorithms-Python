@@ -131,6 +131,20 @@ class SqrtSum:
 - 구간이 범위를 벗어나면 `ValueError`. 빈 구간은 아무 일도 하지 않습니다.
 - 직접 실행하면 구간 빈도 갱신 예제 형식 — `N`, 수열, `M`, 질의 `1 i v`(`A[i] = v`) 또는 `2 l r k`(`A[l..r]`에서 `k`보다 큰 원소의 수, 모두 1부터·양 끝 포함) — 을 처리해 2번 질의의 답을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/06-query-techniques/sqrt-decomposition/solution.py")
+a = s.SqrtSum([1, 2, 3])
+a.add(1, 3, 4)
+assert a.sum(0, 3) == 14
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **연산 하나 `O(√n)`**(`SqrtCountGreater`의 질의는 `O(B + (n/B)·log B)`), **공간 `O(n)`**. 구축 `O(n)` 또는 `O(n log B)`(정렬). ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

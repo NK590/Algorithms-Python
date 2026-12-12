@@ -144,6 +144,18 @@ def absorbing_chain(transitions, absorbing):
 - `expected_inversions(n)`, `expected_fixed_points(n)`: 선형성으로 얻은 닫힌 식.
 - 직접 실행하면 `목표 면의 수`를 받아 합이 목표 이상이 될 때까지 굴리는 횟수의 기댓값을 기약분수 `p/q`와 `p·q⁻¹ mod 998244353`으로 두 줄에 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/07-dp-advanced/expected-value-dp/solution.py")
+assert s.coupon_collector(2) == 3
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **주사위 기댓값: 시간 `O(목표)`**(슬라이딩 윈도우), 분수를 쓰면 분모 길이만큼 느려지고 모듈러면 `O(목표)` 정수 연산. **연립방정식(`Fraction`): `O(S³)`**, `S`는 일반 상태 수. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

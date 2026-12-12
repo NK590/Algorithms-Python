@@ -152,6 +152,18 @@ def linear_recurrence_nth(coeffs, initial, n, mod=None):
 - `longest_walks(weights, length)`: (max, +) 거듭제곱 — 없는 간선은 `None`, 결과의 `None`은 "그런 경로 없음".
 - 직접 실행하면 `n`을 받아 `F(n) mod 1 000 000 007`을 출력합니다 (피보나치 계산 예제 형식, `n ≤ 10¹⁸`).
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv3-advanced/07-dp-advanced/matrix-exponentiation/solution.py")
+assert s.fibonacci_matrix(10, 1000) == 55
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 `O(k³ log n)`**, **공간 `O(k²)`**. `k`는 상태 수, `n`은 지수. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

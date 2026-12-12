@@ -125,6 +125,19 @@ class WaveletMatrix:
 - 층마다 값의 접두사 합 `prefix_sums`도 저장합니다 (합 질의용, 메모리 두 배).
 - 직접 실행하면 구간 순위 질의 예제 형식 — `N Q`, 수열, 질의 `l r k`(반열린 `[l, r)`, `k`는 0부터) — 를 받아 각 질의의 답을 출력합니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv4-expert/03-advanced-data-structures/wavelet-tree/solution.py")
+t = s.WaveletMatrix([4, 2, 2, 5])
+assert t.count_equal(1, 4, 2) == 2
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 준비 `O(n log σ)`, 질의 `O(log σ)` (`σ` = 서로 다른 값의 수, `log σ ≤ 18` 정도). 메모리 `O(n log σ)`. ([복잡도 치트시트](../../../docs/complexity-cheatsheet.md))

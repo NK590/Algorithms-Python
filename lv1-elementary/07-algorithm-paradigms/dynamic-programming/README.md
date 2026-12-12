@@ -117,6 +117,18 @@ def fib_fast(n):                          # 직전 두 값만 필요하니 변�
 
 **기본값 함정**: `def fib_memo(n, memo={})`처럼 변경 가능한 값을 기본 인자로 쓰면 호출 사이에 공유되므로 `None`을 받아 안에서 만듭니다.
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/07-algorithm-paradigms/dynamic-programming/solution.py")
+assert s.fib_memo(10) == s.fib_table(10)[10] == 55
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - **시간 = 상태 수 × 상태당 전이 수**, **공간 = 상태 수**. 피보나치는 O(n) 시간, O(1) 공간(변수 둘)입니다.

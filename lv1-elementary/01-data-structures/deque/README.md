@@ -68,6 +68,21 @@ def push_front(self, value):
 
 `push_back`, `pop_front`, `pop_back`, `front`, `back`, `to_list`, 회문 검사(`is_palindrome`), 명령 처리(`process_commands`)도 있습니다. 직접 실행하면 `N`과 N개의 명령을 받아 결과를 출력합니다. (비었을 때 -1)
 
+### 직접 실행해 보기
+
+저장소 최상위 폴더에서 실행하세요. `assert`가 통과하면 아무것도 출력되지 않습니다.
+
+<!-- RUNNABLE -->
+```python
+from tools.loader import load_solution
+
+s = load_solution("lv1-elementary/01-data-structures/deque/solution.py")
+q = s.Deque()
+q.push_back(3)
+q.push_front(1)
+assert q.pop_back() == 3 and q.pop_front() == 1
+```
+
 ## 5. 복잡도와 입력 크기 가이드
 
 - 양쪽 끝의 넣기·빼기는 모두 O(1)입니다. 배열이 커지는 순간만 O(n)이지만 평균(분할 상환)으로는 O(1)입니다.
