@@ -55,3 +55,10 @@ Lv3에서 [디닉](../../lv3-advanced/03-graph-advanced/dinic/)(최대 유량)�
 3. [하한·상한과 수급이 있는 순환 유량](bounded-circulation/)에서 간선별 수송량을 복원합니다.
 
 선행: [디닉](../../lv3-advanced/03-graph-advanced/dinic/), [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/), [다익스트라](../../lv2-intermediate/01-shortest-path/dijkstra/), [벨만-포드](../../lv2-intermediate/01-shortest-path/bellman-ford/). 이후: [블로섬](../../lv5-master/02-matching-matroid/blossom/), [매트로이드 교집합](../../lv5-master/02-matching-matroid/matroid-intersection/) (Lv5).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 음수 간선이 있는 희소 방향 그래프에서 모든 쌍의 거리를 구합니다. | [존슨 알고리즘](johnson/) | O(V(V+E) log(E+2)) |
+| 간선 하한과 정점 순공급을 만족하며 총수송 비용을 최소화합니다. | [최소 비용 순환 유량](min-cost-circulation/) | O(V(E+V)(F+C+1)) |

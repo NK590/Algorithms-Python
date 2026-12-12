@@ -41,3 +41,9 @@
 2. [기울기 트릭](slope-trick/): 볼록 함수의 변화점과 두 힙
 
 선행: [유니온 파인드](../../lv2-intermediate/02-graph-algorithms/union-find/), [세그먼트 트리](../../lv3-advanced/01-range-query-structures/segment-tree/), [우선순위 큐](../../lv1-elementary/01-data-structures/priority-queue/), [볼록 껍질 트릭](../../lv3-advanced/07-dp-advanced/convex-hull-trick/). 이후: [링크-컷 트리](../01-dynamic-trees/link-cut-tree/)의 온라인 판.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 행렬 항을 상수 시간에 평가할 수 있고 모든 부분행렬의 행 최솟값 위치가 단조입니다. | [SMAWK와 완전 단조 행렬](smawk/) | O(R+C) 조회 |

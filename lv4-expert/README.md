@@ -47,6 +47,11 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [번사이드 보조정리 (Burnside's Lemma)](01-number-theory/burnside-lemma/) | `done` | 군의 원소 수 \|G\| × 자리 수 n (필요하면 약수만 O(d(n))) | [euler-phi](../lv2-intermediate/06-number-theory/euler-phi/), [permutations-and-combinations](../lv0-basics/03-brute-force/permutations-and-combinations/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
 | [이산 로그 (Baby-step Giant-step)](01-number-theory/discrete-logarithm/) | `done` | 기대 O(√m) 모듈러 연산 | [meet-in-the-middle](../lv3-advanced/06-query-techniques/meet-in-the-middle/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
 | [원시근과 단위근](01-number-theory/primitive-root/) | `done` | 인수분해 및 소수 판정 이후 O(C·ω(p−1)·log p) 모듈러 연산 | [euler-phi](../lv2-intermediate/06-number-theory/euler-phi/), [pollard-rho](01-number-theory/pollard-rho/) |
+| [디리클레 쌍곡선 방법](01-number-theory/dirichlet-hyperbola/) | `done` | O(√N) | [divisor-sieve](../lv1-elementary/06-number-theory/divisor-sieve/) |
+| [톤넬리–섕크스](01-number-theory/tonelli-shanks/) | `done` | O((z+log p) log p) 모듈러 곱 | [fermat-little-theorem](../lv2-intermediate/06-number-theory/fermat-little-theorem/), [primitive-root](01-number-theory/primitive-root/) |
+| [폴리그–헬먼 이산 로그](01-number-theory/pohlig-hellman/) | `done` | 시행 나눗셈 O(√p), 이후 O(Σ(q+e log p)) 모듈러 곱 | [primitive-root](01-number-theory/primitive-root/), [discrete-logarithm](01-number-theory/discrete-logarithm/), [chinese-remainder-theorem](../lv3-advanced/02-number-theory/chinese-remainder-theorem/) |
+| [월시–하다마르 변환과 XOR 합성곱](01-number-theory/walsh-hadamard/) | `done` | O(N log N) | [subset-zeta-transform](06-misc/subset-zeta-transform/) |
+| [소수 법 가우스 소거](01-number-theory/modular-elimination/) | `done` | O(mn min(m,n)+n log p) | [gaussian-elimination](../lv3-advanced/02-number-theory/gaussian-elimination/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
 
 ### [트리 분해 (Tree Decomposition)](02-tree-decomposition/)
 
@@ -54,6 +59,8 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 |---|---|---|---|
 | [헤비-라이트 분할 (Heavy-Light Decomposition, HLD)](02-tree-decomposition/heavy-light-decomposition/) | `done` | 전처리 O(n), 경로 질의 O(log² n) (구간 트리 사용 시), LCA O(log n) | [segment-tree](../lv3-advanced/01-range-query-structures/segment-tree/), [lazy-propagation](../lv3-advanced/01-range-query-structures/lazy-propagation/), [fenwick-tree](../lv3-advanced/01-range-query-structures/fenwick-tree/), [lca](../lv3-advanced/03-graph-advanced/lca/), [tree-dp](../lv2-intermediate/03-trees/tree-dp/) |
 | [센트로이드 분해 (Centroid Decomposition)](02-tree-decomposition/centroid-decomposition/) | `done` | 분해 O(n log n), 거리 기반 쌍 세기 O(n log² n) (정렬) 또는 O(n log n) (해시), 질의·갱신 O(log n) | [tree-dp](../lv2-intermediate/03-trees/tree-dp/), [dfs](../lv1-elementary/05-graph-basics/dfs/), [bfs](../lv1-elementary/05-graph-basics/bfs/), [divide-and-conquer](../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/), [two-pointers](../lv1-elementary/04-range-techniques/two-pointers/) |
+| [DSU on Tree와 빈도 바구니](02-tree-decomposition/dsu-on-tree/) | `done` | 기대 O(n log(n+1)) | [small-to-large](../lv3-advanced/03-graph-advanced/small-to-large/), [subtree-flattening](../lv3-advanced/03-graph-advanced/subtree-flattening/) |
+| [가상 트리와 거리 합](02-tree-decomposition/virtual-tree/) | `done` | 전처리 O(n log n), 질의 O(k log n) | [lca](../lv3-advanced/03-graph-advanced/lca/), [subtree-flattening](../lv3-advanced/03-graph-advanced/subtree-flattening/) |
 
 ### [고급 자료구조 (Advanced Data Structures)](03-advanced-data-structures/)
 
@@ -68,6 +75,8 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [병렬 이분 탐색 (Parallel Binary Search)](03-advanced-data-structures/parallel-binary-search/) | `done` | O(m log m + (n + m + q) α(n) log(w+2)) | [parametric-search](../lv2-intermediate/08-search-techniques/parametric-search/), [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
 | [XOR 선형 기저 (XOR Linear Basis)](03-advanced-data-structures/xor-basis/) | `done` | 삽입·표현 복원·최댓값 질의 각각 O(B)번의 비트 연산 | [bitwise-operators](../lv1-elementary/09-bit-manipulation/bitwise-operators/), [bitmask](../lv1-elementary/09-bit-manipulation/bitmask/) |
 | [2차원 세그먼트 트리](03-advanced-data-structures/segment-tree-2d/) | `done` | 구축 O(HW), 연산 O(log(H+1)·log(W+1)) | [segment-tree](../lv3-advanced/01-range-query-structures/segment-tree/), [two-dimensional-prefix-sum](../lv1-elementary/04-range-techniques/two-dimensional-prefix-sum/) |
+| [세그먼트 트리 비츠](03-advanced-data-structures/segment-tree-beats/) | `done` | O((n+Q) log(n+1)) 총계 | [lazy-propagation](../lv3-advanced/01-range-query-structures/lazy-propagation/) |
+| [동적 세그먼트 트리 병합](03-advanced-data-structures/segment-tree-merge/) | `done` | O(n log(n+1)) | [sparse-segment-tree](../lv3-advanced/01-range-query-structures/sparse-segment-tree/), [tree-dp](../lv2-intermediate/03-trees/tree-dp/) |
 
 ### [흐름과 매칭 심화 (Flow & Matching)](04-flow-matching/)
 
@@ -76,6 +85,8 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [하한·상한과 수급이 있는 순환 유량 (Bounded Circulation)](04-flow-matching/bounded-circulation/) | `done` | O((V+2)²(E+V)) | [dinic](../lv3-advanced/03-graph-advanced/dinic/) |
 | [최소 비용 최대 유량 (Min-Cost Max-Flow, MCMF)](04-flow-matching/min-cost-max-flow/) | `done` | O(F · E log V) (F = 증가 경로 횟수 ≤ 총 유량), SPFA는 O(F · VE) 최악 | [dinic](../lv3-advanced/03-graph-advanced/dinic/), [bellman-ford](../lv2-intermediate/01-shortest-path/bellman-ford/), [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/), [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/) |
 | [헝가리안 알고리즘 (Hungarian Algorithm)](04-flow-matching/hungarian-algorithm/) | `done` | O(n² m) (n ≤ m, 행렬이 꽉 찬 경우), 정사각 O(n³) | [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/), [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/), [min-cost-max-flow](04-flow-matching/min-cost-max-flow/) |
+| [존슨 알고리즘](04-flow-matching/johnson/) | `done` | O(V(V+E) log(E+2)) | [bellman-ford](../lv2-intermediate/01-shortest-path/bellman-ford/), [dijkstra](../lv2-intermediate/01-shortest-path/dijkstra/) |
+| [최소 비용 순환 유량](04-flow-matching/min-cost-circulation/) | `done` | O(V(E+V)(F+C+1)) | [bounded-circulation](04-flow-matching/bounded-circulation/), [min-cost-max-flow](04-flow-matching/min-cost-max-flow/) |
 
 ### [문자열 심화 (Advanced Strings)](05-strings/)
 
@@ -84,6 +95,7 @@ Python으로 풀 때는 같은 점근 복잡도에서도 자료의 모양과 연
 | [접미사 자동자 (Suffix Automaton)](05-strings/suffix-automaton/) | `done` | 만들기 O(n) (알파벳 크기 상수), 부분 문자열 포함·횟수 질의 O(\|패턴\|) | [trie](../lv2-intermediate/07-strings/trie/), [kmp](../lv2-intermediate/07-strings/kmp/), [suffix-array-lcp](../lv3-advanced/05-strings-advanced/suffix-array-lcp/) |
 | [회문 트리 (Eertree)](05-strings/palindromic-tree/) | `done` | 문자 n개 구축 기대 O(n), 전체 등장 횟수 집계 O(p) | [manacher](../lv3-advanced/05-strings-advanced/manacher/), [trie](../lv2-intermediate/07-strings/trie/) |
 | [순환 문자열의 최소 표현](05-strings/minimum-rotation/) | `done` | O(n) | [string-basics](../lv0-basics/01-data-structures/string-basics/), [kmp](../lv2-intermediate/07-strings/kmp/) |
+| [해시 충돌과 결정적 문자열 검증](05-strings/exact-hash-matching/) | `done` | O(n+m+cm) 최악, KMP 대안 O(n+m) | [rabin-karp](../lv2-intermediate/07-strings/rabin-karp/), [kmp](../lv2-intermediate/07-strings/kmp/) |
 
 ### [기타 고급 기법 (Misc)](06-misc/)
 

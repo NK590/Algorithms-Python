@@ -196,8 +196,15 @@ flowchart LR
   n_burnside_lemma["burnside-lemma"]
   n_discrete_logarithm["discrete-logarithm"]
   n_primitive_root["primitive-root"]
+  n_dirichlet_hyperbola["dirichlet-hyperbola"]
+  n_tonelli_shanks["tonelli-shanks"]
+  n_pohlig_hellman["pohlig-hellman"]
+  n_walsh_hadamard["walsh-hadamard"]
+  n_modular_elimination["modular-elimination"]
   n_heavy_light_decomposition["heavy-light-decomposition"]
   n_centroid_decomposition["centroid-decomposition"]
+  n_dsu_on_tree["dsu-on-tree"]
+  n_virtual_tree["virtual-tree"]
   n_persistent_segment_tree["persistent-segment-tree"]
   n_merge_sort_tree["merge-sort-tree"]
   n_wavelet_tree["wavelet-tree"]
@@ -207,12 +214,17 @@ flowchart LR
   n_parallel_binary_search["parallel-binary-search"]
   n_xor_basis["xor-basis"]
   n_segment_tree_2d["segment-tree-2d"]
+  n_segment_tree_beats["segment-tree-beats"]
+  n_segment_tree_merge["segment-tree-merge"]
   n_bounded_circulation["bounded-circulation"]
   n_min_cost_max_flow["min-cost-max-flow"]
   n_hungarian_algorithm["hungarian-algorithm"]
+  n_johnson["johnson"]
+  n_min_cost_circulation["min-cost-circulation"]
   n_suffix_automaton["suffix-automaton"]
   n_palindromic_tree["palindromic-tree"]
   n_minimum_rotation["minimum-rotation"]
+  n_exact_hash_matching["exact-hash-matching"]
   n_kitamasa["kitamasa"]
   n_sprague_grundy["sprague-grundy"]
   n_aliens_trick["aliens-trick"]
@@ -223,15 +235,25 @@ flowchart LR
   n_link_cut_tree["link-cut-tree"]
   n_top_tree["top-tree"]
   n_euler_tour_tree["euler-tour-tree"]
+  n_dynamic_top_tree["dynamic-top-tree"]
   n_blossom["blossom"]
   n_matroid_intersection["matroid-intersection"]
   n_weighted_blossom["weighted-blossom"]
+  n_matroid_parity["matroid-parity"]
+  n_micali_vazirani["micali-vazirani"]
   n_berlekamp_massey["berlekamp-massey"]
   n_polynomial_operations["polynomial-operations"]
   n_min_25_sieve["min-25-sieve"]
+  n_powerful_sieve["powerful-sieve"]
+  n_polynomial_composition["polynomial-composition"]
+  n_lagrange_inversion["lagrange-inversion"]
   n_offline_dynamic_connectivity["offline-dynamic-connectivity"]
   n_slope_trick["slope-trick"]
+  n_smawk["smawk"]
   n_delaunay_triangulation["delaunay-triangulation"]
+  n_voronoi["voronoi"]
+  n_dynamic_convex_hull["dynamic-convex-hull"]
+  n_suffix_tree["suffix-tree"]
   n_array --> n_two_dimensional_array
   n_array --> n_string_basics
   n_naive_prime_check --> n_divisors_and_multiples
@@ -546,6 +568,15 @@ flowchart LR
   n_modular_inverse --> n_discrete_logarithm
   n_euler_phi --> n_primitive_root
   n_pollard_rho --> n_primitive_root
+  n_divisor_sieve --> n_dirichlet_hyperbola
+  n_fermat_little_theorem --> n_tonelli_shanks
+  n_primitive_root --> n_tonelli_shanks
+  n_primitive_root --> n_pohlig_hellman
+  n_discrete_logarithm --> n_pohlig_hellman
+  n_chinese_remainder_theorem --> n_pohlig_hellman
+  n_subset_zeta_transform --> n_walsh_hadamard
+  n_gaussian_elimination --> n_modular_elimination
+  n_modular_inverse --> n_modular_elimination
   n_segment_tree --> n_heavy_light_decomposition
   n_lazy_propagation --> n_heavy_light_decomposition
   n_fenwick_tree --> n_heavy_light_decomposition
@@ -556,6 +587,10 @@ flowchart LR
   n_bfs --> n_centroid_decomposition
   n_divide_and_conquer --> n_centroid_decomposition
   n_two_pointers --> n_centroid_decomposition
+  n_small_to_large --> n_dsu_on_tree
+  n_subtree_flattening --> n_dsu_on_tree
+  n_lca --> n_virtual_tree
+  n_subtree_flattening --> n_virtual_tree
   n_segment_tree --> n_persistent_segment_tree
   n_coordinate_compression --> n_persistent_segment_tree
   n_prefix_sum --> n_persistent_segment_tree
@@ -580,6 +615,9 @@ flowchart LR
   n_bitmask --> n_xor_basis
   n_segment_tree --> n_segment_tree_2d
   n_two_dimensional_prefix_sum --> n_segment_tree_2d
+  n_lazy_propagation --> n_segment_tree_beats
+  n_sparse_segment_tree --> n_segment_tree_merge
+  n_tree_dp --> n_segment_tree_merge
   n_dinic --> n_bounded_circulation
   n_dinic --> n_min_cost_max_flow
   n_bellman_ford --> n_min_cost_max_flow
@@ -588,6 +626,10 @@ flowchart LR
   n_bipartite_matching --> n_hungarian_algorithm
   n_dijkstra --> n_hungarian_algorithm
   n_min_cost_max_flow --> n_hungarian_algorithm
+  n_bellman_ford --> n_johnson
+  n_dijkstra --> n_johnson
+  n_bounded_circulation --> n_min_cost_circulation
+  n_min_cost_max_flow --> n_min_cost_circulation
   n_trie --> n_suffix_automaton
   n_kmp --> n_suffix_automaton
   n_suffix_array_lcp --> n_suffix_automaton
@@ -595,6 +637,8 @@ flowchart LR
   n_trie --> n_palindromic_tree
   n_string_basics --> n_minimum_rotation
   n_kmp --> n_minimum_rotation
+  n_rabin_karp --> n_exact_hash_matching
+  n_kmp --> n_exact_hash_matching
   n_matrix_exponentiation --> n_kitamasa
   n_fast_exponentiation --> n_kitamasa
   n_bitwise_operators --> n_sprague_grundy
@@ -620,6 +664,8 @@ flowchart LR
   n_tree_dp --> n_top_tree
   n_treap --> n_euler_tour_tree
   n_subtree_flattening --> n_euler_tour_tree
+  n_top_tree --> n_dynamic_top_tree
+  n_link_cut_tree --> n_dynamic_top_tree
   n_bipartite_matching --> n_blossom
   n_bfs --> n_blossom
   n_bipartite_matching --> n_matroid_intersection
@@ -627,6 +673,10 @@ flowchart LR
   n_union_find --> n_matroid_intersection
   n_blossom --> n_weighted_blossom
   n_hungarian_algorithm --> n_weighted_blossom
+  n_matroid_intersection --> n_matroid_parity
+  n_modular_elimination --> n_matroid_parity
+  n_blossom --> n_micali_vazirani
+  n_bipartite_matching --> n_micali_vazirani
   n_kitamasa --> n_berlekamp_massey
   n_modular_inverse --> n_berlekamp_massey
   n_matrix_exponentiation --> n_berlekamp_massey
@@ -636,14 +686,25 @@ flowchart LR
   n_sieve_of_eratosthenes --> n_min_25_sieve
   n_euler_phi --> n_min_25_sieve
   n_mobius_inversion --> n_min_25_sieve
+  n_min_25_sieve --> n_powerful_sieve
+  n_dirichlet_hyperbola --> n_powerful_sieve
+  n_polynomial_operations --> n_polynomial_composition
+  n_polynomial_composition --> n_lagrange_inversion
+  n_modular_inverse --> n_lagrange_inversion
   n_union_find --> n_offline_dynamic_connectivity
   n_segment_tree --> n_offline_dynamic_connectivity
   n_divide_and_conquer --> n_offline_dynamic_connectivity
   n_priority_queue --> n_slope_trick
   n_dynamic_programming --> n_slope_trick
   n_convex_hull_trick --> n_slope_trick
+  n_divide_and_conquer_optimization --> n_smawk
   n_ccw --> n_delaunay_triangulation
   n_convex_hull --> n_delaunay_triangulation
+  n_half_plane_intersection --> n_voronoi
+  n_delaunay_triangulation --> n_voronoi
+  n_convex_hull --> n_dynamic_convex_hull
+  n_sqrt_decomposition --> n_dynamic_convex_hull
+  n_suffix_array_lcp --> n_suffix_tree
   classDef lv0 fill:#d8f0d8,stroke:#555,color:#111
   class n_array,n_two_dimensional_array,n_string_basics,n_naive_prime_check,n_divisors_and_multiples,n_base_conversion,n_modular_arithmetic,n_brute_force,n_permutations_and_combinations,n_fast_io,n_time_complexity,n_simulation,n_string_processing,n_recursion_basics lv0
   classDef lv1 fill:#d6e6fb,stroke:#555,color:#111
@@ -653,9 +714,9 @@ flowchart LR
   classDef lv3 fill:#fbd9c8,stroke:#555,color:#111
   class n_fenwick_tree,n_segment_tree,n_lazy_propagation,n_sparse_table,n_sparse_segment_tree,n_extended_euclidean_algorithm,n_chinese_remainder_theorem,n_gaussian_elimination,n_lca,n_scc,n_two_sat,n_articulation_and_bridges,n_dinic,n_bipartite_matching,n_subtree_flattening,n_weighted_union_find,n_state_space_dijkstra,n_small_to_large,n_vertex_biconnected_components,n_block_cut_tree,n_kth_shortest_walk,n_replacement_paths,n_difference_constraints,n_shortest_path_count,n_ccw,n_segment_intersection,n_convex_hull,n_closest_pair,n_rectangle_union_sweep,n_calipers_width,n_z_algorithm,n_manacher,n_aho_corasick,n_suffix_array_lcp,n_binary_trie,n_mos_algorithm,n_sqrt_decomposition,n_meet_in_the_middle,n_offline_sorting_queries,n_last_occurrence_queries,n_digit_dp,n_expected_value_dp,n_divide_and_conquer_optimization,n_convex_hull_trick,n_matrix_exponentiation,n_profile_dp,n_knuth_optimization,n_monotone_deque_dp,n_submask_partition lv3
   classDef lv4 fill:#f2d0ee,stroke:#555,color:#111
-  class n_miller_rabin,n_pollard_rho,n_fft_ntt,n_mobius_inversion,n_lucas_theorem,n_burnside_lemma,n_discrete_logarithm,n_primitive_root,n_heavy_light_decomposition,n_centroid_decomposition,n_persistent_segment_tree,n_merge_sort_tree,n_wavelet_tree,n_li_chao_tree,n_treap,n_splay_tree,n_parallel_binary_search,n_xor_basis,n_segment_tree_2d,n_bounded_circulation,n_min_cost_max_flow,n_hungarian_algorithm,n_suffix_automaton,n_palindromic_tree,n_minimum_rotation,n_kitamasa,n_sprague_grundy,n_aliens_trick,n_half_plane_intersection,n_subset_zeta_transform,n_minkowski_sum,n_kd_tree lv4
+  class n_miller_rabin,n_pollard_rho,n_fft_ntt,n_mobius_inversion,n_lucas_theorem,n_burnside_lemma,n_discrete_logarithm,n_primitive_root,n_dirichlet_hyperbola,n_tonelli_shanks,n_pohlig_hellman,n_walsh_hadamard,n_modular_elimination,n_heavy_light_decomposition,n_centroid_decomposition,n_dsu_on_tree,n_virtual_tree,n_persistent_segment_tree,n_merge_sort_tree,n_wavelet_tree,n_li_chao_tree,n_treap,n_splay_tree,n_parallel_binary_search,n_xor_basis,n_segment_tree_2d,n_segment_tree_beats,n_segment_tree_merge,n_bounded_circulation,n_min_cost_max_flow,n_hungarian_algorithm,n_johnson,n_min_cost_circulation,n_suffix_automaton,n_palindromic_tree,n_minimum_rotation,n_exact_hash_matching,n_kitamasa,n_sprague_grundy,n_aliens_trick,n_half_plane_intersection,n_subset_zeta_transform,n_minkowski_sum,n_kd_tree lv4
   classDef lv5 fill:#e0e0e0,stroke:#555,color:#111
-  class n_link_cut_tree,n_top_tree,n_euler_tour_tree,n_blossom,n_matroid_intersection,n_weighted_blossom,n_berlekamp_massey,n_polynomial_operations,n_min_25_sieve,n_offline_dynamic_connectivity,n_slope_trick,n_delaunay_triangulation lv5
+  class n_link_cut_tree,n_top_tree,n_euler_tour_tree,n_dynamic_top_tree,n_blossom,n_matroid_intersection,n_weighted_blossom,n_matroid_parity,n_micali_vazirani,n_berlekamp_massey,n_polynomial_operations,n_min_25_sieve,n_powerful_sieve,n_polynomial_composition,n_lagrange_inversion,n_offline_dynamic_connectivity,n_slope_trick,n_smawk,n_delaunay_triangulation,n_voronoi,n_dynamic_convex_hull,n_suffix_tree lv5
 ```
 
 색상: Lv0 초록 · Lv1 파랑 · Lv2 노랑 · Lv3 주황 · Lv4 보라 · Lv5 회색
@@ -765,19 +826,19 @@ flowchart LR
 ## Lv4 · 최상급 (Diamond)
 
 **01-number-theory**
-- [x] [밀러-라빈 소수 판정법](lv4-expert/01-number-theory/miller-rabin/), [폴라드 로](lv4-expert/01-number-theory/pollard-rho/), [고속 푸리에 변환](lv4-expert/01-number-theory/fft-ntt/), [뫼비우스 반전](lv4-expert/01-number-theory/mobius-inversion/), [뤼카 정리와 이항 계수의 일반화](lv4-expert/01-number-theory/lucas-theorem/), [번사이드 보조정리](lv4-expert/01-number-theory/burnside-lemma/), [이산 로그](lv4-expert/01-number-theory/discrete-logarithm/), [원시근](lv4-expert/01-number-theory/primitive-root/)
+- [x] [밀러-라빈 소수 판정법](lv4-expert/01-number-theory/miller-rabin/), [폴라드 로](lv4-expert/01-number-theory/pollard-rho/), [고속 푸리에 변환](lv4-expert/01-number-theory/fft-ntt/), [뫼비우스 반전](lv4-expert/01-number-theory/mobius-inversion/), [뤼카 정리와 이항 계수의 일반화](lv4-expert/01-number-theory/lucas-theorem/), [번사이드 보조정리](lv4-expert/01-number-theory/burnside-lemma/), [이산 로그](lv4-expert/01-number-theory/discrete-logarithm/), [원시근](lv4-expert/01-number-theory/primitive-root/), [디리클레 쌍곡선 방법](lv4-expert/01-number-theory/dirichlet-hyperbola/), [톤넬리–섕크스](lv4-expert/01-number-theory/tonelli-shanks/), [폴리그–헬먼 이산 로그](lv4-expert/01-number-theory/pohlig-hellman/), [월시–하다마르 변환과 XOR 합성곱](lv4-expert/01-number-theory/walsh-hadamard/), [소수 법 가우스 소거](lv4-expert/01-number-theory/modular-elimination/)
 
 **02-tree-decomposition**
-- [x] [헤비-라이트 분할](lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [센트로이드 분해](lv4-expert/02-tree-decomposition/centroid-decomposition/)
+- [x] [헤비-라이트 분할](lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [센트로이드 분해](lv4-expert/02-tree-decomposition/centroid-decomposition/), [DSU on Tree와 빈도 바구니](lv4-expert/02-tree-decomposition/dsu-on-tree/), [가상 트리와 거리 합](lv4-expert/02-tree-decomposition/virtual-tree/)
 
 **03-advanced-data-structures**
-- [x] [퍼시스턴트 세그먼트 트리](lv4-expert/03-advanced-data-structures/persistent-segment-tree/), [머지 소트 트리](lv4-expert/03-advanced-data-structures/merge-sort-tree/), [웨이블릿 트리](lv4-expert/03-advanced-data-structures/wavelet-tree/), [리 차오 트리 심화](lv4-expert/03-advanced-data-structures/li-chao-tree/), [트립](lv4-expert/03-advanced-data-structures/treap/), [스플레이 트리](lv4-expert/03-advanced-data-structures/splay-tree/), [병렬 이분 탐색](lv4-expert/03-advanced-data-structures/parallel-binary-search/), [XOR 선형 기저](lv4-expert/03-advanced-data-structures/xor-basis/), [2차원 세그먼트 트리](lv4-expert/03-advanced-data-structures/segment-tree-2d/)
+- [x] [퍼시스턴트 세그먼트 트리](lv4-expert/03-advanced-data-structures/persistent-segment-tree/), [머지 소트 트리](lv4-expert/03-advanced-data-structures/merge-sort-tree/), [웨이블릿 트리](lv4-expert/03-advanced-data-structures/wavelet-tree/), [리 차오 트리 심화](lv4-expert/03-advanced-data-structures/li-chao-tree/), [트립](lv4-expert/03-advanced-data-structures/treap/), [스플레이 트리](lv4-expert/03-advanced-data-structures/splay-tree/), [병렬 이분 탐색](lv4-expert/03-advanced-data-structures/parallel-binary-search/), [XOR 선형 기저](lv4-expert/03-advanced-data-structures/xor-basis/), [2차원 세그먼트 트리](lv4-expert/03-advanced-data-structures/segment-tree-2d/), [세그먼트 트리 비츠](lv4-expert/03-advanced-data-structures/segment-tree-beats/), [동적 세그먼트 트리 병합](lv4-expert/03-advanced-data-structures/segment-tree-merge/)
 
 **04-flow-matching**
-- [x] [최소 비용 최대 유량](lv4-expert/04-flow-matching/min-cost-max-flow/), [헝가리안 알고리즘](lv4-expert/04-flow-matching/hungarian-algorithm/), [하한과 상한이 있는 순환 유량](lv4-expert/04-flow-matching/bounded-circulation/)
+- [x] [최소 비용 최대 유량](lv4-expert/04-flow-matching/min-cost-max-flow/), [헝가리안 알고리즘](lv4-expert/04-flow-matching/hungarian-algorithm/), [하한과 상한이 있는 순환 유량](lv4-expert/04-flow-matching/bounded-circulation/), [존슨 알고리즘](lv4-expert/04-flow-matching/johnson/), [최소 비용 순환 유량](lv4-expert/04-flow-matching/min-cost-circulation/)
 
 **05-strings**
-- [x] [접미사 자동자](lv4-expert/05-strings/suffix-automaton/), [회문 트리](lv4-expert/05-strings/palindromic-tree/), [최소 순환 이동](lv4-expert/05-strings/minimum-rotation/)
+- [x] [접미사 자동자](lv4-expert/05-strings/suffix-automaton/), [회문 트리](lv4-expert/05-strings/palindromic-tree/), [최소 순환 이동](lv4-expert/05-strings/minimum-rotation/), [해시 충돌과 결정적 문자열 검증](lv4-expert/05-strings/exact-hash-matching/)
 
 **06-misc**
 - [x] [키타마사](lv4-expert/06-misc/kitamasa/), [스프라그-그런디 정리](lv4-expert/06-misc/sprague-grundy/), [에일리언 트릭](lv4-expert/06-misc/aliens-trick/), [반평면 교집합](lv4-expert/06-misc/half-plane-intersection/), [부분집합 제타 변환과 SOS DP](lv4-expert/06-misc/subset-zeta-transform/)
@@ -788,19 +849,22 @@ flowchart LR
 ## Lv5 · 마스터 (Ruby)
 
 **01-dynamic-trees**
-- [x] [링크-컷 트리](lv5-master/01-dynamic-trees/link-cut-tree/), [탑 트리](lv5-master/01-dynamic-trees/top-tree/), [오일러 투어 트리](lv5-master/01-dynamic-trees/euler-tour-tree/)
+- [x] [링크-컷 트리](lv5-master/01-dynamic-trees/link-cut-tree/), [탑 트리](lv5-master/01-dynamic-trees/top-tree/), [오일러 투어 트리](lv5-master/01-dynamic-trees/euler-tour-tree/), [동적 탑 트리와 연결 성분의 지름](lv5-master/01-dynamic-trees/dynamic-top-tree/)
 
 **02-matching-matroid**
-- [x] [블로섬 알고리즘](lv5-master/02-matching-matroid/blossom/), [매트로이드 교집합](lv5-master/02-matching-matroid/matroid-intersection/), [가중 블로섬](lv5-master/02-matching-matroid/weighted-blossom/)
+- [x] [블로섬 알고리즘](lv5-master/02-matching-matroid/blossom/), [매트로이드 교집합](lv5-master/02-matching-matroid/matroid-intersection/), [가중 블로섬](lv5-master/02-matching-matroid/weighted-blossom/), [선형 매트로이드 패리티](lv5-master/02-matching-matroid/matroid-parity/), [Micali–Vazirani의 최단 증가 경로 단계](lv5-master/02-matching-matroid/micali-vazirani/)
 
 **03-algebra**
-- [x] [벌레캠프–매시](lv5-master/03-algebra/berlekamp-massey/), [다항식 연산](lv5-master/03-algebra/polynomial-operations/), [민-25 체](lv5-master/03-algebra/min-25-sieve/)
+- [x] [벌레캠프–매시](lv5-master/03-algebra/berlekamp-massey/), [다항식 연산](lv5-master/03-algebra/polynomial-operations/), [민-25 체](lv5-master/03-algebra/min-25-sieve/), [파워풀 수 체](lv5-master/03-algebra/powerful-sieve/), [다항식 합성과 블록 분할](lv5-master/03-algebra/polynomial-composition/), [라그랑주 역전과 합성 역함수](lv5-master/03-algebra/lagrange-inversion/)
 
 **04-offline-dynamic**
-- [x] [오프라인 동적 연결성](lv5-master/04-offline-dynamic/offline-dynamic-connectivity/), [기울기 트릭](lv5-master/04-offline-dynamic/slope-trick/)
+- [x] [오프라인 동적 연결성](lv5-master/04-offline-dynamic/offline-dynamic-connectivity/), [기울기 트릭](lv5-master/04-offline-dynamic/slope-trick/), [SMAWK와 완전 단조 행렬](lv5-master/04-offline-dynamic/smawk/)
 
 **05-geometry**
-- [x] [델로네 삼각분할](lv5-master/05-geometry/delaunay-triangulation/)
+- [x] [델로네 삼각분할](lv5-master/05-geometry/delaunay-triangulation/), [보로노이 다이어그램과 영역 절단](lv5-master/05-geometry/voronoi/), [삽입·삭제가 있는 동적 볼록 껍질](lv5-master/05-geometry/dynamic-convex-hull/)
+
+**06-strings**
+- [x] 문자열 인덱스, [접미사 트리의 간선 압축](lv5-master/06-strings/suffix-tree/)
 
 ## 교재 보강 우선순위
 
@@ -872,9 +936,9 @@ flowchart LR
 
 ### 분야별 심화 후보
 
-- [ ] 접미사 트리
-- [ ] 위상이 바뀌는 동적 탑 트리, 매트로이드 패리티, 마이칼리–바지라니 매칭
-- [ ] 디리클레 쌍곡선 방법, 파워풀 수 체
+- [x] 접미사 트리
+- [x] 위상이 바뀌는 동적 탑 트리, 매트로이드 패리티, 마이칼리–바지라니 매칭
+- [x] 디리클레 쌍곡선 방법, 파워풀 수 체
 - [ ] 기존 구현을 확장하는 주제에는 [볼록 껍질](lv3-advanced/04-geometry/convex-hull/)의 회전하는 캘리퍼스와 [트라이](lv2-intermediate/07-strings/trie/)의 최대 XOR 쌍이 있다. 독립 단원으로 만들 때 응용과 반례를 추가한다.
 - [ ] 실행 시간 제약이 큰 대회를 위한 C++ 참고 구현
 

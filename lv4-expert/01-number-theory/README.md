@@ -51,3 +51,13 @@ Lv1~Lv3의 정수론(소수, 소인수분해, 오일러 피, 모듈러 역원, �
 6. [번사이드 보조정리](burnside-lemma/): 대칭을 고려한 세기
 
 선행: [페르마의 소정리](../../lv2-intermediate/06-number-theory/fermat-little-theorem/), [오일러 피 함수](../../lv2-intermediate/06-number-theory/euler-phi/), [조합 mod 소수](../../lv2-intermediate/06-number-theory/ncr-mod/), [확장 유클리드](../../lv3-advanced/02-number-theory/extended-euclidean-algorithm/), [중국인의 나머지 정리](../../lv3-advanced/02-number-theory/chinese-remainder-theorem/). 이후: [다항식 연산](../../lv5-master/03-algebra/polynomial-operations/), [벌레캠프–매시](../../lv5-master/03-algebra/berlekamp-massey/), [민-25 체](../../lv5-master/03-algebra/min-25-sieve/) (Lv5).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 1부터 N까지의 약수 개수와 약수 합을 모두 더하되 체를 만들기 어렵습니다. | [디리클레 쌍곡선 방법](dirichlet-hyperbola/) | O(√N) |
+| 소수 p에서 x²≡a의 해가 존재하는지와 실제 해를 구합니다. | [톤넬리–섕크스](tonelli-shanks/) | O((z+log p) log p) 모듈러 곱 |
+| 소수 p에서 원시근 g의 지수를 구할 때 p−1의 소인수가 작습니다. | [폴리그–헬먼 이산 로그](pohlig-hellman/) | 시행 나눗셈 O(√p), 이후 O(Σ(q+e log p)) 모듈러 곱 |
+| 두 마스크를 XOR한 값마다 가중치 곱의 합을 구합니다. | [월시–하다마르 변환과 XOR 합성곱](walsh-hadamard/) | O(N log N) |
+| 연립합동식에서 해의 개수와 대표 해가 필요합니다. | [소수 법 가우스 소거](modular-elimination/) | O(mn min(m,n)+n log p) |

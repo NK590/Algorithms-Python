@@ -46,3 +46,9 @@ Lv2~Lv3에서 [KMP](../../lv2-intermediate/07-strings/kmp/), [Z 알고리즘](..
 2. [회문 트리](palindromic-tree/)에서 회문 하나를 하나의 노드로 표현하고 접미 링크로 횟수를 모읍니다.
 
 선행: [트라이](../../lv2-intermediate/07-strings/trie/), [KMP](../../lv2-intermediate/07-strings/kmp/), [접미사 배열과 LCP](../../lv3-advanced/05-strings-advanced/suffix-array-lcp/), [아호-코라식](../../lv3-advanced/05-strings-advanced/aho-corasick/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 빠른 문자열 해시 후보를 얻은 뒤 충돌에도 정확한 위치를 보장합니다. | [해시 충돌과 결정적 문자열 검증](exact-hash-matching/) | O(n+m+cm) 최악, KMP 대안 O(n+m) |

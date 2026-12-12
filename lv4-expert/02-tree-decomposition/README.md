@@ -44,3 +44,10 @@
 2. [센트로이드 분해](centroid-decomposition/): 분할 정복을 트리에 적용해 쌍 세기
 
 선행: [구간 트리](../../lv3-advanced/01-range-query-structures/segment-tree/), [지연 전파](../../lv3-advanced/01-range-query-structures/lazy-propagation/), [LCA](../../lv3-advanced/03-graph-advanced/lca/), [트리 DP](../../lv2-intermediate/03-trees/tree-dp/). 이후: [링크-컷 트리](../../lv5-master/01-dynamic-trees/link-cut-tree/), [탑 트리](../../lv5-master/01-dynamic-trees/top-tree/) (Lv5).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 모든 서브트리의 색 종류 수를 하나의 전역 빈도표로 구합니다. | [DSU on Tree와 빈도 바구니](dsu-on-tree/) | 기대 O(n log(n+1)) |
+| 큰 트리에서 선택한 k개 정점 쌍의 거리 합을 반복 질의합니다. | [가상 트리와 거리 합](virtual-tree/) | 전처리 O(n log n), 질의 O(k log n) |

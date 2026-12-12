@@ -46,3 +46,10 @@ Lv3의 [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/)
 2. [매트로이드 교집합](matroid-intersection/): 증가 경로를 교환 그래프로 일반화
 
 선행: [이분 매칭](../../lv3-advanced/03-graph-advanced/bipartite-matching/), [BFS](../../lv1-elementary/05-graph-basics/bfs/), [벨만–포드](../../lv2-intermediate/01-shortest-path/bellman-ford/), [유니온 파인드](../../lv2-intermediate/02-graph-algorithms/union-find/). 가중치 합을 최대화할 때는 [가중 블로섬](weighted-blossom/)으로 이어집니다.
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 두 벡터씩 묶인 항목 중 합쳐서 독립을 유지하는 최대 쌍 수를 구합니다. | [선형 매트로이드 패리티](matroid-parity/) | 시행당 O(md²+d³) |
+| 홀수 사이클이 있는 그래프에서 같은 길이의 최단 증가 경로들을 한꺼번에 뒤집습니다. | [Micali–Vazirani의 최단 증가 경로 단계](micali-vazirani/) | 학습용 열거 O(n!²·n³) |

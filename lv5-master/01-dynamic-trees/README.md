@@ -43,3 +43,9 @@
 2. [탑 트리](top-tree/): 고정된 모양에서 DP를 `O(log n)`에 갱신
 
 선행: [스플레이 트리](../../lv4-expert/03-advanced-data-structures/splay-tree/), [헤비-라이트 분할](../../lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [트리 DP](../../lv2-intermediate/03-trees/tree-dp/). 이후: [오프라인 동적 연결성](../04-offline-dynamic/offline-dynamic-connectivity/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 간선을 붙이고 자르면서 연결 성분의 지름을 구합니다. | [동적 탑 트리와 연결 성분의 지름](dynamic-top-tree/) | 연산당 최악 O(n) |

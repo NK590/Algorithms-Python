@@ -313,3 +313,25 @@ PS에서 어려운 부분은 구현보다 **"이 문제는 어떤 알고리즘�
 | 좌표 범위가 크고 미리 압축할 수 없는 점 갱신이 들어옵니다. | [Lv3 · 희소 세그먼트 트리](../lv3-advanced/01-range-query-structures/sparse-segment-tree/) |
 | 한 팀의 비용을 알 때 전체 인원을 겹치지 않는 팀으로 분할합니다. | [Lv3 · 부분집합 분할 DP와 3ⁿ 전이](../lv3-advanced/07-dp-advanced/submask-partition/) |
 | 시작점에서 각 정점까지 최소 비용과 그 비용을 이루는 경로 수가 필요합니다. | [Lv3 · 최단 경로 개수와 DAG 전파](../lv3-advanced/03-graph-advanced/shortest-path-count/) |
+| 구간의 모든 값을 상한으로 자르고 구간 합·최댓값을 묻습니다. | [Lv4 · 세그먼트 트리 비츠](../lv4-expert/03-advanced-data-structures/segment-tree-beats/) |
+| 서브트리의 가장 흔한 색과 빈도를 모두 구합니다. | [Lv4 · 동적 세그먼트 트리 병합](../lv4-expert/03-advanced-data-structures/segment-tree-merge/) |
+| 모든 서브트리의 색 종류 수를 하나의 전역 빈도표로 구합니다. | [Lv4 · DSU on Tree와 빈도 바구니](../lv4-expert/02-tree-decomposition/dsu-on-tree/) |
+| 큰 트리에서 선택한 k개 정점 쌍의 거리 합을 반복 질의합니다. | [Lv4 · 가상 트리와 거리 합](../lv4-expert/02-tree-decomposition/virtual-tree/) |
+| 음수 간선이 있는 희소 방향 그래프에서 모든 쌍의 거리를 구합니다. | [Lv4 · 존슨 알고리즘](../lv4-expert/04-flow-matching/johnson/) |
+| 간선 하한과 정점 순공급을 만족하며 총수송 비용을 최소화합니다. | [Lv4 · 최소 비용 순환 유량](../lv4-expert/04-flow-matching/min-cost-circulation/) |
+| 1부터 N까지의 약수 개수와 약수 합을 모두 더하되 체를 만들기 어렵습니다. | [Lv4 · 디리클레 쌍곡선 방법](../lv4-expert/01-number-theory/dirichlet-hyperbola/) |
+| 소수 p에서 x²≡a의 해가 존재하는지와 실제 해를 구합니다. | [Lv4 · 톤넬리–섕크스](../lv4-expert/01-number-theory/tonelli-shanks/) |
+| 소수 p에서 원시근 g의 지수를 구할 때 p−1의 소인수가 작습니다. | [Lv4 · 폴리그–헬먼 이산 로그](../lv4-expert/01-number-theory/pohlig-hellman/) |
+| 두 마스크를 XOR한 값마다 가중치 곱의 합을 구합니다. | [Lv4 · 월시–하다마르 변환과 XOR 합성곱](../lv4-expert/01-number-theory/walsh-hadamard/) |
+| 연립합동식에서 해의 개수와 대표 해가 필요합니다. | [Lv4 · 소수 법 가우스 소거](../lv4-expert/01-number-theory/modular-elimination/) |
+| 빠른 문자열 해시 후보를 얻은 뒤 충돌에도 정확한 위치를 보장합니다. | [Lv4 · 해시 충돌과 결정적 문자열 검증](../lv4-expert/05-strings/exact-hash-matching/) |
+| 문자열의 부분 문자열을 탐색하고 압축된 간선 길이로 종류 수를 구합니다. | [Lv5 · 접미사 트리의 간선 압축](../lv5-master/06-strings/suffix-tree/) |
+| 행렬 항을 상수 시간에 평가할 수 있고 모든 부분행렬의 행 최솟값 위치가 단조입니다. | [Lv5 · SMAWK와 완전 단조 행렬](../lv5-master/04-offline-dynamic/smawk/) |
+| 곱셈적 함수의 합을 제곱 인수가 많은 작은 후보들로 줄입니다. | [Lv5 · 파워풀 수 체](../lv5-master/03-algebra/powerful-sieve/) |
+| 두 다항식을 합성한 F(G(x))의 처음 n개 계수를 구합니다. | [Lv5 · 다항식 합성과 블록 분할](../lv5-master/03-algebra/polynomial-composition/) |
+| Y=xΦ(Y)를 만족하는 급수에서 n차 계수 하나를 구합니다. | [Lv5 · 라그랑주 역전과 합성 역함수](../lv5-master/03-algebra/lagrange-inversion/) |
+| 직사각형 안에서 각 시설이 가장 가까운 영역의 넓이를 구합니다. | [Lv5 · 보로노이 다이어그램과 영역 절단](../lv5-master/05-geometry/voronoi/) |
+| 점들이 들어오고 나갈 때 방향마다 내적의 최댓값을 구합니다. | [Lv5 · 삽입·삭제가 있는 동적 볼록 껍질](../lv5-master/05-geometry/dynamic-convex-hull/) |
+| 두 벡터씩 묶인 항목 중 합쳐서 독립을 유지하는 최대 쌍 수를 구합니다. | [Lv5 · 선형 매트로이드 패리티](../lv5-master/02-matching-matroid/matroid-parity/) |
+| 간선을 붙이고 자르면서 연결 성분의 지름을 구합니다. | [Lv5 · 동적 탑 트리와 연결 성분의 지름](../lv5-master/01-dynamic-trees/dynamic-top-tree/) |
+| 홀수 사이클이 있는 그래프에서 같은 길이의 최단 증가 경로들을 한꺼번에 뒤집습니다. | [Lv5 · Micali–Vazirani의 최단 증가 경로 단계](../lv5-master/02-matching-matroid/micali-vazirani/) |

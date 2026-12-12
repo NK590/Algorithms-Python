@@ -76,3 +76,10 @@ Lv3의 구간 트리·펜윅 트리는 "구간의 합이나 최솟값" 처럼 *�
 8. [XOR 선형 기저](xor-basis/)에서 삽입과 표현 복원에 같은 소거 연산을 이용합니다.
 
 선행: [구간 트리](../../lv3-advanced/01-range-query-structures/segment-tree/), [지연 전파](../../lv3-advanced/01-range-query-structures/lazy-propagation/), [볼록 껍질 트릭](../../lv3-advanced/07-dp-advanced/convex-hull-trick/), [이진 탐색 트리](../../lv2-intermediate/03-trees/binary-search-tree/). 이후: [링크-컷 트리](../../lv5-master/01-dynamic-trees/link-cut-tree/), [탑 트리](../../lv5-master/01-dynamic-trees/top-tree/) (Lv5).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 구간의 모든 값을 상한으로 자르고 구간 합·최댓값을 묻습니다. | [세그먼트 트리 비츠](segment-tree-beats/) | O((n+Q) log(n+1)) 총계 |
+| 서브트리의 가장 흔한 색과 빈도를 모두 구합니다. | [동적 세그먼트 트리 병합](segment-tree-merge/) | O(n log(n+1)) |

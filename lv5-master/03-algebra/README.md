@@ -45,3 +45,11 @@
 3. [민-25 체](min-25-sieve/): 정수론 함수의 큰 `n` 합
 
 선행: [FFT/NTT](../../lv4-expert/01-number-theory/fft-ntt/), [키타마사](../../lv4-expert/06-misc/kitamasa/), [뫼비우스 반전](../../lv4-expert/01-number-theory/mobius-inversion/), [모듈러 역원](../../lv2-intermediate/06-number-theory/modular-inverse/), [에라토스테네스의 체](../../lv1-elementary/06-number-theory/sieve-of-eratosthenes/).
+
+## 추가 선택 기준
+
+| 조건 | 단원 | 시간 |
+|---|---|---|
+| 곱셈적 함수의 합을 제곱 인수가 많은 작은 후보들로 줄입니다. | [파워풀 수 체](powerful-sieve/) | 체 O(√N log log N)와 방문 후보 비용 |
+| 두 다항식을 합성한 F(G(x))의 처음 n개 계수를 구합니다. | [다항식 합성과 블록 분할](polynomial-composition/) | O(√n M(n)+n²) |
+| Y=xΦ(Y)를 만족하는 급수에서 n차 계수 하나를 구합니다. | [라그랑주 역전과 합성 역함수](lagrange-inversion/) | O(n² log n) |

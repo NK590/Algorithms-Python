@@ -39,6 +39,7 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 | [링크-컷 트리 (Link-Cut Tree)](01-dynamic-trees/link-cut-tree/) | `done` | 분할 상환 O(log n) (access, link, cut, 경로 질의 모두) | [splay-tree](../lv4-expert/03-advanced-data-structures/splay-tree/), [heavy-light-decomposition](../lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [lca](../lv3-advanced/03-graph-advanced/lca/) |
 | [탑 트리 (Top Tree) — 정적 탑 트리](01-dynamic-trees/top-tree/) | `done` | 구성 O(n), 정점 값 갱신 O(log n) (클러스터 트리의 깊이) | [heavy-light-decomposition](../lv4-expert/02-tree-decomposition/heavy-light-decomposition/), [link-cut-tree](01-dynamic-trees/link-cut-tree/), [tree-dp](../lv2-intermediate/03-trees/tree-dp/) |
 | [오일러 투어 트리 (Euler Tour Tree)](01-dynamic-trees/euler-tour-tree/) | `done` | 연산당 기대 O(log N) | [treap](../lv4-expert/03-advanced-data-structures/treap/), [subtree-flattening](../lv3-advanced/03-graph-advanced/subtree-flattening/) |
+| [동적 탑 트리와 연결 성분의 지름](01-dynamic-trees/dynamic-top-tree/) | `done` | 연산당 최악 O(n) | [top-tree](01-dynamic-trees/top-tree/), [link-cut-tree](01-dynamic-trees/link-cut-tree/) |
 
 ### [매칭과 매트로이드 (Matching & Matroids)](02-matching-matroid/)
 
@@ -47,6 +48,8 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 | [블로섬 알고리즘 (Blossom Algorithm, Edmonds)](02-matching-matroid/blossom/) | `done` | O(V³) (정점마다 증가 경로 탐색 한 번, 탐색 하나가 O(V² + E)) | [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/), [bfs](../lv1-elementary/05-graph-basics/bfs/) |
 | [매트로이드 교집합 (Matroid Intersection)](02-matching-matroid/matroid-intersection/) | `done` | 증가마다 O(r·n) 번의 독립성 오라클 호출 (r: 답의 크기), 전체 O(r²·n) 호출 | [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/), [bellman-ford](../lv2-intermediate/01-shortest-path/bellman-ford/), [union-find](../lv2-intermediate/02-graph-algorithms/union-find/) |
 | [가중 일반 매칭과 원시-쌍대 블로섬](02-matching-matroid/weighted-blossom/) | `done` | O(V²(E+V)) | [blossom](02-matching-matroid/blossom/), [hungarian-algorithm](../lv4-expert/04-flow-matching/hungarian-algorithm/) |
+| [선형 매트로이드 패리티](02-matching-matroid/matroid-parity/) | `done` | 시행당 O(md²+d³) | [matroid-intersection](02-matching-matroid/matroid-intersection/), [modular-elimination](../lv4-expert/01-number-theory/modular-elimination/) |
+| [Micali–Vazirani의 최단 증가 경로 단계](02-matching-matroid/micali-vazirani/) | `done` | 학습용 열거 O(n!²·n³) | [blossom](02-matching-matroid/blossom/), [bipartite-matching](../lv3-advanced/03-graph-advanced/bipartite-matching/) |
 
 ### [대수와 수열 (Algebra & Sequences)](03-algebra/)
 
@@ -55,6 +58,9 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 | [벌레캠프–매시 (Berlekamp–Massey)](03-algebra/berlekamp-massey/) | `done` | O(n²) (n: 항의 개수), n 번째 항은 O(L² log k) | [kitamasa](../lv4-expert/06-misc/kitamasa/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/), [matrix-exponentiation](../lv3-advanced/07-dp-advanced/matrix-exponentiation/) |
 | [다항식 연산 (Polynomial Operations)](03-algebra/polynomial-operations/) | `done` | 곱셈 M(n) 이면 역수·로그·지수·거듭제곱·제곱근·나눗셈 O(M(n)), 다점 계산·보간 O(M(n) log n) | [fft-ntt](../lv4-expert/01-number-theory/fft-ntt/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/), [kitamasa](../lv4-expert/06-misc/kitamasa/) |
 | [민-25 체 (Min_25 Sieve)](03-algebra/min-25-sieve/) | `done` | O(n^{3/4}) (소수 테이블) + 재귀 (경험적으로 n^{3/4}/log n 부근), 메모리 O(√n) | [sieve-of-eratosthenes](../lv1-elementary/06-number-theory/sieve-of-eratosthenes/), [euler-phi](../lv2-intermediate/06-number-theory/euler-phi/), [mobius-inversion](../lv4-expert/01-number-theory/mobius-inversion/) |
+| [파워풀 수 체](03-algebra/powerful-sieve/) | `done` | 체 O(√N log log N)와 방문 후보 비용 | [min-25-sieve](03-algebra/min-25-sieve/), [dirichlet-hyperbola](../lv4-expert/01-number-theory/dirichlet-hyperbola/) |
+| [다항식 합성과 블록 분할](03-algebra/polynomial-composition/) | `done` | O(√n M(n)+n²) | [polynomial-operations](03-algebra/polynomial-operations/) |
+| [라그랑주 역전과 합성 역함수](03-algebra/lagrange-inversion/) | `done` | O(n² log n) | [polynomial-composition](03-algebra/polynomial-composition/), [modular-inverse](../lv2-intermediate/06-number-theory/modular-inverse/) |
 
 ### [오프라인과 동적 최적화 (Offline & Dynamic Optimization)](04-offline-dynamic/)
 
@@ -62,12 +68,21 @@ summary: 링크-컷 트리, 블로섬, 다항식 연산 등 논문·대회 해�
 |---|---|---|---|
 | [오프라인 동적 연결성 (Offline Dynamic Connectivity)](04-offline-dynamic/offline-dynamic-connectivity/) | `done` | O((T + E) log T · log n) (T: 연산 수, E: 간선 구간 수) | [union-find](../lv2-intermediate/02-graph-algorithms/union-find/), [segment-tree](../lv3-advanced/01-range-query-structures/segment-tree/), [divide-and-conquer](../lv2-intermediate/05-divide-and-conquer/divide-and-conquer/) |
 | [기울기 트릭 (Slope Trick)](04-offline-dynamic/slope-trick/) | `done` | 연산마다 O(log n), 함수 평가는 O(n) | [priority-queue](../lv1-elementary/01-data-structures/priority-queue/), [dynamic-programming](../lv1-elementary/07-algorithm-paradigms/dynamic-programming/), [convex-hull-trick](../lv3-advanced/07-dp-advanced/convex-hull-trick/) |
+| [SMAWK와 완전 단조 행렬](04-offline-dynamic/smawk/) | `done` | O(R+C) 조회 | [divide-and-conquer-optimization](../lv3-advanced/07-dp-advanced/divide-and-conquer-optimization/) |
 
 ### [평면 분할과 이웃 관계](05-geometry/)
 
 | 개념 | 상태 | 시간 복잡도 | 선행 개념 |
 |---|---|---|---|
 | [델로네 삼각분할 (Bowyer–Watson)](05-geometry/delaunay-triangulation/) | `done` | O(N²) 기하 판정 | [ccw](../lv3-advanced/04-geometry/ccw/), [convex-hull](../lv3-advanced/04-geometry/convex-hull/) |
+| [보로노이 다이어그램과 영역 절단](05-geometry/voronoi/) | `done` | 단순 절단 O(n³) | [half-plane-intersection](../lv4-expert/06-misc/half-plane-intersection/), [delaunay-triangulation](05-geometry/delaunay-triangulation/) |
+| [삽입·삭제가 있는 동적 볼록 껍질](05-geometry/dynamic-convex-hull/) | `done` | 준비 O(Q log Q), 갱신 O(√Q), 질의 O(√Q log Q) | [convex-hull](../lv3-advanced/04-geometry/convex-hull/), [sqrt-decomposition](../lv3-advanced/06-query-techniques/sqrt-decomposition/) |
+
+### [문자열 인덱스](06-strings/)
+
+| 개념 | 상태 | 시간 복잡도 | 선행 개념 |
+|---|---|---|---|
+| [접미사 트리의 간선 압축](06-strings/suffix-tree/) | `done` | 구축 O(n log² n), 이후 순회 O(n) | [suffix-array-lcp](../lv3-advanced/05-strings-advanced/suffix-array-lcp/) |
 <!-- INDEX:END -->
 
 전체 커리큘럼과 개념 사이의 선행 관계는 [ROADMAP](../ROADMAP.md)에서 볼 수 있습니다.
