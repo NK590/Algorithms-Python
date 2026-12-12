@@ -121,3 +121,24 @@ def test_worked_problems_are_runnable_and_listed():
         assert f"https://acmicpc.net/problem/{page.stem})" in body
         assert EXAMPLE_RE.search(body)
         assert re.findall(r"^## (\d+)\.", body, re.M) == list(map(str, range(1, 11)))
+
+
+@pytest.mark.parametrize("name,weeks", [
+    ("intro", 4), ("coding", 8), ("gold", 12), ("platinum", 20),
+    ("koi", 24), ("icpc", 32), ("diamond", 40),
+])
+def test_weekly_paths(name, weeks):
+    path = ROOT / "docs" / "paths" / f"{name}.md"
+    body = path.read_text()
+    sequence = re.findall(r"\*\*(\d+)주차\*\*", body)
+    assert list(map(int, sequence)) == list(range(1, weeks+1))
+    assert body.count("**통과 기준**") == weeks // 4
+    assert body.count("복습 ·") == weeks
+    ids = set()
+    for line in body.splitlines():
+        if "https://acmicpc.net/problem/" in line:
+            chapter, target = LINK_RE.findall(line)
+            assert target in (path.parent / chapter / "problems.md").read_text()
+            assert target not in ids
+            ids.add(target)
+    assert len(ids) == 2*weeks
